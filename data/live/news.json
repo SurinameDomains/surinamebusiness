@@ -2,6 +2,41 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-11-28T17:56:34+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Robert Peneux nieuwe voorzitter Nationale Loonraad",
+   "url": "https://www.dbsuriname.com/2026/11/28/robert-peneux-nieuwe-voorzitter-nationale-loonraad/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T17:49:00+00:00",
+   "source": "Starnieuws",
+   "title": "SCF wil meer investeren in beheer van beschermde natuurgebieden",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95077"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T15:26:49+00:00",
+   "source": "Suriname Herald",
+   "title": "Brandstofplafonds houden prijzen in toom, maar zetten staatskas onder druk",
+   "url": "https://www.srherald.com/suriname/2026/11/28/brandstofplafonds-houden-prijzen-in-toom-maar-zetten-staatskas-onder-druk/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T15:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Gas voor de toekomst",
+   "url": "https://dwtonline.com/gas-voor-de-toekomst/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T11:04:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Suriname Conservation Foundation wil investeren in verbeteren beheer beschermde gebieden",
+   "url": "https://dwtonline.com/suriname-conservation-foundation-wil-investeren-in-verbeteren-beheer-beschermde-gebieden/"
+  },
+  {
+   "econ": false,
    "published": "2026-11-28T04:47:26+00:00",
    "source": "Suriname Herald",
    "title": "Belastingvrijstelling Petronas kan al binnen drie tot vier jaar eindigen",
@@ -384,45 +419,17 @@
    "source": "Suriname Herald",
    "title": "Van stroom tot dienstauto’s: Guyanese oud-presidenten krijgen meer op kosten van de belastingbetaler",
    "url": "https://www.srherald.com/buitenland/2026/11/24/van-stroom-tot-dienstautos-guyanese-oud-presidenten-krijgen-meer-op-kosten-van-de-belastingbetaler/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T15:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Legerwapens in goudvelden",
-   "url": "https://dwtonline.com/legerwapens-in-goudvelden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T10:50:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Sleur: ‘Europa belemmert met maatregelen tegen China de energietransitie’",
-   "url": "https://dwtonline.com/sleur-europa-belemmert-met-maatregelen-tegen-china-de-energietransitie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T03:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "President en ministers bespreken prijsstijgingen; ECD wordt beter uitgerust",
-   "url": "https://dwtonline.com/president-en-ministers-bespreken-prijsstijgingen-ecd-wordt-beter-uitgerust/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T01:52:00+00:00",
-   "source": "Starnieuws",
-   "title": "Regering wil prijscontrole opvoeren; ECD krijgt extra voertuigen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95003"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T00:22:34+00:00",
-   "source": "Suriname Herald",
-   "title": "Belastingdienst hervormt personeelsbeleid: leidinggevenden moeten meer verantwoordelijkheid nemen",
-   "url": "https://www.srherald.com/suriname/2026/11/23/belastingdienst-hervormt-personeelsbeleid-leidinggevenden-moeten-meer-verantwoordelijkheid-nemen/"
   }
  ],
- "fetched_at": "2026-11-28T10:17:49+00:00",
+ "fetched_at": "2026-11-28T18:27:25+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-11-28T15:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Gas voor de toekomst",
+   "url": "https://dwtonline.com/gas-voor-de-toekomst/"
+  },
   {
    "econ": false,
    "published": "2026-11-28T04:47:26+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "Projekta: Mensenrechten mogen niet wachten op olie- en gasinkomsten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/94962"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-20T15:06:50+00:00",
-   "source": "Suriname Herald",
-   "title": "Staatsolie: Suriname kan vanaf 2029 jaarlijks tot US$ 3 miljard aan olie-inkomsten ontvangen",
-   "url": "https://www.srherald.com/suriname/2026/11/20/staatsolie-suriname-kan-vanaf-2029-jaarlijks-tot-us-3-miljard-aan-olie-inkomsten-ontvangen/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-28T10:17:48+00:00",
+   "fetched_at": "2026-11-28T18:27:23+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 14,
-   "fetched_at": "2026-11-28T10:17:46+00:00",
+   "fetched_at": "2026-11-28T18:27:21+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-28T10:17:47+00:00",
+   "fetched_at": "2026-11-28T18:27:23+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-28T10:17:48+00:00",
+   "fetched_at": "2026-11-28T18:27:23+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-28T10:17:47+00:00",
+   "fetched_at": "2026-11-28T18:27:22+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-28T10:17:49+00:00",
+   "fetched_at": "2026-11-28T18:27:25+00:00",
    "ok": true
   }
  }

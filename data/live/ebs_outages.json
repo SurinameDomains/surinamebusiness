@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-11-27T09:03:40+00:00",
+ "fetched_at": "2026-11-28T18:27:33+00:00",
  "notices": [
-  {
-   "date": "2026-11-26",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c2f21935f8194b1f93798ff5e2abba43",
-   "slots": [
-    {
-     "areas": "HOOFDWEG MARIENBURG, COPPENAMESTRAAT, KAPPASTRAAT, BAMISTRAAT, PLANTAGE RUST&WERK, PLANTAGE FREDERIKSDORP, MARIENBOSCH, JOHAN MARGARETHA EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-11-26",
-     "district": "Commewijne",
-     "from": "09:00",
-     "to": "14:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud donderdag 26 november 2026",
-   "url": "https://nvebs.com/nieuws/1662/gepland-onderhoud-donderdag-26-november-2026"
-  },
   {
    "date": "2026-11-27",
    "kind": "planned",
@@ -53,23 +36,6 @@
    "url": "https://nvebs.com/nieuws/1663/gepland-onderhoud-vrijdag-27-november-2026"
   },
   {
-   "date": "2026-11-27",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=48abe7de20844a21b84644b972d52d19",
-   "slots": [
-    {
-     "areas": "GEDEELTE DS. MARTIN LUTHER KINGWEG TUSSEN BOXELPARAWEG EN BOXEL MANJADAM EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-11-27",
-     "district": "Wanica/Para",
-     "from": "09:00",
-     "to": "14:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud vrijdag 27 november 2026",
-   "url": "https://nvebs.com/nieuws/1661/gepland-onderhoud-vrijdag-27-november-2026"
-  },
-  {
    "date": "2026-11-28",
    "kind": "planned",
    "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=0ad39ef76e484b1d88a546c9c0273fea",
@@ -85,6 +51,40 @@
    "text": "",
    "title": "Gepland onderhoud zaterdag 28 november 2026",
    "url": "https://nvebs.com/nieuws/1664/gepland-onderhoud-zaterdag-28-november-2026"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=af7d53e78cc9416db7c1b3a6656652ce",
+   "slots": [
+    {
+     "areas": "BOWLINGSTRAAT, WEG NAAR OGANE, WEG NAAR SHELL EMPLACEMENT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-11-29",
+     "district": "Paramaribo",
+     "from": "09:00",
+     "to": "16:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud zondag 29 november 2026",
+   "url": "https://nvebs.com/nieuws/1666/gepland-onderhoud-zondag-29-november-2026"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "planned",
+   "map": "",
+   "slots": [
+    {
+     "areas": "GEDEELTE SLANGENHOUTSTRAAT TUSSEN CALCUTTASTRAAT EN KOFFIEDAM, GEDEELTE CALCUTTASTRAAT TUSSEN IJZERHARTSTRAAT EN SLANGENHOUTSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN DIT GEBIED.",
+     "date": "2026-11-29",
+     "district": "Paramaribo",
+     "from": "07:30",
+     "to": "16:30"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud zondag 29 december 2026",
+   "url": "https://nvebs.com/nieuws/1670/gepland-onderhoud-zondag-29-december-2026"
   }
  ],
  "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen"
