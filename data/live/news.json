@@ -2,10 +2,38 @@
  "business": [
   {
    "econ": false,
-   "published": "2026-11-28T17:56:34+00:00",
-   "source": "Dagblad Suriname",
+   "published": "2026-11-28T23:31:40+00:00",
+   "source": "Suriname Herald",
+   "title": "Lau vreest dat belastingplichtigen machteloos komen te staan tegenover Belastingdienst",
+   "url": "https://www.srherald.com/suriname/2026/11/28/lau-vreest-dat-belastingplichtigen-machteloos-komen-te-staan-tegenover-belastingdienst/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T21:45:00+00:00",
+   "source": "Starnieuws",
+   "title": "Belastingdienst wil vanaf 2027 rente vergoeden bij te late btw-restituties",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95079"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T20:50:00+00:00",
+   "source": "de Ware Tijd",
    "title": "Robert Peneux nieuwe voorzitter Nationale Loonraad",
-   "url": "https://www.dbsuriname.com/2026/11/28/robert-peneux-nieuwe-voorzitter-nationale-loonraad/"
+   "url": "https://dwtonline.com/robert-peneux-nieuwe-voorzitter-nationale-loonraad/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T19:47:00+00:00",
+   "source": "Starnieuws",
+   "title": "Peneux krijgt opdracht Nationale Loonraad institutioneel te versterken",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95080"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-28T19:09:43+00:00",
+   "source": "Suriname Herald",
+   "title": "Peneux aan het roer van Nationale Loonraad: meer aandacht voor minimumloon en koopkracht",
+   "url": "https://www.srherald.com/suriname/2026/11/28/peneux-aan-het-roer-van-nationale-loonraad-meer-aandacht-voor-minimumloon-en-koopkracht/"
   },
   {
    "econ": false,
@@ -391,37 +419,9 @@
    "source": "Suriname Herald",
    "title": "Zestien nieuwe deurwaarders beëdigd bij Belastingdienst",
    "url": "https://www.srherald.com/suriname/2026/11/24/zestien-nieuwe-deurwaarders-beedigd-bij-belastingdienst/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T23:27:00+00:00",
-   "source": "Starnieuws",
-   "title": "Belastingdienst begint HRM-hervorming met nadruk op personeel en leiderschap",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95005"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T21:08:30+00:00",
-   "source": "Suriname Herald",
-   "title": "Simons wil strengere prijscontroles in winkels: ECD krijgt extra voertuigen",
-   "url": "https://www.srherald.com/suriname/2026/11/24/simons-wil-strengere-prijscontroles-in-winkels-ecd-krijgt-extra-voertuigen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T20:34:21+00:00",
-   "source": "Dagblad Suriname",
-   "title": "KPS ontvangt 10 auto’s van Staatsolie, Grassalco en Telesur",
-   "url": "https://www.dbsuriname.com/2026/11/24/kps-ontvangt-10-autos-van-staatsolie-grassalco-en-telesur/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-24T20:28:21+00:00",
-   "source": "Suriname Herald",
-   "title": "Van stroom tot dienstauto’s: Guyanese oud-presidenten krijgen meer op kosten van de belastingbetaler",
-   "url": "https://www.srherald.com/buitenland/2026/11/24/van-stroom-tot-dienstautos-guyanese-oud-presidenten-krijgen-meer-op-kosten-van-de-belastingbetaler/"
   }
  ],
- "fetched_at": "2026-11-28T18:27:25+00:00",
+ "fetched_at": "2026-11-28T23:59:27+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-28T18:27:23+00:00",
+   "fetched_at": "2026-11-28T23:59:26+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 14,
-   "fetched_at": "2026-11-28T18:27:21+00:00",
+   "fetched_at": "2026-11-28T23:59:25+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-28T18:27:23+00:00",
+   "fetched_at": "2026-11-28T23:59:26+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-28T18:27:23+00:00",
+   "fetched_at": "2026-11-28T23:59:26+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-28T18:27:22+00:00",
+   "fetched_at": "2026-11-28T23:59:26+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-28T18:27:25+00:00",
+   "fetched_at": "2026-11-28T23:59:27+00:00",
    "ok": true
   }
  }
