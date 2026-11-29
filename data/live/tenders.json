@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:59:10+00:00",
+ "fetched_at": "2026-11-29T07:14:01+00:00",
  "items": [
   {
    "buyer": "Staatsolie Maatschappij Suriname N.V.",
@@ -338,23 +338,25 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-11-28T23:59:10+00:00",
+   "fetched_at": "2026-11-29T07:14:01+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-11-28T23:59:10+00:00",
+   "fetched_at": "2026-11-29T07:14:00+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-11-28T23:59:10+00:00",
+   "fetched_at": "2026-11-29T07:14:01+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "failed_at": "2026-11-29T07:14:00+00:00",
    "fetched_at": "2026-11-28T23:59:09+00:00",
-   "ok": true
+   "ok": false
   }
  }
 }

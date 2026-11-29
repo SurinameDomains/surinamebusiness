@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-11-29T04:54:28+00:00",
+   "source": "Suriname Herald",
+   "title": "Mathoera: belastingplichtigen mogen niet gedwongen worden te betalen terwijl bezwaar nog loopt",
+   "url": "https://www.srherald.com/suriname/2026/11/29/mathoera-belastingplichtigen-mogen-niet-gedwongen-worden-te-betalen-terwijl-bezwaar-nog-loopt/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T01:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Btw-restituties, boetes en concurrentiepositie besproken",
+   "url": "https://dwtonline.com/btw-restituties-boetes-en-concurrentiepositie-besproken/"
+  },
+  {
+   "econ": false,
    "published": "2026-11-28T23:31:40+00:00",
    "source": "Suriname Herald",
    "title": "Lau vreest dat belastingplichtigen machteloos komen te staan tegenover Belastingdienst",
@@ -405,23 +419,9 @@
    "source": "Starnieuws",
    "title": "Telesur, Staatsolie en Grassalco schenken tien voertuigen aan politie",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95026"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T01:52:18+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname en Ierland verkennen samenwerking op gebied van landbouw en regionale ontwikkeling",
-   "url": "https://www.srherald.com/suriname/2026/11/24/suriname-en-ierland-verkennen-samenwerking-op-gebied-van-landbouw-en-regionale-ontwikkeling/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T00:47:20+00:00",
-   "source": "Suriname Herald",
-   "title": "Zestien nieuwe deurwaarders beëdigd bij Belastingdienst",
-   "url": "https://www.srherald.com/suriname/2026/11/24/zestien-nieuwe-deurwaarders-beedigd-bij-belastingdienst/"
   }
  ],
- "fetched_at": "2026-11-28T23:59:27+00:00",
+ "fetched_at": "2026-11-29T07:14:07+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-28T23:59:26+00:00",
+   "fetched_at": "2026-11-29T07:14:06+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 14,
-   "fetched_at": "2026-11-28T23:59:25+00:00",
+   "fetched_at": "2026-11-29T07:14:05+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-28T23:59:26+00:00",
+   "fetched_at": "2026-11-29T07:14:06+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-28T23:59:26+00:00",
+   "fetched_at": "2026-11-29T07:14:07+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-28T23:59:26+00:00",
+   "fetched_at": "2026-11-29T07:14:06+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-28T23:59:27+00:00",
+   "fetched_at": "2026-11-29T07:14:07+00:00",
    "ok": true
   }
  }
