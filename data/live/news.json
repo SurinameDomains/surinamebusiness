@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-11-29T22:42:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Hoofdrolspelers ‘The Hangover’ verzilveren kaskraker met gezamenlijke salarisonderhandeling",
+   "url": "https://www.dbsuriname.com/2026/11/29/hoofdrolspelers-the-hangover-verzilveren-kaskraker-met-gezamenlijke-salarisonderhandeling/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T21:20:00+00:00",
+   "source": "Starnieuws",
+   "title": "Geheime militaire operatie of bescherming van goudvelden?",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95089"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T19:17:00+00:00",
+   "source": "Starnieuws",
+   "title": "SEOB pleit voor geleidelijke afbouw brandstofsubsidies",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95093"
+  },
+  {
+   "econ": false,
    "published": "2026-11-29T15:08:53+00:00",
    "source": "Dagblad Suriname",
    "title": "United Fidelity Bank gesloten bij grootste Amerikaanse bankfaillissement in ruim twee jaar",
@@ -398,30 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Zestien nieuwe junior deurwaarders voor Belastingdienst",
    "url": "https://dwtonline.com/zestien-nieuwe-junior-deurwaarders-voor-belastingdienst/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T18:17:07+00:00",
-   "source": "Suriname Herald",
-   "title": "DNA keurt belastingwetten goed: meer rechtsbescherming en middelen om schulden te innen",
-   "url": "https://www.srherald.com/suriname/2026/11/25/dna-keurt-belastingwetten-goed-meer-rechtsbescherming-en-middelen-om-schulden-te-innen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T14:39:00+00:00",
-   "source": "Dagblad Suriname",
-   "title": "DNA neemt twee belastingwetten aan",
-   "url": "https://www.dbsuriname.com/2026/11/25/dna-neemt-twee-belastingwetten-aan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T11:28:00+00:00",
-   "source": "Starnieuws",
-   "title": "NDP roept op tot nationale eenheid en economische zelfstandigheid",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95030"
   }
  ],
- "fetched_at": "2026-11-29T16:30:07+00:00",
+ "fetched_at": "2026-11-29T22:53:29+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-29T16:30:03+00:00",
+   "fetched_at": "2026-11-29T22:53:27+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 13,
-   "fetched_at": "2026-11-29T16:29:59+00:00",
+   "fetched_at": "2026-11-29T22:53:25+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-29T16:30:01+00:00",
+   "fetched_at": "2026-11-29T22:53:26+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-29T16:30:04+00:00",
+   "fetched_at": "2026-11-29T22:53:28+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-29T16:30:01+00:00",
+   "fetched_at": "2026-11-29T22:53:26+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-29T16:30:07+00:00",
+   "fetched_at": "2026-11-29T22:53:29+00:00",
    "ok": true
   }
  }
