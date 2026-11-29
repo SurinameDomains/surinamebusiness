@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-11-29T15:08:53+00:00",
+   "source": "Dagblad Suriname",
+   "title": "United Fidelity Bank gesloten bij grootste Amerikaanse bankfaillissement in ruim twee jaar",
+   "url": "https://www.dbsuriname.com/2026/11/29/united-fidelity-bank-gesloten-bij-grootste-amerikaanse-bankfaillissement-in-ruim-twee-jaar/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T15:00:59+00:00",
+   "source": "Suriname Herald",
+   "title": "Inflatie zakt naar 7,3 procent, SEOB wil af van brandstofplafonds",
+   "url": "https://www.srherald.com/suriname/2026/11/29/inflatie-zakt-naar-73-procent-seob-wil-af-van-brandstofplafonds/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T09:58:00+00:00",
+   "source": "Starnieuws",
+   "title": "SEOB wil uitgavenplafonds en anticorruptiemechanismen vóór komst olie-inkomsten",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95088"
+  },
+  {
+   "econ": false,
    "published": "2026-11-29T04:54:28+00:00",
    "source": "Suriname Herald",
    "title": "Mathoera: belastingplichtigen mogen niet gedwongen worden te betalen terwijl bezwaar nog loopt",
@@ -398,31 +419,17 @@
    "source": "Starnieuws",
    "title": "NDP roept op tot nationale eenheid en economische zelfstandigheid",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95030"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T10:56:00+00:00",
-   "source": "Starnieuws",
-   "title": "DNA neemt Algemene Wet Belastingen en Invorderingswet aan",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95021"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T08:54:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Hervorming belastingstelsel heeft wettelijke basis na aanname wetten",
-   "url": "https://dwtonline.com/hervorming-belastingstelsel-heeft-wettelijke-basis-na-aanname-wetten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T07:25:00+00:00",
-   "source": "Starnieuws",
-   "title": "Telesur, Staatsolie en Grassalco schenken tien voertuigen aan politie",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95026"
   }
  ],
- "fetched_at": "2026-11-29T07:14:07+00:00",
+ "fetched_at": "2026-11-29T16:30:07+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-11-29T09:58:00+00:00",
+   "source": "Starnieuws",
+   "title": "SEOB wil uitgavenplafonds en anticorruptiemechanismen vóór komst olie-inkomsten",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95088"
+  },
   {
    "econ": false,
    "published": "2026-11-28T15:00:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "Unicef: Suriname moet olierijkdom omzetten in betere toekomst voor kinderen",
    "url": "https://www.srherald.com/suriname/2026/11/20/unicef-suriname-moet-olierijkdom-omzetten-in-betere-toekomst-voor-kinderen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-21T01:21:00+00:00",
-   "source": "Starnieuws",
-   "title": "Projekta: Mensenrechten mogen niet wachten op olie- en gasinkomsten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/94962"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-29T07:14:06+00:00",
+   "fetched_at": "2026-11-29T16:30:03+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-11-29T07:14:05+00:00",
+   "count": 13,
+   "fetched_at": "2026-11-29T16:29:59+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-29T07:14:06+00:00",
+   "fetched_at": "2026-11-29T16:30:01+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-29T07:14:07+00:00",
+   "fetched_at": "2026-11-29T16:30:04+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-29T07:14:06+00:00",
+   "fetched_at": "2026-11-29T16:30:01+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-29T07:14:07+00:00",
+   "fetched_at": "2026-11-29T16:30:07+00:00",
    "ok": true
   }
  }
