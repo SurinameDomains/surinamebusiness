@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T22:57:03+00:00",
+ "fetched_at": "2026-11-30T16:09:48+00:00",
  "notices": [
   {
    "date": "2026-11-27",
@@ -17,23 +17,6 @@
    "text": "",
    "title": "Gepland onderhoud vrijdag 27 november 2026",
    "url": "https://nvebs.com/nieuws/1665/gepland-onderhoud-vrijdag-27-november-2026"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=dc2189dc56f04ce7a9d6643030d15095",
-   "slots": [
-    {
-     "areas": "MANASSEZEGENWEG, GOEDEZORGWEG, GOEDE GEVINGENWEG, CLAUDIA WENSWEG, BOVEN VERWACHTINGWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-11-27",
-     "district": "Paramaribo",
-     "from": "08:30",
-     "to": "12:30"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud vrijdag 27 november 2026",
-   "url": "https://nvebs.com/nieuws/1663/gepland-onderhoud-vrijdag-27-november-2026"
   },
   {
    "date": "2026-11-28",
@@ -68,6 +51,23 @@
    "text": "",
    "title": "Gepland onderhoud zondag 29 november 2026",
    "url": "https://nvebs.com/nieuws/1666/gepland-onderhoud-zondag-29-november-2026"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=e0b89ee597b3495287b28a6872277a0a",
+   "slots": [
+    {
+     "areas": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN LEIDING LEIDING 11 EN LEIDING 9A, LEIDING 11, LEIDING 10A, LEIDING 10, ANTON BUDELSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-02",
+     "district": "Wanica",
+     "from": "09:00",
+     "to": "12:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud woensdag 2 december 2026",
+   "url": "https://nvebs.com/nieuws/1667/gepland-onderhoud-woensdag-2-december-2026"
   },
   {
    "date": "2026-12-29",

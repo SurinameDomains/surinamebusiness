@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-11-30T11:51:00+00:00",
+   "source": "Starnieuws",
+   "title": "Een hogere kredietrating is geen bewijs van behoorlijk bestuur",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95090"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-30T09:11:47+00:00",
+   "source": "Suriname Herald",
+   "title": "Achterblijvende kinderen betalen emotionele prijs van migratie",
+   "url": "https://www.srherald.com/suriname/2026/11/30/achterblijvende-kinderen-betalen-emotionele-prijs-van-migratie/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-30T08:57:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Abdoelgafoer trots op nieuwe mijlpaal Staatsolie",
+   "url": "https://dwtonline.com/abdoelgafoer-trots-op-nieuwe-mijlpaal-staatsolie/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-30T04:26:19+00:00",
+   "source": "Suriname Herald",
+   "title": "Krediet groeit met 24,6 procent, terwijl spaarrente daalt",
+   "url": "https://www.srherald.com/suriname/2026/11/30/krediet-groeit-met-246-procent-terwijl-spaarrente-daalt/"
+  },
+  {
+   "econ": false,
    "published": "2026-11-30T00:44:44+00:00",
    "source": "Suriname Herald",
    "title": "Vijftien bureautafels uit één boomstam: Inheemse dorpen creëren eigen werkgelegenheid",
@@ -391,38 +419,17 @@
    "source": "Dagblad Suriname",
    "title": "Politie kan weer tanken na stopzetting brandstoflevering",
    "url": "https://www.dbsuriname.com/2026/11/26/politie-kan-weer-tanken-na-stopzetting-brandstoflevering/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T13:00:28+00:00",
-   "source": "Suriname Herald",
-   "title": "Soeropawiro: geen primair bos beschikbaar voor grootschalige landbouw",
-   "url": "https://www.srherald.com/suriname/2026/11/26/soeropawiro-geen-primair-bos-beschikbaar-voor-grootschalige-landbouw/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T09:52:00+00:00",
-   "source": "Starnieuws",
-   "title": "Suriname sluit zich aan bij gezondheidsalliantie PAHO, Wereldbank en IDB",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95038"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T06:11:03+00:00",
-   "source": "Suriname Herald",
-   "title": "Trump verrast Brazilië met nieuwe importheffingen op vliegtuigen en suiker",
-   "url": "https://www.srherald.com/buitenland/2026/11/26/trump-verrast-brazilie-met-nieuwe-importheffingen-op-vliegtuigen-en-suiker/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T01:48:00+00:00",
-   "source": "Starnieuws",
-   "title": "VN waarschuwt Suriname voor groeiende ongelijkheid door olie-inkomsten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95028"
   }
  ],
- "fetched_at": "2026-11-30T04:11:02+00:00",
+ "fetched_at": "2026-11-30T16:09:37+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-11-30T08:57:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Abdoelgafoer trots op nieuwe mijlpaal Staatsolie",
+   "url": "https://dwtonline.com/abdoelgafoer-trots-op-nieuwe-mijlpaal-staatsolie/"
+  },
   {
    "econ": false,
    "published": "2026-11-29T09:58:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "Petronas-CEO naar Suriname: investeringsbesluit Sloanea-gasveld Blok 52 in zicht",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/94957"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-21T02:01:36+00:00",
-   "source": "Suriname Herald",
-   "title": "Unicef: Suriname moet olierijkdom omzetten in betere toekomst voor kinderen",
-   "url": "https://www.srherald.com/suriname/2026/11/20/unicef-suriname-moet-olierijkdom-omzetten-in-betere-toekomst-voor-kinderen/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-30T04:10:38+00:00",
+   "fetched_at": "2026-11-30T16:09:35+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 13,
-   "fetched_at": "2026-11-30T04:10:34+00:00",
+   "fetched_at": "2026-11-30T16:09:32+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-30T04:10:37+00:00",
+   "fetched_at": "2026-11-30T16:09:35+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-30T04:11:01+00:00",
+   "fetched_at": "2026-11-30T16:09:36+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-30T04:10:35+00:00",
+   "fetched_at": "2026-11-30T16:09:34+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-30T04:11:02+00:00",
+   "fetched_at": "2026-11-30T16:09:37+00:00",
    "ok": true
   }
  }
