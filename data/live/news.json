@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-11-30T00:44:44+00:00",
+   "source": "Suriname Herald",
+   "title": "Vijftien bureautafels uit één boomstam: Inheemse dorpen creëren eigen werkgelegenheid",
+   "url": "https://www.srherald.com/suriname/2026/11/29/vijftien-bureautafels-uit-een-boomstam-inheemse-dorpen-creeren-eigen-werkgelegenheid/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T23:33:34+00:00",
+   "source": "Dagblad Suriname",
+   "title": "ECD voert controles uit en pakt prijsopdrijving aan",
+   "url": "https://www.dbsuriname.com/2026/11/29/ecd-voert-controles-uit-en-pakt-prijsopdrijving-aan/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-29T23:22:00+00:00",
+   "source": "Starnieuws",
+   "title": "Ondanks economische groei zes sectoren nog onder niveau van 2015",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95095"
+  },
+  {
+   "econ": false,
    "published": "2026-11-29T22:42:00+00:00",
    "source": "Dagblad Suriname",
    "title": "Hoofdrolspelers ‘The Hangover’ verzilveren kaskraker met gezamenlijke salarisonderhandeling",
@@ -398,30 +419,9 @@
    "source": "Starnieuws",
    "title": "VN waarschuwt Suriname voor groeiende ongelijkheid door olie-inkomsten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95028"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T22:53:00+00:00",
-   "source": "Starnieuws",
-   "title": "Surinames verarmde Srefidensi huldigt olie- en gaseldorado",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95034"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T22:19:06+00:00",
-   "source": "Suriname Herald",
-   "title": "Vier vrouwen voorlopig vrij in oplichtingszaak bank: drie werkzaam bij Sozavo",
-   "url": "https://www.srherald.com/suriname/2026/11/25/vier-vrouwen-voorlopig-vrij-in-oplichtingszaak-bank-drie-werkzaam-bij-sozavo/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-25T21:03:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Zestien nieuwe junior deurwaarders voor Belastingdienst",
-   "url": "https://dwtonline.com/zestien-nieuwe-junior-deurwaarders-voor-belastingdienst/"
   }
  ],
- "fetched_at": "2026-11-29T22:53:29+00:00",
+ "fetched_at": "2026-11-30T04:11:02+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-29T22:53:27+00:00",
+   "fetched_at": "2026-11-30T04:10:38+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 13,
-   "fetched_at": "2026-11-29T22:53:25+00:00",
+   "fetched_at": "2026-11-30T04:10:34+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-29T22:53:26+00:00",
+   "fetched_at": "2026-11-30T04:10:37+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-29T22:53:28+00:00",
+   "fetched_at": "2026-11-30T04:11:01+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-29T22:53:26+00:00",
+   "fetched_at": "2026-11-30T04:10:35+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-29T22:53:29+00:00",
+   "fetched_at": "2026-11-30T04:11:02+00:00",
    "ok": true
   }
  }
