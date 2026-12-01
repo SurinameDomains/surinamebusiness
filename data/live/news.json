@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-01T04:49:36+00:00",
+   "source": "Suriname Herald",
+   "title": "Adhin: uitblijven antiwitwaswetten kan internationaal bankverkeer belemmeren",
+   "url": "https://www.srherald.com/suriname/2026/12/01/adhin-uitblijven-antiwitwaswetten-kan-internationaal-bankverkeer-belemmeren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-11-30T19:10:42+00:00",
+   "source": "de Ware Tijd",
+   "title": "Hainan trekt steeds meer buitenlandse investeerders aan",
+   "url": "https://dwtonline.com/hainan-trekt-steeds-meer-buitenlandse-investeerders-aan/"
+  },
+  {
+   "econ": false,
    "published": "2026-11-30T11:51:00+00:00",
    "source": "Starnieuws",
    "title": "Een hogere kredietrating is geen bewijs van behoorlijk bestuur",
@@ -405,24 +419,17 @@
    "source": "Suriname Herald",
    "title": "Staatsolie ziet na investeringsbesluit ruimte voor twee nieuwe offshoreprojecten",
    "url": "https://www.srherald.com/suriname/2026/11/26/staatsolie-ziet-na-investeringsbesluit-ruimte-voor-twee-nieuwe-offshoreprojecten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T14:06:40+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname sluit vijfjarig akkoord met VN voor economische groei en betere leefomstandigheden",
-   "url": "https://www.srherald.com/suriname/2026/11/26/suriname-sluit-vijfjarig-akkoord-met-vn-voor-economische-groei-en-betere-leefomstandigheden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T13:03:45+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Politie kan weer tanken na stopzetting brandstoflevering",
-   "url": "https://www.dbsuriname.com/2026/11/26/politie-kan-weer-tanken-na-stopzetting-brandstoflevering/"
   }
  ],
- "fetched_at": "2026-11-30T16:09:37+00:00",
+ "fetched_at": "2026-12-01T07:16:39+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-11-30T22:16:23+00:00",
+   "source": "Suriname Herald",
+   "title": "Santokhi-Seenacherry eist openheid over miljardenlening: toezicht moet er zijn vóór oliegeld komt",
+   "url": "https://www.srherald.com/suriname/2026/11/30/santokhi-seenacherry-eist-openheid-over-miljardenlening-toezicht-moet-er-zijn-voor-oliegeld-komt/"
+  },
   {
    "econ": false,
    "published": "2026-11-30T08:57:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "Jagesar: olierijkdom kan Suriname welvarender maken, maar ook het leven fors duurder",
    "url": "https://www.srherald.com/suriname/2026/11/21/jagesar-olierijkdom-kan-suriname-welvarender-maken-maar-ook-het-leven-fors-duurder/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-21T03:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "Petronas-CEO naar Suriname: investeringsbesluit Sloanea-gasveld Blok 52 in zicht",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/94957"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-11-30T16:09:35+00:00",
+   "fetched_at": "2026-12-01T07:16:38+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-11-30T16:09:32+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-01T07:16:35+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-11-30T16:09:35+00:00",
+   "fetched_at": "2026-12-01T07:16:38+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-11-30T16:09:36+00:00",
+   "fetched_at": "2026-12-01T07:16:39+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-11-30T16:09:34+00:00",
+   "fetched_at": "2026-12-01T07:16:37+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-11-30T16:09:37+00:00",
+   "fetched_at": "2026-12-01T07:16:39+00:00",
    "ok": true
   }
  }
