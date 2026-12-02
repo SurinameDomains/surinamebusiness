@@ -2,6 +2,41 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-02T03:44:00+00:00",
+   "source": "Starnieuws",
+   "title": "DNA neemt Wet Rechtspraak Belastingzaken met 44 stemmen aan",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95130"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-01T21:56:13+00:00",
+   "source": "Suriname Herald",
+   "title": "ECD voert prijscontroles op met nieuwe apparatuur en extra voertuigen",
+   "url": "https://www.srherald.com/suriname/2026/12/01/ecd-voert-prijscontroles-op-met-nieuwe-apparatuur-en-extra-voertuigen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-01T18:47:29+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Belastingdienst informeert VSB over vernieuwing belastingwetgeving",
+   "url": "https://www.dbsuriname.com/2026/12/01/belastingdienst-informeert-vsb-over-vernieuwing-belastingwetgeving/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-01T18:14:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Studenten stellen: Surinaamse wetgeving niet gereed voor olie en gas",
+   "url": "https://dwtonline.com/studenten-stellen-surinaamse-wetgeving-niet-gereed-voor-olie-en-gas/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-01T13:48:00+00:00",
+   "source": "Starnieuws",
+   "title": "Economische vooruitzichten gunstig, maar er is veel huiswerk",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95115"
+  },
+  {
+   "econ": false,
    "published": "2026-12-01T04:49:36+00:00",
    "source": "Suriname Herald",
    "title": "Adhin: uitblijven antiwitwaswetten kan internationaal bankverkeer belemmeren",
@@ -384,45 +419,31 @@
    "source": "Starnieuws",
    "title": "KrakaWi vergt investering van US$ 1,6 miljard; regering wil ook Gas-to-Shore",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95049"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T16:13:55+00:00",
-   "source": "Suriname Herald",
-   "title": "Simons wil dat Petronas Surinaamse jongeren opleidt voor de gassector",
-   "url": "https://www.srherald.com/suriname/2026/11/26/simons-wil-dat-petronas-surinaamse-jongeren-opleidt-voor-de-gassector/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T16:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "Na KrakaWi: PETRONAS heeft groter gasproject en olieontwikkeling in het vizier",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95048"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T15:51:00+00:00",
-   "source": "Starnieuws",
-   "title": "Suriname krijgt eerste offshore gasproject: FID KrakaWi een feit",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95047"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T15:47:07+00:00",
-   "source": "Suriname Herald",
-   "title": "Petronas schat gasvoorraden in Blok 52 op bijna 4 biljoen kubieke voet",
-   "url": "https://www.srherald.com/suriname/2026/11/26/petronas-schat-gasvoorraden-in-blok-52-op-bijna-4-biljoen-kubieke-voet/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T15:25:03+00:00",
-   "source": "Suriname Herald",
-   "title": "Staatsolie ziet na investeringsbesluit ruimte voor twee nieuwe offshoreprojecten",
-   "url": "https://www.srherald.com/suriname/2026/11/26/staatsolie-ziet-na-investeringsbesluit-ruimte-voor-twee-nieuwe-offshoreprojecten/"
   }
  ],
- "fetched_at": "2026-12-01T07:16:39+00:00",
+ "fetched_at": "2026-12-02T04:58:23+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-02T01:45:00+00:00",
+   "source": "Starnieuws",
+   "title": "Debipersad herkozen als VES-voorzitter; aandacht voor beheer oliedollars",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95121"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-02T00:21:29+00:00",
+   "source": "Suriname Herald",
+   "title": "Olieproductie nadert, maar Surinaamse wetgeving schiet tekort",
+   "url": "https://www.srherald.com/suriname/2026/12/01/olieproductie-nadert-maar-surinaamse-wetgeving-schiet-tekort/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-01T18:14:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Studenten stellen: Surinaamse wetgeving niet gereed voor olie en gas",
+   "url": "https://dwtonline.com/studenten-stellen-surinaamse-wetgeving-niet-gereed-voor-olie-en-gas/"
+  },
   {
    "econ": false,
    "published": "2026-11-30T22:16:23+00:00",
@@ -681,58 +702,37 @@
    "source": "Suriname Herald",
    "title": "Scholieren stellen president Simons vragen over criminaliteit en kansen in oliesector",
    "url": "https://www.srherald.com/suriname/2026/11/21/scholieren-stellen-president-simons-vragen-over-criminaliteit-en-kansen-in-oliesector/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-21T20:06:21+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname zoekt Qatarese investeerders voor olie, infrastructuur en woningbouw",
-   "url": "https://www.srherald.com/suriname/2026/11/21/suriname-zoekt-qatarese-investeerders-voor-olie-infrastructuur-en-woningbouw/"
-  },
-  {
-   "econ": true,
-   "published": "2026-11-21T11:30:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Belastingdienst haalt BTW doelen, bereidt zich voor op olie en gas",
-   "url": "https://dwtonline.com/belastingdienst-haalt-btw-doelen-bereidt-zich-voor-op-olie-en-gas/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-21T03:00:17+00:00",
-   "source": "Suriname Herald",
-   "title": "Jagesar: olierijkdom kan Suriname welvarender maken, maar ook het leven fors duurder",
-   "url": "https://www.srherald.com/suriname/2026/11/21/jagesar-olierijkdom-kan-suriname-welvarender-maken-maar-ook-het-leven-fors-duurder/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-01T07:16:38+00:00",
+   "fetched_at": "2026-12-02T04:58:22+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-01T07:16:35+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-02T04:58:20+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-01T07:16:38+00:00",
+   "fetched_at": "2026-12-02T04:58:21+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-01T07:16:39+00:00",
+   "fetched_at": "2026-12-02T04:58:22+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-01T07:16:37+00:00",
+   "fetched_at": "2026-12-02T04:58:21+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-01T07:16:39+00:00",
+   "fetched_at": "2026-12-02T04:58:23+00:00",
    "ok": true
   }
  }

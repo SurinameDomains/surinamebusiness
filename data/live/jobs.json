@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T07:16:35+00:00",
+ "fetched_at": "2026-12-02T04:58:20+00:00",
  "items": [
   {
    "deadline": "2026-12-12",
@@ -78,16 +78,6 @@
   {
    "deadline": null,
    "employer": "TotalEnergies EP Suriname",
-   "id": "te-85976",
-   "location": "Suriname",
-   "published": "2026-11-05",
-   "source": "TotalEnergies",
-   "title": "Confirmed Exploration Geoscientist",
-   "url": "https://jobs.totalenergies.com/careers/JobDetail/Confirmed-Exploration-Geoscientist/85976"
-  },
-  {
-   "deadline": null,
-   "employer": "TotalEnergies EP Suriname",
    "id": "te-85629",
    "location": "Suriname",
    "published": "2026-10-27",
@@ -108,38 +98,38 @@
  "sources": {
   "Newmont": {
    "count": 3,
-   "fetched_at": "2026-12-01T07:16:23+00:00",
+   "fetched_at": "2026-12-02T04:58:11+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-01T07:16:21+00:00",
+   "fetched_at": "2026-12-02T04:58:09+00:00",
    "ok": true
   },
   "TotalEnergies": {
-   "count": 5,
-   "fetched_at": "2026-12-01T07:16:28+00:00",
+   "count": 4,
+   "fetched_at": "2026-12-02T04:58:15+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-01T07:16:35+00:00",
+   "fetched_at": "2026-12-02T04:58:20+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-01T07:16:31+00:00",
+   "fetched_at": "2026-12-02T04:58:18+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-01T07:16:32+00:00",
+   "failed_at": "2026-12-02T04:58:18+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-01T07:16:33+00:00",
+   "fetched_at": "2026-12-02T04:58:19+00:00",
    "ok": true
   }
  }

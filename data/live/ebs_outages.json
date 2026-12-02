@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-12-01T07:16:48+00:00",
+ "fetched_at": "2026-12-02T04:58:32+00:00",
  "notices": [
-  {
-   "date": "2026-11-28",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=0ad39ef76e484b1d88a546c9c0273fea",
-   "slots": [
-    {
-     "areas": "GEDEELTE KRAKKAWEG TUSSEN CABENDADORP EN AVOBAKAWEG, GEDEELTE AVOBAKAWEG TUSSEN KRAKKAWEG EN WEG NAAR BABUNHOL EN ALLE ZIJWEGEN DIE VOORKOMEN IN DEZE GEBIEDEN.",
-     "date": "2026-11-28",
-     "district": "Para/ Brokopondo",
-     "from": "08:00",
-     "to": "15:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud zaterdag 28 november 2026",
-   "url": "https://nvebs.com/nieuws/1664/gepland-onderhoud-zaterdag-28-november-2026"
-  },
   {
    "date": "2026-11-29",
    "kind": "planned",
@@ -51,6 +34,23 @@
    "text": "",
    "title": "Gepland onderhoud woensdag 2 december 2026",
    "url": "https://nvebs.com/nieuws/1667/gepland-onderhoud-woensdag-2-december-2026"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795",
+   "slots": [
+    {
+     "areas": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN KARIMANWEG EN SATHOEWEG, BABOE G. SEWRAJSINGHWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-03",
+     "district": "Wanica/ Paramaribo",
+     "from": "09:00",
+     "to": "14:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud donderdag 3 december 2026",
+   "url": "https://nvebs.com/nieuws/1668/gepland-onderhoud-donderdag-3-december-2026"
   },
   {
    "date": "2026-12-29",

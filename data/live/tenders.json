@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-01T07:16:16+00:00",
+ "fetched_at": "2026-12-02T04:58:06+00:00",
  "items": [
+  {
+   "buyer": "Support to Safety Nets for Vulnerable Populations in Suriname",
+   "deadline": "2026-12-16",
+   "id": "idb-39873",
+   "kind": "",
+   "lang": "en",
+   "published": "2026-11-30",
+   "source": "IDB",
+   "title": "AMENDMENT - RFI Potential Implementation Partner for the Early Childhood Development (ECD) Intervention for FBZwHH Households",
+   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000783-1555610092-82"
+  },
   {
    "buyer": "Staatsolie Maatschappij Suriname N.V.",
    "deadline": "2026-12-08",
@@ -326,23 +337,23 @@
  ],
  "sources": {
   "IDB": {
-   "count": 33,
-   "fetched_at": "2026-12-01T07:16:16+00:00",
+   "count": 32,
+   "fetched_at": "2026-12-02T04:58:06+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-12-01T07:16:16+00:00",
+   "fetched_at": "2026-12-02T04:58:05+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-01T07:16:16+00:00",
+   "fetched_at": "2026-12-02T04:58:06+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-01T07:16:15+00:00",
+   "fetched_at": "2026-12-02T04:58:05+00:00",
    "ok": true
   }
  }
