@@ -494,6 +494,17 @@
     37.506
    ],
    "gold": 3653.2
+  },
+  "2026-12-02": {
+   "EUR": [
+    40.277,
+    41.273
+   ],
+   "USD": [
+    37.325,
+    37.713
+   ],
+   "gold": 3631.7
   }
  },
  "note": "CBvS weighted average rates, giraal buy/sell"

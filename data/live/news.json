@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-03T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "GranMorgu voor 50 procent voltooid; boringen starten in januari",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95143"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-03T03:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "‘El Dorado is een Chinees’ (2/slot): ‘In de goudvelden is de winst 200 tot 300 procent, zo ook het risico’",
+   "url": "https://dwtonline.com/el-dorado-is-een-chinees-2-slot-in-de-goudvelden-is-de-winst-200-tot-300-procent-zo-ook-het-risico/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-02T21:04:13+00:00",
+   "source": "Suriname Herald",
+   "title": "Britse exportkredietagentschap biedt Suriname financieringsmogelijkheden tot US$ 300 miljoen",
+   "url": "https://www.srherald.com/suriname/2026/12/02/britse-exportkredietagentschap-biedt-suriname-financieringsmogelijkheden-tot-us-300-miljoen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-02T17:29:00+00:00",
+   "source": "Starnieuws",
+   "title": "Twee verdachten aangehouden na vondst lichaam in goudgebied Silla",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95138"
+  },
+  {
+   "econ": false,
    "published": "2026-12-02T03:44:00+00:00",
    "source": "Starnieuws",
    "title": "DNA neemt Wet Rechtspraak Belastingzaken met 44 stemmen aan",
@@ -391,38 +419,24 @@
    "source": "Starnieuws",
    "title": "FID Blok 52: Mega-uitdaging voor mega-olie- en gasprojecten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95050"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T21:52:21+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Ontwikkeling Sloanea-gasveld Blok 52 moet kansen bieden voor bevolking en bedrijven",
-   "url": "https://www.dbsuriname.com/2026/11/26/ontwikkeling-sloanea-gasveld-blok-52-moet-kansen-bieden-voor-bevolking-en-bedrijven/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T19:51:31+00:00",
-   "source": "de Ware Tijd",
-   "title": "Petronas en Staatsolie nemen FID voor Sloanea-gasveld; eerste gasproductie in 2030",
-   "url": "https://dwtonline.com/petronas-en-staatsolie-nemen-fid-voor-sloanea-gasveld-eerste-gasproductie-in-2030/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T17:56:00+00:00",
-   "source": "Starnieuws",
-   "title": "Kraka Wi krijgt tien jaar belastingvrijstelling; financiering Staatsolie rond",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95051"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T16:42:00+00:00",
-   "source": "Starnieuws",
-   "title": "KrakaWi vergt investering van US$ 1,6 miljard; regering wil ook Gas-to-Shore",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95049"
   }
  ],
- "fetched_at": "2026-12-02T04:58:23+00:00",
+ "fetched_at": "2026-12-03T04:53:01+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-03T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "GranMorgu voor 50 procent voltooid; boringen starten in januari",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95143"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-02T11:38:00+00:00",
+   "source": "Starnieuws",
+   "title": "NMA erkent vervuiling en explosiegevaar na olielekkage Waterland, maar sanering blijft uit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95132"
+  },
   {
    "econ": false,
    "published": "2026-12-02T01:45:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Suriname Herald",
    "title": "PALU vreest dat Surinaamse oliemiljarden bij kleine groep belanden",
    "url": "https://www.srherald.com/suriname/2026/11/24/palu-vreest-dat-surinaamse-oliemiljarden-bij-kleine-groep-belanden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-22T03:04:46+00:00",
-   "source": "Suriname Herald",
-   "title": "Van Dijk-Silos: Suriname onvoldoende voorbereid op olie-inkomsten en risico verscherpt financieel toezicht",
-   "url": "https://www.srherald.com/suriname/2026/11/22/van-dijk-silos-suriname-onvoldoende-voorbereid-op-olie-inkomsten-en-risico-verscherpt-financieel-toezicht/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-21T23:09:10+00:00",
-   "source": "Suriname Herald",
-   "title": "Scholieren stellen president Simons vragen over criminaliteit en kansen in oliesector",
-   "url": "https://www.srherald.com/suriname/2026/11/21/scholieren-stellen-president-simons-vragen-over-criminaliteit-en-kansen-in-oliesector/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-02T04:58:22+00:00",
+   "fetched_at": "2026-12-03T04:52:59+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-02T04:58:20+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-03T04:52:57+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-02T04:58:21+00:00",
+   "fetched_at": "2026-12-03T04:52:59+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-02T04:58:22+00:00",
+   "fetched_at": "2026-12-03T04:53:00+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-02T04:58:21+00:00",
+   "fetched_at": "2026-12-03T04:52:58+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-02T04:58:23+00:00",
+   "fetched_at": "2026-12-03T04:53:01+00:00",
    "ok": true
   }
  }
