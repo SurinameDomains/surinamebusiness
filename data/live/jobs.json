@@ -1,6 +1,22 @@
 {
- "fetched_at": "2026-12-04T05:52:49+00:00",
+ "fetched_at": "2026-12-04T14:42:30+00:00",
  "items": [
+  {
+   "employer": "Ministerie van Olie, Gas en Milieu",
+   "id": "gov-166116",
+   "published": "2026-12-04",
+   "source": "gov.sr",
+   "title": "NATIONAL TRANSPARENCY EXPERT (NTE)",
+   "url": "https://gov.sr/vacature/national-transparency-expert-nte/"
+  },
+  {
+   "employer": "Ministerie van Olie, Gas en Milieu",
+   "id": "gov-166107",
+   "published": "2026-12-04",
+   "source": "gov.sr",
+   "title": "Communications, Engagement & Systems Support Expert",
+   "url": "https://gov.sr/vacature/communications-engagement-systems-support-expert/"
+  },
   {
    "deadline": "2026-12-12",
    "employer": "UNDP Suriname",
@@ -88,38 +104,38 @@
  "sources": {
   "Newmont": {
    "count": 2,
-   "fetched_at": "2026-12-04T05:52:39+00:00",
+   "fetched_at": "2026-12-04T14:42:18+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-04T05:52:37+00:00",
+   "fetched_at": "2026-12-04T14:42:16+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 4,
-   "fetched_at": "2026-12-04T05:52:43+00:00",
+   "fetched_at": "2026-12-04T14:42:23+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-04T05:52:49+00:00",
+   "fetched_at": "2026-12-04T14:42:30+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-04T05:52:46+00:00",
+   "fetched_at": "2026-12-04T14:42:25+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-04T05:52:46+00:00",
+   "failed_at": "2026-12-04T14:42:26+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-04T05:52:47+00:00",
+   "fetched_at": "2026-12-04T14:42:27+00:00",
    "ok": true
   }
  }

@@ -1,51 +1,51 @@
 {
  "banks": [
   {
-   "date": "03-12-2026",
+   "date": "04-12-2026",
    "eur": [
     40.426,
-    41.273
+    40.991
    ],
-   "fetched_at": "2026-12-04T05:52:57+00:00",
+   "fetched_at": "2026-12-04T14:42:41+00:00",
    "key": "finabank",
    "live": true,
    "name": "Finabank",
    "url": "https://www.finabanknv.com/service-desk/koersen-rates/",
    "usd": [
     37.1,
-    37.773
+    37.74
    ]
   },
   {
    "date": "",
    "eur": [
-    40.5,
-    41.27
+    40.3,
+    41.0
    ],
-   "fetched_at": "2026-12-04T05:52:58+00:00",
+   "fetched_at": "2026-12-04T14:42:42+00:00",
    "key": "hakrinbank",
    "live": true,
    "name": "Hakrinbank",
    "url": "https://www.hakrinbank.com/en/private/foreign-exchange/",
    "usd": [
-    37.3,
-    37.77
+    37.25,
+    37.74
    ]
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "eur": [
-    40.03,
-    40.85
+    39.96,
+    40.77
    ],
-   "fetched_at": "2026-12-04T05:52:59+00:00",
+   "fetched_at": "2026-12-04T14:42:43+00:00",
    "key": "dsb",
    "live": true,
    "name": "De Surinaamsche Bank (DSB)",
    "url": "https://www.dsb.sr/",
    "usd": [
-    37.01,
-    37.77
+    36.99,
+    37.74
    ]
   },
   {
@@ -65,21 +65,21 @@
    ]
   },
   {
-   "date": "Donderdag 03 december 2026",
+   "date": "Vrijdag 04 december 2026",
    "eur": [
-    40.277,
-    41.273
+    40.175,
+    40.991
    ],
-   "fetched_at": "2026-12-04T05:52:59+00:00",
+   "fetched_at": "2026-12-04T14:42:44+00:00",
    "key": "godo",
    "live": true,
    "name": "Godo",
    "url": "https://www.godo.sr/",
    "usd": [
-    37.325,
-    37.773
+    37.097,
+    37.74
    ]
   }
  ],
- "fetched_at": "2026-12-04T05:52:59+00:00"
+ "fetched_at": "2026-12-04T14:42:44+00:00"
 }
