@@ -1,6 +1,26 @@
 {
- "fetched_at": "2026-12-03T04:52:39+00:00",
+ "fetched_at": "2026-12-04T05:52:35+00:00",
  "items": [
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-165993",
+   "lang": "nl",
+   "published": "2026-12-03",
+   "source": "gov.sr",
+   "title": "Het vervangen van de overkluizing op de hoek van de Martin Luther Kingweg en Tout Lui Fautkanaalweg en het verrichten van de bijkomende werkzaamheden in het district Wanica",
+   "url": "https://gov.sr/aanbestedingen/het-vervangen-van-de-overkluizing-op-de-hoek-van-de-martin-luther-kingweg-en-tout-lui-fautkanaalweg-en-het-verrichten-van-de-bijkomende-werkzaamheden-in-het-district-wanica/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-165990",
+   "lang": "nl",
+   "published": "2026-12-03",
+   "source": "gov.sr",
+   "title": "Het opruimen van zwerfvuil en illegale vuilstortplaatsen in Paramaribo en Wanica middels inzet van pick up’s ten behoeve van de afdeling Vuilophaal van het ministerie van Openbare werken en Ruimtelijke Ordening",
+   "url": "https://gov.sr/aanbestedingen/het-opruimen-van-zwerfvuil-en-illegale-vuilstortplaatsen-in-paramaribo-en-wanica-middels-inzet-van-pick-ups-ten-behoeve-van-de-afdeling-vuilophaal-van-het-ministerie-van-openbare-werken-en-ruimtelij-2/"
+  },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
    "deadline": null,
@@ -104,17 +124,6 @@
    "url": "https://gov.sr/aanbestedingen/het-versterken-van-de-waterkerende-dam-en-het-aanbrengen-van-een-houten-beschoeiing-te-kronenburg-en-goede-vriendschap-aan-de-rechetroever-van-de-commewijnerivier-in-het-district-commewijne/"
   },
   {
-   "buyer": "Fiscal Support Program to Regain Growth",
-   "deadline": "2026-12-10",
-   "id": "idb-39456",
-   "kind": "Goods",
-   "lang": "en",
-   "published": "2026-10-29",
-   "source": "IDB",
-   "title": "Purchase of new vehicles for DoTC",
-   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1922759013-1202"
-  },
-  {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
    "deadline": null,
    "id": "gov-164081",
@@ -133,6 +142,17 @@
    "source": "gov.sr",
    "title": "het leveren van laptops en desktop met toebehoren tbv het directoraat Ruimtelijke Ordening van het ministerie van Openbare werken en Ruimtelijke Ordening",
    "url": "https://gov.sr/aanbestedingen/het-leveren-van-laptops-en-desktop-met-toebehoren-tbv-het-directoraat-ruimtelijke-ordening-van-het-ministerie-van-openbare-werken-en-ruimtelijke-ordening/"
+  },
+  {
+   "buyer": "Fiscal Support Program to Regain Growth",
+   "deadline": "2026-12-10",
+   "id": "idb-39456",
+   "kind": "Goods",
+   "lang": "en",
+   "published": "2026-10-29",
+   "source": "IDB",
+   "title": "Purchase of new vehicles for DoTC",
+   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1922759013-1202"
   },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -308,22 +328,22 @@
  "sources": {
   "IDB": {
    "count": 32,
-   "fetched_at": "2026-12-03T04:52:39+00:00",
+   "fetched_at": "2026-12-04T05:52:35+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-12-03T04:52:39+00:00",
+   "fetched_at": "2026-12-04T05:52:34+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-03T04:52:39+00:00",
+   "fetched_at": "2026-12-04T05:52:35+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-03T04:52:38+00:00",
+   "fetched_at": "2026-12-04T05:52:34+00:00",
    "ok": true
   }
  }
