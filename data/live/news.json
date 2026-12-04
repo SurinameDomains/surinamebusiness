@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-04T21:15:13+00:00",
+   "source": "de Ware Tijd",
+   "title": "‘Granmorgu begint vorm te krijgen in Suriname’",
+   "url": "https://dwtonline.com/granmorgu-begint-vorm-te-krijgen-in-suriname/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-04T15:02:55+00:00",
+   "source": "Suriname Herald",
+   "title": "Bromfietser overleden na botsing tegen EBS-paal in Nickerie",
+   "url": "https://www.srherald.com/suriname/2026/12/04/bromfietser-overleden-na-botsing-tegen-ebs-paal-in-nickerie/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-04T13:35:00+00:00",
    "source": "Dagblad Suriname",
    "title": "Belastingdienst krijgt internationale ondersteuning bij aanpak belastingontduiking",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "Kluis met vermoedelijk USD 100.000 buitgemaakt bij goudopkoopbedrijf",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95061"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T11:18:58+00:00",
-   "source": "Suriname Herald",
-   "title": "OM eist 24 maanden cel tegen Arnold V. voor medeplichtigheid aan gewapende goudroof",
-   "url": "https://www.srherald.com/suriname/2026/11/27/om-eist-24-maanden-cel-tegen-arnold-v-voor-medeplichtigheid-aan-gewapende-goudroof/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T09:53:00+00:00",
-   "source": "Starnieuws",
-   "title": "Staatsolie raamt inkomsten uit KrakaWi voor de Staat op US$ 7 miljard",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95060"
   }
  ],
- "fetched_at": "2026-12-04T14:42:34+00:00",
+ "fetched_at": "2026-12-04T22:28:07+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-04T21:15:13+00:00",
+   "source": "de Ware Tijd",
+   "title": "‘Granmorgu begint vorm te krijgen in Suriname’",
+   "url": "https://dwtonline.com/granmorgu-begint-vorm-te-krijgen-in-suriname/"
+  },
   {
    "econ": false,
    "published": "2026-12-04T12:17:54+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "KrakaWi vergt investering van US$ 1,6 miljard; regering wil ook Gas-to-Shore",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95049"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T16:13:55+00:00",
-   "source": "Suriname Herald",
-   "title": "Simons wil dat Petronas Surinaamse jongeren opleidt voor de gassector",
-   "url": "https://www.srherald.com/suriname/2026/11/26/simons-wil-dat-petronas-surinaamse-jongeren-opleidt-voor-de-gassector/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-04T14:42:32+00:00",
+   "fetched_at": "2026-12-04T22:28:06+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-04T14:42:30+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-04T22:28:04+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-04T14:42:31+00:00",
+   "fetched_at": "2026-12-04T22:28:05+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-04T14:42:33+00:00",
+   "fetched_at": "2026-12-04T22:28:06+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-04T14:42:31+00:00",
+   "fetched_at": "2026-12-04T22:28:05+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-04T14:42:34+00:00",
+   "fetched_at": "2026-12-04T22:28:07+00:00",
    "ok": true
   }
  }
