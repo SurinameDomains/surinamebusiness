@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-05T10:03:00+00:00",
+   "source": "Starnieuws",
+   "title": "Stabiele koers, stijgende prijzen: DNA bezorgd over koopkracht en ongelijkheid",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95173"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T09:21:05+00:00",
+   "source": "Suriname Herald",
+   "title": "Betterson wil weten of spaargeld bij alle kredietinstellingen in Suriname veilig is",
+   "url": "https://www.srherald.com/suriname/2026/12/05/betterson-wil-weten-of-spaargeld-bij-alle-kredietinstellingen-in-suriname-veilig-is/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T08:57:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Man Mit’ Man wil investeren in sterke en evenwichtige mannen",
+   "url": "https://dwtonline.com/man-mit-man-wil-investeren-in-sterke-en-evenwichtige-mannen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T04:09:00+00:00",
+   "source": "Starnieuws",
+   "title": "Parmessar: Toekomstige olie- en gasovereenkomsten behoeven goedkeuring DNA",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
+  },
+  {
+   "econ": false,
    "published": "2026-12-05T03:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Tax Holiday Petronas mogelijk uit Investeringswet 2002: ‘Belastingen moeten niet in een contract geregeld worden’",
@@ -391,38 +419,17 @@
    "source": "Dagblad Suriname",
    "title": "Kluis gestolen bij goudopkoopbedrijf aan Ringweg Zuid",
    "url": "https://www.dbsuriname.com/2026/11/27/kluis-gestolen-bij-goudopkoopbedrijf-aan-ringweg-zuid/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T15:51:00+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Pinnen op krediet: De vier ruiters van de begroting",
-   "url": "https://www.dbsuriname.com/2026/11/27/pinnen-op-krediet-de-vier-ruiters-van-de-begroting/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T15:45:05+00:00",
-   "source": "Suriname Herald",
-   "title": "DNA-leden verwelkomen Petronas-FID, maar eisen inzage in contracten",
-   "url": "https://www.srherald.com/suriname/2026/11/27/dna-leden-verwelkomen-petronas-fid-maar-eisen-inzage-in-contracten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T14:37:00+00:00",
-   "source": "Starnieuws",
-   "title": "‘Kleinschalige’ goudwinning en de gevaren voor mens en milieu",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95040"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T13:00:43+00:00",
-   "source": "Suriname Herald",
-   "title": "Brunings wil groot deel olie- en gasinkomsten inzetten voor milieubescherming",
-   "url": "https://www.srherald.com/suriname/2026/11/27/brunings-wil-groot-deel-olie-en-gasinkomsten-inzetten-voor-milieubescherming/"
   }
  ],
- "fetched_at": "2026-12-05T03:49:36+00:00",
+ "fetched_at": "2026-12-05T13:15:06+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-05T04:09:00+00:00",
+   "source": "Starnieuws",
+   "title": "Parmessar: Toekomstige olie- en gasovereenkomsten behoeven goedkeuring DNA",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
+  },
   {
    "econ": false,
    "published": "2026-12-05T03:00:00+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Petronas en Staatsolie nemen FID voor Sloanea-gasveld; eerste gasproductie in 2030",
    "url": "https://dwtonline.com/petronas-en-staatsolie-nemen-fid-voor-sloanea-gasveld-eerste-gasproductie-in-2030/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T17:56:00+00:00",
-   "source": "Starnieuws",
-   "title": "Kraka Wi krijgt tien jaar belastingvrijstelling; financiering Staatsolie rond",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95051"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-05T03:49:25+00:00",
+   "fetched_at": "2026-12-05T13:15:05+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-05T03:49:07+00:00",
+   "count": 13,
+   "fetched_at": "2026-12-05T13:15:02+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-05T03:49:25+00:00",
+   "fetched_at": "2026-12-05T13:15:04+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-05T03:49:35+00:00",
+   "fetched_at": "2026-12-05T13:15:05+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-05T03:49:08+00:00",
+   "fetched_at": "2026-12-05T13:15:04+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-05T03:49:36+00:00",
+   "fetched_at": "2026-12-05T13:15:06+00:00",
    "ok": true
   }
  }
