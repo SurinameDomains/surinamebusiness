@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-05T21:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
+   "url": "https://dwtonline.com/bedrijfsleven-vraagt-om-transparant-investeringsbeleid-ook-wij-lopen-aanzienlijke-risicos-bij-investeringen-in-local-content/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T19:47:48+00:00",
+   "source": "Suriname Herald",
+   "title": "Lau wil voorkomen dat banken extra kosten doorberekenen aan rekeninghouders",
+   "url": "https://www.srherald.com/suriname/2026/12/05/lau-wil-voorkomen-dat-banken-extra-kosten-doorberekenen-aan-rekeninghouders/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T17:54:00+00:00",
+   "source": "Starnieuws",
+   "title": "Suriname betrokken bij Mercosur-top, verdeeldheid zet toekomst handelsblok onder druk",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95179"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T16:36:35+00:00",
+   "source": "Suriname Herald",
+   "title": "Brunings: Suriname kan 60 procent van olie- en gasopbrengsten ontvangen",
+   "url": "https://www.srherald.com/suriname/2026/12/05/brunings-suriname-kan-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-05T10:03:00+00:00",
    "source": "Starnieuws",
    "title": "Stabiele koers, stijgende prijzen: DNA bezorgd over koopkracht en ongelijkheid",
@@ -391,38 +419,24 @@
    "source": "Starnieuws",
    "title": "De aanneming van de AWB en bijzondere opsporing in belastingzaken",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95063"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T16:49:00+00:00",
-   "source": "Suriname Herald",
-   "title": "Inbrekers kraken kluis goudopkoopbedrijf aan Ringweg-Zuid: vermoedelijk US$ 100.000 buitgemaakt",
-   "url": "https://www.srherald.com/suriname/2026/11/27/inbrekers-kraken-kluis-goudopkoopbedrijf-aan-ringweg-zuid-vermoedelijk-us-100-000-buitgemaakt/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T16:06:01+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Staatsolie raamt staatsinkomsten uit KrakaWi op 7 miljard US dollar",
-   "url": "https://www.dbsuriname.com/2026/11/27/staatsolie-raamt-staatsinkomsten-uit-krakawi-op-7-miljard-us-dollar/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T16:01:53+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Minister Baasaron voert prijscontroles basisgoederen op",
-   "url": "https://www.dbsuriname.com/2026/11/27/minister-baasaron-voert-prijscontroles-basisgoederen-op/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T15:59:02+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Kluis gestolen bij goudopkoopbedrijf aan Ringweg Zuid",
-   "url": "https://www.dbsuriname.com/2026/11/27/kluis-gestolen-bij-goudopkoopbedrijf-aan-ringweg-zuid/"
   }
  ],
- "fetched_at": "2026-12-05T13:15:06+00:00",
+ "fetched_at": "2026-12-05T21:29:06+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-05T21:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
+   "url": "https://dwtonline.com/bedrijfsleven-vraagt-om-transparant-investeringsbeleid-ook-wij-lopen-aanzienlijke-risicos-bij-investeringen-in-local-content/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-05T16:36:35+00:00",
+   "source": "Suriname Herald",
+   "title": "Brunings: Suriname kan 60 procent van olie- en gasopbrengsten ontvangen",
+   "url": "https://www.srherald.com/suriname/2026/12/05/brunings-suriname-kan-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
+  },
   {
    "econ": false,
    "published": "2026-12-05T04:09:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "FID Blok 52: Mega-uitdaging voor mega-olie- en gasprojecten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95050"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T21:52:21+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Ontwikkeling Sloanea-gasveld Blok 52 moet kansen bieden voor bevolking en bedrijven",
-   "url": "https://www.dbsuriname.com/2026/11/26/ontwikkeling-sloanea-gasveld-blok-52-moet-kansen-bieden-voor-bevolking-en-bedrijven/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T19:51:31+00:00",
-   "source": "de Ware Tijd",
-   "title": "Petronas en Staatsolie nemen FID voor Sloanea-gasveld; eerste gasproductie in 2030",
-   "url": "https://dwtonline.com/petronas-en-staatsolie-nemen-fid-voor-sloanea-gasveld-eerste-gasproductie-in-2030/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-05T13:15:05+00:00",
+   "fetched_at": "2026-12-05T21:29:06+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-12-05T13:15:02+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-05T21:29:04+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-05T13:15:04+00:00",
+   "fetched_at": "2026-12-05T21:29:05+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-05T13:15:05+00:00",
+   "fetched_at": "2026-12-05T21:29:06+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-05T13:15:04+00:00",
+   "fetched_at": "2026-12-05T21:29:05+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-05T13:15:06+00:00",
+   "fetched_at": "2026-12-05T21:29:06+00:00",
    "ok": true
   }
  }
