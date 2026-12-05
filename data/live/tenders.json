@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T22:27:46+00:00",
+ "fetched_at": "2026-12-05T03:48:52+00:00",
  "items": [
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -51,16 +51,6 @@
    "source": "Staatsolie",
    "title": "Request for Expression of Interest for Renovation and Paintwork at the training center of RUMAS Foundation",
    "url": "https://www.staatsolie.com/en/procurement-opportunities/rumas-foundation/"
-  },
-  {
-   "buyer": "Staatsolie Maatschappij Suriname N.V.",
-   "deadline": "2026-12-04",
-   "id": "so-tunities-all-projects-within-staatsolie-saramacca-operations",
-   "lang": "en",
-   "published": "2026-11-19",
-   "source": "Staatsolie",
-   "title": "Request for Expression of Interest for All projects within Staatsolie Saramacca Operations",
-   "url": "https://www.staatsolie.com/en/procurement-opportunities/all-projects-within-staatsolie-saramacca-operations/"
   },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -328,22 +318,22 @@
  "sources": {
   "IDB": {
    "count": 32,
-   "fetched_at": "2026-12-04T22:27:46+00:00",
+   "fetched_at": "2026-12-05T03:48:52+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-12-04T22:27:46+00:00",
+   "fetched_at": "2026-12-05T03:48:51+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-04T22:27:46+00:00",
+   "fetched_at": "2026-12-05T03:48:51+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-04T22:27:46+00:00",
+   "fetched_at": "2026-12-05T03:48:51+00:00",
    "ok": true
   }
  }
