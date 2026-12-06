@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-06T01:56:47+00:00",
+   "source": "Suriname Herald",
+   "title": "LVV traint landbouwers Wit Santi in teelt van zoete bataat",
+   "url": "https://www.srherald.com/suriname/2026/12/05/lvv-traint-landbouwers-wit-santi-in-teelt-van-zoete-bataat/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T01:54:00+00:00",
+   "source": "Starnieuws",
+   "title": "Buitenlandse bedrijven maken zich meer zorgen over zakendoen in China",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95183"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T01:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Economisch vooruitzicht Suriname gunstig, maar er is veel huiswerk",
+   "url": "https://dwtonline.com/economisch-vooruitzicht-suriname-gunstig-maar-er-is-veel-huiswerk/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-05T21:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
@@ -57,7 +78,7 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-05T03:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Tax Holiday Petronas mogelijk uit Investeringswet 2002: ‘Belastingen moeten niet in een contract geregeld worden’",
@@ -398,30 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Gas voor de toekomst",
    "url": "https://dwtonline.com/gas-voor-de-toekomst/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T11:04:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Suriname Conservation Foundation wil investeren in verbeteren beheer beschermde gebieden",
-   "url": "https://dwtonline.com/suriname-conservation-foundation-wil-investeren-in-verbeteren-beheer-beschermde-gebieden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T04:47:26+00:00",
-   "source": "Suriname Herald",
-   "title": "Belastingvrijstelling Petronas kan al binnen drie tot vier jaar eindigen",
-   "url": "https://www.srherald.com/suriname/2026/11/28/belastingvrijstelling-petronas-kan-al-binnen-drie-tot-vier-jaar-eindigen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T21:54:00+00:00",
-   "source": "Starnieuws",
-   "title": "De aanneming van de AWB en bijzondere opsporing in belastingzaken",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95063"
   }
  ],
- "fetched_at": "2026-12-05T21:29:06+00:00",
+ "fetched_at": "2026-12-06T02:43:53+00:00",
  "oil": [
   {
    "econ": false,
@@ -445,7 +445,7 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-05T03:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Tax Holiday Petronas mogelijk uit Investeringswet 2002: ‘Belastingen moeten niet in een contract geregeld worden’",
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-05T21:29:06+00:00",
+   "fetched_at": "2026-12-06T02:43:52+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-05T21:29:04+00:00",
+   "fetched_at": "2026-12-06T02:43:50+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-05T21:29:05+00:00",
+   "fetched_at": "2026-12-06T02:43:51+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-05T21:29:06+00:00",
+   "fetched_at": "2026-12-06T02:43:52+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-05T21:29:05+00:00",
+   "fetched_at": "2026-12-06T02:43:51+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-05T21:29:06+00:00",
+   "fetched_at": "2026-12-06T02:43:53+00:00",
    "ok": true
   }
  }

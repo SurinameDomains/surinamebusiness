@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T21:29:04+00:00",
+ "fetched_at": "2026-12-06T02:43:50+00:00",
  "items": [
   {
    "employer": "Ministerie van Olie, Gas en Milieu",
@@ -104,38 +104,38 @@
  "sources": {
   "Newmont": {
    "count": 2,
-   "fetched_at": "2026-12-05T21:28:54+00:00",
+   "fetched_at": "2026-12-06T02:43:38+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-05T21:28:52+00:00",
+   "fetched_at": "2026-12-06T02:43:37+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-05T21:28:58+00:00",
+   "fetched_at": "2026-12-06T02:43:43+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-05T21:29:04+00:00",
+   "fetched_at": "2026-12-06T02:43:50+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-05T21:29:01+00:00",
+   "fetched_at": "2026-12-06T02:43:47+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-05T21:29:01+00:00",
+   "failed_at": "2026-12-06T02:43:47+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-05T21:29:01+00:00",
+   "fetched_at": "2026-12-06T02:43:48+00:00",
    "ok": true
   }
  }
