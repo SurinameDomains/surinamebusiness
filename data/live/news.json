@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-06T19:04:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Suriname zal circa 60 procent van olie- en gasopbrengsten ontvangen",
+   "url": "https://dwtonline.com/suriname-zal-circa-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T18:13:00+00:00",
+   "source": "Starnieuws",
+   "title": "VSB: Zonder financiering dreigen lokale bedrijven olie- en gaskansen mis te lopen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95174"
+  },
+  {
+   "econ": false,
    "published": "2026-12-06T06:05:00+00:00",
    "source": "Starnieuws",
    "title": "Aanval op Pakistaanse goudmijn legt diepere crisis in Balochistan bloot",
@@ -36,7 +50,7 @@
    "url": "https://dwtonline.com/economisch-vooruitzicht-suriname-gunstig-maar-er-is-veel-huiswerk/"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-05T21:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
@@ -405,24 +419,24 @@
    "source": "Starnieuws",
    "title": "Peneux krijgt opdracht Nationale Loonraad institutioneel te versterken",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95080"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T19:09:43+00:00",
-   "source": "Suriname Herald",
-   "title": "Peneux aan het roer van Nationale Loonraad: meer aandacht voor minimumloon en koopkracht",
-   "url": "https://www.srherald.com/suriname/2026/11/28/peneux-aan-het-roer-van-nationale-loonraad-meer-aandacht-voor-minimumloon-en-koopkracht/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T17:49:00+00:00",
-   "source": "Starnieuws",
-   "title": "SCF wil meer investeren in beheer van beschermde natuurgebieden",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95077"
   }
  ],
- "fetched_at": "2026-12-06T11:46:37+00:00",
+ "fetched_at": "2026-12-06T20:24:55+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-06T19:04:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Suriname zal circa 60 procent van olie- en gasopbrengsten ontvangen",
+   "url": "https://dwtonline.com/suriname-zal-circa-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T18:13:00+00:00",
+   "source": "Starnieuws",
+   "title": "VSB: Zonder financiering dreigen lokale bedrijven olie- en gaskansen mis te lopen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95174"
+  },
   {
    "econ": false,
    "published": "2026-12-06T03:00:00+00:00",
@@ -431,7 +445,7 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-05T21:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
@@ -688,55 +702,41 @@
    "source": "Suriname Herald",
    "title": "President Simons informeert coalitietop en VHP over miljardenbesluit met Petronas",
    "url": "https://www.srherald.com/suriname/2026/11/26/president-simons-informeert-coalitietop-en-vhp-over-miljardenbesluit-met-petronas/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T22:05:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "President informeert coalitietop en VHP over FID met Petronas",
-   "url": "https://dwtonline.com/president-informeert-coalitietop-en-vhp-over-fid-met-petronas/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T22:00:48+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Simons informeert Assemblee over FID voor ontwikkeling Blok 52",
-   "url": "https://www.dbsuriname.com/2026/11/26/simons-informeert-assemblee-over-fid-voor-ontwikkeling-blok-52/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
-   "count": 10,
-   "fetched_at": "2026-12-06T11:46:11+00:00",
+   "count": 9,
+   "fetched_at": "2026-12-06T20:24:29+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-06T11:45:44+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-06T20:24:03+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
    "error": "The read operation timed out",
-   "failed_at": "2026-12-06T11:46:10+00:00",
+   "failed_at": "2026-12-06T20:24:29+00:00",
    "fetched_at": "2026-12-06T02:43:51+00:00",
    "ok": false
   },
   "Suriname Herald economie": {
    "count": 10,
    "error": "The read operation timed out",
-   "failed_at": "2026-12-06T11:46:36+00:00",
+   "failed_at": "2026-12-06T20:24:54+00:00",
    "fetched_at": "2026-12-06T02:43:52+00:00",
    "ok": false
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-06T11:45:45+00:00",
+   "fetched_at": "2026-12-06T20:24:04+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-06T11:46:37+00:00",
+   "fetched_at": "2026-12-06T20:24:55+00:00",
    "ok": true
   }
  }
