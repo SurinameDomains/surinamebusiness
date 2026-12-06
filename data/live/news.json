@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-06T06:05:00+00:00",
+   "source": "Starnieuws",
+   "title": "Aanval op Pakistaanse goudmijn legt diepere crisis in Balochistan bloot",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95184"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T03:00:00+00:00",
+   "source": "Starnieuws",
+   "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
+  },
+  {
+   "econ": false,
    "published": "2026-12-06T01:56:47+00:00",
    "source": "Suriname Herald",
    "title": "LVV traint landbouwers Wit Santi in teelt van zoete bataat",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "SCF wil meer investeren in beheer van beschermde natuurgebieden",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95077"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T15:26:49+00:00",
-   "source": "Suriname Herald",
-   "title": "Brandstofplafonds houden prijzen in toom, maar zetten staatskas onder druk",
-   "url": "https://www.srherald.com/suriname/2026/11/28/brandstofplafonds-houden-prijzen-in-toom-maar-zetten-staatskas-onder-druk/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T15:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Gas voor de toekomst",
-   "url": "https://dwtonline.com/gas-voor-de-toekomst/"
   }
  ],
- "fetched_at": "2026-12-06T02:43:53+00:00",
+ "fetched_at": "2026-12-06T11:46:37+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-06T03:00:00+00:00",
+   "source": "Starnieuws",
+   "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
+  },
   {
    "econ": false,
    "published": "2026-12-05T21:00:00+00:00",
@@ -695,44 +702,41 @@
    "source": "Dagblad Suriname",
    "title": "Simons informeert Assemblee over FID voor ontwikkeling Blok 52",
    "url": "https://www.dbsuriname.com/2026/11/26/simons-informeert-assemblee-over-fid-voor-ontwikkeling-blok-52/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T21:58:00+00:00",
-   "source": "Starnieuws",
-   "title": "FID Blok 52: Mega-uitdaging voor mega-olie- en gasprojecten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95050"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-06T02:43:52+00:00",
+   "fetched_at": "2026-12-06T11:46:11+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-06T02:43:50+00:00",
+   "fetched_at": "2026-12-06T11:45:44+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
+   "error": "The read operation timed out",
+   "failed_at": "2026-12-06T11:46:10+00:00",
    "fetched_at": "2026-12-06T02:43:51+00:00",
-   "ok": true
+   "ok": false
   },
   "Suriname Herald economie": {
    "count": 10,
+   "error": "The read operation timed out",
+   "failed_at": "2026-12-06T11:46:36+00:00",
    "fetched_at": "2026-12-06T02:43:52+00:00",
-   "ok": true
+   "ok": false
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-06T02:43:51+00:00",
+   "fetched_at": "2026-12-06T11:45:45+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-06T02:43:53+00:00",
+   "fetched_at": "2026-12-06T11:46:37+00:00",
    "ok": true
   }
  }
