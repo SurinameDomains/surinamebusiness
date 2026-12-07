@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-07T11:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
+   "url": "https://dwtonline.com/brunings-roept-lokale-bedrijven-op-contact-te-zoeken-met-oliemaatschappijen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-07T09:53:00+00:00",
+   "source": "Starnieuws",
+   "title": "DNA-leden willen overgangsperiode en duidelijkheid over herziene negatieve importlijst",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95201"
+  },
+  {
+   "econ": false,
    "published": "2026-12-07T01:17:38+00:00",
    "source": "de Ware Tijd",
    "title": "Douane houdt drie reizigers aan met vermoedelijk goud en 12.000 euro",
@@ -43,18 +57,18 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95184"
   },
   {
-   "econ": false,
-   "published": "2026-12-06T03:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
-  },
-  {
    "econ": true,
    "published": "2026-12-06T03:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "SEOB: ‘Structurele kwetsbaarheden blijven aandacht vragen’",
    "url": "https://dwtonline.com/seob-structurele-kwetsbaarheden-blijven-aandacht-vragen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T03:00:00+00:00",
+   "source": "Starnieuws",
+   "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
   },
   {
    "econ": false,
@@ -405,24 +419,24 @@
    "source": "Starnieuws",
    "title": "SEOB wil uitgavenplafonds en anticorruptiemechanismen vóór komst olie-inkomsten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95088"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T04:54:28+00:00",
-   "source": "Suriname Herald",
-   "title": "Mathoera: belastingplichtigen mogen niet gedwongen worden te betalen terwijl bezwaar nog loopt",
-   "url": "https://www.srherald.com/suriname/2026/11/29/mathoera-belastingplichtigen-mogen-niet-gedwongen-worden-te-betalen-terwijl-bezwaar-nog-loopt/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T01:02:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Btw-restituties, boetes en concurrentiepositie besproken",
-   "url": "https://dwtonline.com/btw-restituties-boetes-en-concurrentiepositie-besproken/"
   }
  ],
- "fetched_at": "2026-12-07T02:03:48+00:00",
+ "fetched_at": "2026-12-07T11:28:51+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-07T11:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
+   "url": "https://dwtonline.com/brunings-roept-lokale-bedrijven-op-contact-te-zoeken-met-oliemaatschappijen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-07T09:22:18+00:00",
+   "source": "Suriname Herald",
+   "title": "Pawiroredjo: openbaarmaking oliecontracten kan Suriname duur komen te staan",
+   "url": "https://www.srherald.com/suriname/2026/12/07/pawiroredjo-openbaarmaking-oliecontracten-kan-suriname-duur-komen-te-staan/"
+  },
   {
    "econ": false,
    "published": "2026-12-06T19:04:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "Tweede gasproject kan al in 2031 gas produceren",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95052"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T23:21:28+00:00",
-   "source": "Suriname Herald",
-   "title": "LVV wil rundvleesproductie opvoeren met oog op groei offshore-industrie",
-   "url": "https://www.srherald.com/suriname/2026/11/26/lvv-wil-rundvleesproductie-opvoeren-met-oog-op-groei-offshore-industrie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-26T22:32:52+00:00",
-   "source": "Suriname Herald",
-   "title": "President Simons informeert coalitietop en VHP over miljardenbesluit met Petronas",
-   "url": "https://www.srherald.com/suriname/2026/11/26/president-simons-informeert-coalitietop-en-vhp-over-miljardenbesluit-met-petronas/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 9,
-   "fetched_at": "2026-12-07T02:03:46+00:00",
+   "fetched_at": "2026-12-07T11:28:49+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 17,
-   "fetched_at": "2026-12-07T02:03:44+00:00",
+   "fetched_at": "2026-12-07T11:28:47+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-07T02:03:46+00:00",
+   "fetched_at": "2026-12-07T11:28:49+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-07T02:03:46+00:00",
+   "fetched_at": "2026-12-07T11:28:50+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-07T02:03:45+00:00",
+   "fetched_at": "2026-12-07T11:28:48+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-07T02:03:47+00:00",
+   "fetched_at": "2026-12-07T11:28:51+00:00",
    "ok": true
   }
  }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T02:03:44+00:00",
+ "fetched_at": "2026-12-07T11:28:46+00:00",
  "items": [
   {
    "deadline": null,
@@ -100,52 +100,44 @@
    "source": "TotalEnergies",
    "title": "VIE – Gestionnaire de données en géosciences (H/F) – Suriname",
    "url": "https://jobs.totalenergies.com/careers/JobDetail/VIE-Gestionnaire-de-donn-es-en-g-osciences-H-F-Suriname/85629"
-  },
-  {
-   "employer": "Ministerie van Natuurlijke Hulpbronnen",
-   "id": "gov-161900",
-   "published": "2026-09-07",
-   "source": "gov.sr",
-   "title": "Energy Awareness Consultant",
-   "url": "https://gov.sr/vacature/energy-consultant/"
   }
  ],
  "ok": true,
  "sources": {
   "Newmont": {
    "count": 3,
-   "fetched_at": "2026-12-07T02:03:34+00:00",
+   "fetched_at": "2026-12-07T11:28:34+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-07T02:03:32+00:00",
+   "fetched_at": "2026-12-07T11:28:32+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-07T02:03:38+00:00",
+   "fetched_at": "2026-12-07T11:28:39+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-07T02:03:44+00:00",
+   "fetched_at": "2026-12-07T11:28:46+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-07T02:03:41+00:00",
+   "fetched_at": "2026-12-07T11:28:42+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-07T02:03:42+00:00",
+   "failed_at": "2026-12-07T11:28:42+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-07T02:03:42+00:00",
+   "fetched_at": "2026-12-07T11:28:44+00:00",
    "ok": true
   }
  }
