@@ -2,10 +2,31 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-07T01:17:38+00:00",
+   "source": "de Ware Tijd",
+   "title": "Douane houdt drie reizigers aan met vermoedelijk goud en 12.000 euro",
+   "url": "https://dwtonline.com/douane-houdt-drie-reizigers-aan-met-vermoedelijk-goud-en-12-000-euro/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T21:04:03+00:00",
+   "source": "Suriname Herald",
+   "title": "Reyme pleit voor hogere boetes en sluiting winkels bij herhaalde prijsopdrijving",
+   "url": "https://www.srherald.com/suriname/2026/12/06/reyme-pleit-voor-hogere-boetes-en-sluiting-winkels-bij-herhaalde-prijsopdrijving/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-06T19:04:00+00:00",
    "source": "de Ware Tijd",
    "title": "Suriname zal circa 60 procent van olie- en gasopbrengsten ontvangen",
    "url": "https://dwtonline.com/suriname-zal-circa-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-06T18:15:17+00:00",
+   "source": "Suriname Herald",
+   "title": "Douane onderschept vermoedelijk goud en 12.000 euro op Zanderij; drie reizigers aangehouden",
+   "url": "https://www.srherald.com/suriname/2026/12/06/douane-onderschept-vermoedelijk-goud-en-12-000-euro-op-zanderij-drie-reizigers-aangehouden/"
   },
   {
    "econ": false,
@@ -27,6 +48,13 @@
    "source": "Starnieuws",
    "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-06T03:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "SEOB: ‘Structurele kwetsbaarheden blijven aandacht vragen’",
+   "url": "https://dwtonline.com/seob-structurele-kwetsbaarheden-blijven-aandacht-vragen/"
   },
   {
    "econ": false,
@@ -391,37 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Btw-restituties, boetes en concurrentiepositie besproken",
    "url": "https://dwtonline.com/btw-restituties-boetes-en-concurrentiepositie-besproken/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T23:31:40+00:00",
-   "source": "Suriname Herald",
-   "title": "Lau vreest dat belastingplichtigen machteloos komen te staan tegenover Belastingdienst",
-   "url": "https://www.srherald.com/suriname/2026/11/28/lau-vreest-dat-belastingplichtigen-machteloos-komen-te-staan-tegenover-belastingdienst/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T21:45:00+00:00",
-   "source": "Starnieuws",
-   "title": "Belastingdienst wil vanaf 2027 rente vergoeden bij te late btw-restituties",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95079"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T20:50:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Robert Peneux nieuwe voorzitter Nationale Loonraad",
-   "url": "https://dwtonline.com/robert-peneux-nieuwe-voorzitter-nationale-loonraad/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T19:47:00+00:00",
-   "source": "Starnieuws",
-   "title": "Peneux krijgt opdracht Nationale Loonraad institutioneel te versterken",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95080"
   }
  ],
- "fetched_at": "2026-12-06T20:24:55+00:00",
+ "fetched_at": "2026-12-07T02:03:48+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,36 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 9,
-   "fetched_at": "2026-12-06T20:24:29+00:00",
+   "fetched_at": "2026-12-07T02:03:46+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-06T20:24:03+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-07T02:03:44+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "error": "The read operation timed out",
-   "failed_at": "2026-12-06T20:24:29+00:00",
-   "fetched_at": "2026-12-06T02:43:51+00:00",
-   "ok": false
+   "fetched_at": "2026-12-07T02:03:46+00:00",
+   "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "error": "The read operation timed out",
-   "failed_at": "2026-12-06T20:24:54+00:00",
-   "fetched_at": "2026-12-06T02:43:52+00:00",
-   "ok": false
+   "fetched_at": "2026-12-07T02:03:46+00:00",
+   "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-06T20:24:04+00:00",
+   "fetched_at": "2026-12-07T02:03:45+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-06T20:24:55+00:00",
+   "fetched_at": "2026-12-07T02:03:47+00:00",
    "ok": true
   }
  }
