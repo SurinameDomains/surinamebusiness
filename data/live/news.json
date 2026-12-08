@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-08T09:52:00+00:00",
+   "source": "Starnieuws",
+   "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-08T08:57:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Bij diploma-uitreiking opleiding Commies 3: ‘Integer handelen vraagt om moed om grenzen te stellen’",
+   "url": "https://dwtonline.com/bij-diploma-uitreiking-opleiding-commies-3-integer-handelen-vraagt-om-moed-om-grenzen-te-stellen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-08T03:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "IDB Invest investeert US$ 20 miljoen in aandelenkapitaal Finabank",
+   "url": "https://dwtonline.com/idb-invest-investeert-us-20-miljoen-in-aandelenkapitaal-finabank/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-08T00:29:09+00:00",
    "source": "Suriname Herald",
    "title": "SVZ kan dankzij Staatsolie zelf kijkonderzoek van de longen uitvoeren",
@@ -398,31 +419,17 @@
    "source": "Dagblad Suriname",
    "title": "ECD voert controles uit en pakt prijsopdrijving aan",
    "url": "https://www.dbsuriname.com/2026/11/29/ecd-voert-controles-uit-en-pakt-prijsopdrijving-aan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T23:22:00+00:00",
-   "source": "Starnieuws",
-   "title": "Ondanks economische groei zes sectoren nog onder niveau van 2015",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95095"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T22:42:00+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Hoofdrolspelers ‘The Hangover’ verzilveren kaskraker met gezamenlijke salarisonderhandeling",
-   "url": "https://www.dbsuriname.com/2026/11/29/hoofdrolspelers-the-hangover-verzilveren-kaskraker-met-gezamenlijke-salarisonderhandeling/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T21:20:00+00:00",
-   "source": "Starnieuws",
-   "title": "Geheime militaire operatie of bescherming van goudvelden?",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95089"
   }
  ],
- "fetched_at": "2026-12-08T00:46:13+00:00",
+ "fetched_at": "2026-12-08T11:50:08+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-08T09:52:00+00:00",
+   "source": "Starnieuws",
+   "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219"
+  },
   {
    "econ": false,
    "published": "2026-12-08T00:29:09+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "Olieprijs stijgt door nieuwe dreiging voor mondiale olievoorziening",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95054"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T03:59:00+00:00",
-   "source": "Starnieuws",
-   "title": "Column: Gas- en oliebedrijven zijn voorbereid; is de Surinaamse politiek dat ook?",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95053"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-08T00:46:12+00:00",
+   "fetched_at": "2026-12-08T11:50:06+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 14,
-   "fetched_at": "2026-12-08T00:46:10+00:00",
+   "fetched_at": "2026-12-08T11:50:03+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-08T00:46:11+00:00",
+   "fetched_at": "2026-12-08T11:50:05+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-08T00:46:12+00:00",
+   "fetched_at": "2026-12-08T11:50:07+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-08T00:46:11+00:00",
+   "fetched_at": "2026-12-08T11:50:04+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-08T00:46:13+00:00",
+   "fetched_at": "2026-12-08T11:50:08+00:00",
    "ok": true
   }
  }
