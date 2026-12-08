@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-08T00:29:09+00:00",
+   "source": "Suriname Herald",
+   "title": "SVZ kan dankzij Staatsolie zelf kijkonderzoek van de longen uitvoeren",
+   "url": "https://www.srherald.com/suriname/2026/12/07/svz-kan-dankzij-staatsolie-zelf-kijkonderzoek-van-de-longen-uitvoeren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-07T23:16:19+00:00",
+   "source": "Suriname Herald",
+   "title": "Finabank sluit overeenkomst voor SRD 1,5 miljard; IDB Invest wordt aandeelhouder",
+   "url": "https://www.srherald.com/suriname/2026/12/07/finabank-sluit-overeenkomst-voor-srd-15-miljard-idb-invest-wordt-aandeelhouder/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-07T22:28:00+00:00",
+   "source": "Starnieuws",
+   "title": "IDB Invest en Staatsolie-pensioenfonds beogen toetreding als aandeelhouders Finabank",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95212"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-07T20:48:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Shenefiërve Finkie wint toerisme videoprijs: ‘Ik sta graag voor en achter de camera’",
+   "url": "https://dwtonline.com/shenefierve-finkie-wint-toerisme-videoprijs-ik-sta-graag-voor-en-achter-de-camera/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-07T11:02:00+00:00",
    "source": "de Ware Tijd",
    "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
@@ -391,38 +419,24 @@
    "source": "Starnieuws",
    "title": "Geheime militaire operatie of bescherming van goudvelden?",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95089"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T19:17:00+00:00",
-   "source": "Starnieuws",
-   "title": "SEOB pleit voor geleidelijke afbouw brandstofsubsidies",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95093"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T15:08:53+00:00",
-   "source": "Dagblad Suriname",
-   "title": "United Fidelity Bank gesloten bij grootste Amerikaanse bankfaillissement in ruim twee jaar",
-   "url": "https://www.dbsuriname.com/2026/11/29/united-fidelity-bank-gesloten-bij-grootste-amerikaanse-bankfaillissement-in-ruim-twee-jaar/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T15:00:59+00:00",
-   "source": "Suriname Herald",
-   "title": "Inflatie zakt naar 7,3 procent, SEOB wil af van brandstofplafonds",
-   "url": "https://www.srherald.com/suriname/2026/11/29/inflatie-zakt-naar-73-procent-seob-wil-af-van-brandstofplafonds/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T09:58:00+00:00",
-   "source": "Starnieuws",
-   "title": "SEOB wil uitgavenplafonds en anticorruptiemechanismen vóór komst olie-inkomsten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95088"
   }
  ],
- "fetched_at": "2026-12-07T11:28:51+00:00",
+ "fetched_at": "2026-12-08T00:46:13+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-08T00:29:09+00:00",
+   "source": "Suriname Herald",
+   "title": "SVZ kan dankzij Staatsolie zelf kijkonderzoek van de longen uitvoeren",
+   "url": "https://www.srherald.com/suriname/2026/12/07/svz-kan-dankzij-staatsolie-zelf-kijkonderzoek-van-de-longen-uitvoeren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-07T22:28:00+00:00",
+   "source": "Starnieuws",
+   "title": "IDB Invest en Staatsolie-pensioenfonds beogen toetreding als aandeelhouders Finabank",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95212"
+  },
   {
    "econ": false,
    "published": "2026-12-07T11:02:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "Column: Gas- en oliebedrijven zijn voorbereid; is de Surinaamse politiek dat ook?",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95053"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T03:00:28+00:00",
-   "source": "de Ware Tijd",
-   "title": "Historische stap Suriname met miljardeninvestering in eerste offshore gasproject ‘Kraka Wi’",
-   "url": "https://dwtonline.com/historische-stap-suriname-met-miljardeninvestering-in-eerste-offshore-gasproject-kraka-wi/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T03:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "Tweede gasproject kan al in 2031 gas produceren",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95052"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
-   "count": 9,
-   "fetched_at": "2026-12-07T11:28:49+00:00",
+   "count": 10,
+   "fetched_at": "2026-12-08T00:46:12+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-07T11:28:47+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-08T00:46:10+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-07T11:28:49+00:00",
+   "fetched_at": "2026-12-08T00:46:11+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-07T11:28:50+00:00",
+   "fetched_at": "2026-12-08T00:46:12+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-07T11:28:48+00:00",
+   "fetched_at": "2026-12-08T00:46:11+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-07T11:28:51+00:00",
+   "fetched_at": "2026-12-08T00:46:13+00:00",
    "ok": true
   }
  }

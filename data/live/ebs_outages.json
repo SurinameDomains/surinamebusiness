@@ -1,31 +1,22 @@
 {
- "fetched_at": "2026-12-07T11:29:03+00:00",
+ "fetched_at": "2026-12-08T00:46:20+00:00",
  "notices": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-08",
    "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=b0bfeed7fc314a13b06af3d8202f58ec",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=a213aa2a5e304dd5bb24fb0e0b4cdb6a",
    "slots": [
     {
-     "areas": "GEDEELTE TOURTONNELAAN TUSSEN PLUTOSTRAAT EN VERLENGDE MAHONYLAAN, GEDEELTE SCHIETBAANWEG TUSSEN SINT JOZEFSTRAAT EN TOURTONNELAAN, GEDEELTE PRINSESSESTRAAT TUSSEN RINGWEG-ZUID EN SCHIETBAANWEG, GEDEELTE DAVID SIMONSTRAAT TUSSEN HERMESSTRAAT EN TOURTONNELAAN, GEDEELTE PLUTOSTRAAT TUSSEN DOBRUSTRAAT EN LEO HEINEMANNSTRAAT, GEDEELTE MA RETRAITTEWEG TUSSEN GIJSBERTUSSTRAAT EN DAVID SIMONSTRAAT, NENGREKOPOESTRAAT, FLAMINGOSTRAAT, EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-04",
+     "areas": "GEDEELTE NIEUWE CHARLESBURGWEG TUSSEN RINGWEG-NOORD EN JAHOERWEG, GEHEEL SCHMELTZWEG, SOEKROELAAN EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-08",
      "district": "Paramaribo",
-     "from": "08:00",
-     "to": "15:00"
+     "from": "08:30",
+     "to": "16:00"
     }
    ],
    "text": "",
-   "title": "Gepland onderhoud vrijdag 4 december 2026",
-   "url": "https://nvebs.com/nieuws/1672/gepland-onderhoud-vrijdag-4-december-2026"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "planned",
-   "map": "",
-   "slots": [],
-   "text": "GEDEELTE LIVORNO BEEKHUIZENWEG TUSSEN 4E DWARSWEG EN MARTIN LUTHER KINGWEG, LIVORNOWEG, BLOEMENVELDWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-   "title": "Gepland onderhoud maandag 7 december 2026",
-   "url": "https://nvebs.com/nieuws/1674/gepland-onderhoud-maandag-7-december-2026"
+   "title": "Gepland onderhoud dinsdag 8 december 2026",
+   "url": "https://nvebs.com/nieuws/1679/gepland-onderhoud-dinsdag-8-december-2026"
   },
   {
    "date": "2026-12-08",
@@ -45,13 +36,38 @@
    "url": "https://nvebs.com/nieuws/1677/gepland-onderhoud-dinsdag-8-december-2026"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "kind": "planned",
-   "map": "",
-   "slots": [],
-   "text": "GEHEEL JAKIN PROJECT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-   "title": "Gepland onderhoud dinsdag 8 december 2026",
-   "url": "https://nvebs.com/nieuws/1675/gepland-onderhoud-dinsdag-8-december-2026"
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=2b6036af6e59444e81fa5fbd6459a9e4",
+   "slots": [
+    {
+     "areas": "GEDEELTE PRONKWEG TUSSEN COMMISSARIS ROBLESWEG EN DIVISIEWEG, VOORBURGWEG, BEVELHEBBERWEG-NOORD, BEVELHEBBERWEG-ZUID, BRIGADE GENERAALWEG - NOORD EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-09",
+     "district": "Commewijne",
+     "from": "08:00",
+     "to": "14:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud woensdag 9 december 2026",
+   "url": "https://nvebs.com/nieuws/1681/gepland-onderhoud-woensdag-9-december-2026"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=67c06e7dd6bd47f5ba51d7ccd139fc39",
+   "slots": [
+    {
+     "areas": "GEHEEL LEIDING 7A EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-09",
+     "district": "Wanica",
+     "from": "08:30",
+     "to": "14:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud woensdag 9 december 2026",
+   "url": "https://nvebs.com/nieuws/1680/gepland-onderhoud-woensdag-9-december-2026"
   },
   {
    "date": "2026-12-09",

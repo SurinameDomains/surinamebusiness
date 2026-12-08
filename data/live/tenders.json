@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-12-07T11:28:28+00:00",
+ "fetched_at": "2026-12-08T00:45:51+00:00",
  "items": [
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166275",
+   "lang": "nl",
+   "published": "2026-12-07",
+   "source": "gov.sr",
+   "title": "Het onderhouden van bermen langs wegen in de districten Paramaribo en Wanica en wel voor zes onderhoudsbeurten",
+   "url": "https://gov.sr/aanbestedingen/het-onderhouden-van-bermen-langs-wegen-in-de-districten-paramaribo-en-wanica-en-wel-voor-zes-onderhoudsbeurten/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166267",
+   "lang": "nl",
+   "published": "2026-12-07",
+   "source": "gov.sr",
+   "title": "Het vervangen van de overkluizing op de hoek van de Martin Luther Kingweg en Tout Lui Fautkanaalweg en het verrichten van bijkomende werkzaamheden in het district Wanica",
+   "url": "https://gov.sr/aanbestedingen/het-vervangen-van-de-overkluizing-op-de-hoek-van-de-martin-luther-kingweg-en-tout-lui-fautkanaalweg-en-het-verrichten-van-bijkomende-werkzaamheden-in-het-district-wanica/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166260",
+   "lang": "nl",
+   "published": "2026-12-07",
+   "source": "gov.sr",
+   "title": "Het opruimen van zwerfvuil van illegale vuilstortplaatsen in Paramaribo en Wanica middels inzet van pick up’s ten behoeve van de afdeling Vuilophaal van het ministerie van Openbare werken en Ruimtelijke Ordening",
+   "url": "https://gov.sr/aanbestedingen/het-opruimen-van-zwerfvuil-van-illegale-vuilstortplaatsen-in-paramaribo-en-wanica-middels-inzet-van-pick-ups-ten-behoeve-van-de-afdeling-vuilophaal-van-het-ministerie-van-openbare-werken-en-ruimteli/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166255",
+   "lang": "nl",
+   "published": "2026-12-07",
+   "source": "gov.sr",
+   "title": "Het leveren van onderdelen tbv het zwaarmaterieel van het ministerie van Openbare Werken en Ruimtelijke ordening",
+   "url": "https://gov.sr/aanbestedingen/het-leveren-van-onderdelen-tbv-het-zwaarmaterieel-van-het-ministerie-van-openbare-werken-en-ruimtelijke-ordening/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166251",
+   "lang": "nl",
+   "published": "2026-12-07",
+   "source": "gov.sr",
+   "title": "Het verrichten van advies- & supervisiewerkzaamheden op het project: Het verbeteren van de afwatering en het bouwen van een pompgemaal in het gebied Rahemal gelegen in het district Wanica en het verrichten van bijbehorende werkzaamheden",
+   "url": "https://gov.sr/aanbestedingen/het-verrichten-van-advies-supervisiewerkzaamheden-op-het-project-het-verbeteren-van-de-afwatering-en-het-bouwen-van-een-pompgemaal-in-het-gebied-rahemal-gelegen-in-het-district-wanica-en-het-v/"
+  },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
    "deadline": null,
@@ -318,24 +368,22 @@
  "sources": {
   "IDB": {
    "count": 32,
-   "fetched_at": "2026-12-07T11:28:28+00:00",
+   "fetched_at": "2026-12-08T00:45:51+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "error": "The read operation timed out",
-   "failed_at": "2026-12-07T11:28:28+00:00",
-   "fetched_at": "2026-12-07T02:03:28+00:00",
-   "ok": false
+   "fetched_at": "2026-12-08T00:45:51+00:00",
+   "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-07T11:28:28+00:00",
+   "fetched_at": "2026-12-08T00:45:51+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-07T11:27:58+00:00",
+   "fetched_at": "2026-12-08T00:45:51+00:00",
    "ok": true
   }
  }

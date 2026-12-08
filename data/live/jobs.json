@@ -1,6 +1,16 @@
 {
- "fetched_at": "2026-12-07T11:28:46+00:00",
+ "fetched_at": "2026-12-08T00:46:09+00:00",
  "items": [
+  {
+   "deadline": null,
+   "employer": "TotalEnergies EP Suriname",
+   "id": "te-87233",
+   "location": "Suriname",
+   "published": "2026-12-07",
+   "source": "TotalEnergies",
+   "title": "Joint Venture and Business Officer (F/M)",
+   "url": "https://jobs.totalenergies.com/careers/JobDetail/Joint-Venture-and-Business-Officer-F-M/87233"
+  },
   {
    "deadline": null,
    "employer": "Newmont Suriname",
@@ -106,38 +116,38 @@
  "sources": {
   "Newmont": {
    "count": 3,
-   "fetched_at": "2026-12-07T11:28:34+00:00",
+   "fetched_at": "2026-12-08T00:45:55+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-07T11:28:32+00:00",
+   "fetched_at": "2026-12-08T00:45:53+00:00",
    "ok": true
   },
   "TotalEnergies": {
-   "count": 5,
-   "fetched_at": "2026-12-07T11:28:39+00:00",
+   "count": 6,
+   "fetched_at": "2026-12-08T00:46:00+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-07T11:28:46+00:00",
+   "fetched_at": "2026-12-08T00:46:09+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-07T11:28:42+00:00",
+   "fetched_at": "2026-12-08T00:46:03+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-07T11:28:42+00:00",
+   "failed_at": "2026-12-08T00:46:03+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-07T11:28:44+00:00",
+   "fetched_at": "2026-12-08T00:46:08+00:00",
    "ok": true
   }
  }
