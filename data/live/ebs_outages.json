@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T11:50:20+00:00",
+ "fetched_at": "2026-12-08T23:29:53+00:00",
  "notices": [
   {
    "date": "2026-12-08",
@@ -70,13 +70,21 @@
    "url": "https://nvebs.com/nieuws/1680/gepland-onderhoud-woensdag-9-december-2026"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-11",
    "kind": "planned",
-   "map": "",
-   "slots": [],
-   "text": "LA RECONTRE 1STE ZIJSTRAAT, LA RECONTRE 2E ZIJSTRAAT, LA RECONTRE 3E ZIJSTRAAT, LA RECONTRE MIDDENWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-   "title": "Gepland onderhoud woensdag 9 december 2026",
-   "url": "https://nvebs.com/nieuws/1676/gepland-onderhoud-woensdag-9-december-2026"
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d753a3031a4b492b83be6b59852c6a1f",
+   "slots": [
+    {
+     "areas": "GEDEELTE KASOEDJIEWEG TUSSEN RODE IBISSTRAAT EN ANTON DRAGTENWEG, GEDEELTE GRAPEFRUITSTRAAT TUSSEN RODE IBISSTRAAT EN ADVOCAATSTRAAT, GEDEELTE LEPELAARSTRAAT TUSSEN SABAKOESTRAAT EN KORTJESTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-11",
+     "district": "Paramaribo",
+     "from": "09:00",
+     "to": "14:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud vrijdag 11 december 2026",
+   "url": "https://nvebs.com/nieuws/1678/gepland-onderhoud-vrijdag-11-december-2026"
   }
  ],
  "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen"

@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-08T22:50:45+00:00",
+   "source": "Suriname Herald",
+   "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
+   "url": "https://www.srherald.com/economie/2026/12/08/guyana-wil-eind-2027-dagelijks-14-miljoen-vaten-olie-produceren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-08T20:35:00+00:00",
+   "source": "Starnieuws",
+   "title": "Simons uitgenodigd voor inauguratie Lula; Brazilië wil investeren in Suriname",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95228"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-08T20:11:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "De losbandige wereld van 2026 (8/slot): Suriname’s ‘Drill Baby Drill’ gas- en olie-koorts",
+   "url": "https://dwtonline.com/de-losbandige-wereld-van-2026-8-slot-surinames-drill-baby-drill-gas-en-olie-koorts/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-08T09:52:00+00:00",
    "source": "Starnieuws",
    "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie",
@@ -15,7 +36,7 @@
    "url": "https://dwtonline.com/bij-diploma-uitreiking-opleiding-commies-3-integer-handelen-vraagt-om-moed-om-grenzen-te-stellen/"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-08T03:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "IDB Invest investeert US$ 20 miljoen in aandelenkapitaal Finabank",
@@ -48,6 +69,13 @@
    "source": "de Ware Tijd",
    "title": "Shenefiërve Finkie wint toerisme videoprijs: ‘Ik sta graag voor en achter de camera’",
    "url": "https://dwtonline.com/shenefierve-finkie-wint-toerisme-videoprijs-ik-sta-graag-voor-en-achter-de-camera/"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-07T17:10:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Finabank haalt SRD 1,5 miljard op",
+   "url": "https://dwtonline.com/finabank-haalt-srd-15-miljard-op/"
   },
   {
    "econ": false,
@@ -391,38 +419,24 @@
    "source": "Suriname Herald",
    "title": "Achterblijvende kinderen betalen emotionele prijs van migratie",
    "url": "https://www.srherald.com/suriname/2026/11/30/achterblijvende-kinderen-betalen-emotionele-prijs-van-migratie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T08:57:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Abdoelgafoer trots op nieuwe mijlpaal Staatsolie",
-   "url": "https://dwtonline.com/abdoelgafoer-trots-op-nieuwe-mijlpaal-staatsolie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T04:26:19+00:00",
-   "source": "Suriname Herald",
-   "title": "Krediet groeit met 24,6 procent, terwijl spaarrente daalt",
-   "url": "https://www.srherald.com/suriname/2026/11/30/krediet-groeit-met-246-procent-terwijl-spaarrente-daalt/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T00:44:44+00:00",
-   "source": "Suriname Herald",
-   "title": "Vijftien bureautafels uit één boomstam: Inheemse dorpen creëren eigen werkgelegenheid",
-   "url": "https://www.srherald.com/suriname/2026/11/29/vijftien-bureautafels-uit-een-boomstam-inheemse-dorpen-creeren-eigen-werkgelegenheid/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-29T23:33:34+00:00",
-   "source": "Dagblad Suriname",
-   "title": "ECD voert controles uit en pakt prijsopdrijving aan",
-   "url": "https://www.dbsuriname.com/2026/11/29/ecd-voert-controles-uit-en-pakt-prijsopdrijving-aan/"
   }
  ],
- "fetched_at": "2026-12-08T11:50:08+00:00",
+ "fetched_at": "2026-12-08T23:29:41+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-08T22:50:45+00:00",
+   "source": "Suriname Herald",
+   "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
+   "url": "https://www.srherald.com/economie/2026/12/08/guyana-wil-eind-2027-dagelijks-14-miljoen-vaten-olie-produceren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-08T20:11:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "De losbandige wereld van 2026 (8/slot): Suriname’s ‘Drill Baby Drill’ gas- en olie-koorts",
+   "url": "https://dwtonline.com/de-losbandige-wereld-van-2026-8-slot-surinames-drill-baby-drill-gas-en-olie-koorts/"
+  },
   {
    "econ": false,
    "published": "2026-12-08T09:52:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Suriname Herald",
    "title": "Brunings wil groot deel olie- en gasinkomsten inzetten voor milieubescherming",
    "url": "https://www.srherald.com/suriname/2026/11/27/brunings-wil-groot-deel-olie-en-gasinkomsten-inzetten-voor-milieubescherming/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T09:53:00+00:00",
-   "source": "Starnieuws",
-   "title": "Staatsolie raamt inkomsten uit KrakaWi voor de Staat op US$ 7 miljard",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95060"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T05:57:00+00:00",
-   "source": "Starnieuws",
-   "title": "Olieprijs stijgt door nieuwe dreiging voor mondiale olievoorziening",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95054"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-08T11:50:06+00:00",
+   "fetched_at": "2026-12-08T23:29:40+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-08T11:50:03+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-08T23:29:39+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-08T11:50:05+00:00",
+   "fetched_at": "2026-12-08T23:29:40+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-08T11:50:07+00:00",
+   "fetched_at": "2026-12-08T23:29:40+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-08T11:50:04+00:00",
+   "fetched_at": "2026-12-08T23:29:39+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-08T11:50:08+00:00",
+   "fetched_at": "2026-12-08T23:29:41+00:00",
    "ok": true
   }
  }

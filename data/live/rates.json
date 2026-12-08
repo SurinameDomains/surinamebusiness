@@ -1,13 +1,13 @@
 {
  "business_date": "2026-12-08",
  "eur": {
-  "buy": 39.8,
-  "sell": 40.75
+  "buy": 39.75,
+  "sell": 40.65
  },
- "fetched_at": "2026-12-08T11:49:43+00:00",
+ "fetched_at": "2026-12-08T23:29:19+00:00",
  "source": "Central Money Exchange (CME)",
  "source_url": "https://www.cme.sr/",
- "updated_time": "08:49 AM",
+ "updated_time": "08:29 PM",
  "usd": {
   "buy": 37.2,
   "sell": 37.5
