@@ -2,13 +2,48 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-09T19:18:00+00:00",
+   "source": "Starnieuws",
+   "title": "Rechter gelast teruggave 3.311 stroommasten aan EBS; beslag was rechtmatig",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95246"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-09T17:16:00+00:00",
+   "source": "Starnieuws",
+   "title": "Local Content Wet moet bedrijven meer economische kansen bieden",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95237"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-09T16:47:03+00:00",
+   "source": "Dagblad Suriname",
+   "title": "DNA verruimt toegang tot bankdiensten en beschermt spaargeld",
+   "url": "https://www.dbsuriname.com/2026/12/09/dna-verruimt-toegang-tot-bankdiensten-en-beschermt-spaargeld/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-09T12:19:51+00:00",
+   "source": "Suriname Herald",
+   "title": "Venezuela krijgt na acht jaar groen licht voor lening van US$ 2,87 miljard",
+   "url": "https://www.srherald.com/buitenland/2026/12/09/venezuela-krijgt-na-acht-jaar-groen-licht-voor-lening-van-us-287-miljard/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-09T11:31:00+00:00",
+   "source": "Starnieuws",
+   "title": "Gas aan land verdient de hoogste prioriteit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95234"
+  },
+  {
+   "econ": false,
    "published": "2026-12-09T03:35:48+00:00",
    "source": "Dagblad Suriname",
    "title": "Venezuela wil 31 ton goud terug uit Londen",
    "url": "https://www.dbsuriname.com/2026/12/09/venezuela-wil-31-ton-goud-terug-uit-londen/"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-08T22:50:45+00:00",
    "source": "Suriname Herald",
    "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
@@ -384,47 +419,26 @@
    "source": "Dagblad Suriname",
    "title": "Belastingdienst informeert VSB over vernieuwing belastingwetgeving",
    "url": "https://www.dbsuriname.com/2026/12/01/belastingdienst-informeert-vsb-over-vernieuwing-belastingwetgeving/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-01T18:14:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Studenten stellen: Surinaamse wetgeving niet gereed voor olie en gas",
-   "url": "https://dwtonline.com/studenten-stellen-surinaamse-wetgeving-niet-gereed-voor-olie-en-gas/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-01T13:48:00+00:00",
-   "source": "Starnieuws",
-   "title": "Economische vooruitzichten gunstig, maar er is veel huiswerk",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95115"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-01T04:49:36+00:00",
-   "source": "Suriname Herald",
-   "title": "Adhin: uitblijven antiwitwaswetten kan internationaal bankverkeer belemmeren",
-   "url": "https://www.srherald.com/suriname/2026/12/01/adhin-uitblijven-antiwitwaswetten-kan-internationaal-bankverkeer-belemmeren/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T19:10:42+00:00",
-   "source": "de Ware Tijd",
-   "title": "Hainan trekt steeds meer buitenlandse investeerders aan",
-   "url": "https://dwtonline.com/hainan-trekt-steeds-meer-buitenlandse-investeerders-aan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T11:51:00+00:00",
-   "source": "Starnieuws",
-   "title": "Een hogere kredietrating is geen bewijs van behoorlijk bestuur",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95090"
   }
  ],
- "fetched_at": "2026-12-09T07:56:02+00:00",
+ "fetched_at": "2026-12-09T23:24:08+00:00",
  "oil": [
   {
    "econ": false,
+   "published": "2026-12-09T17:16:00+00:00",
+   "source": "Starnieuws",
+   "title": "Local Content Wet moet bedrijven meer economische kansen bieden",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95237"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-09T11:31:00+00:00",
+   "source": "Starnieuws",
+   "title": "Gas aan land verdient de hoogste prioriteit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95234"
+  },
+  {
+   "econ": true,
    "published": "2026-12-08T22:50:45+00:00",
    "source": "Suriname Herald",
    "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
@@ -688,55 +702,37 @@
    "source": "Suriname Herald",
    "title": "DNA-leden verwelkomen Petronas-FID, maar eisen inzage in contracten",
    "url": "https://www.srherald.com/suriname/2026/11/27/dna-leden-verwelkomen-petronas-fid-maar-eisen-inzage-in-contracten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T15:43:32+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Ze staan al allemaal in de rij, maar de oliedollars moeten nog komen",
-   "url": "https://www.dbsuriname.com/2026/11/27/ze-staan-al-allemaal-in-de-rij-maar-de-oliedollars-moeten-nog-komen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T13:00:43+00:00",
-   "source": "Suriname Herald",
-   "title": "Brunings wil groot deel olie- en gasinkomsten inzetten voor milieubescherming",
-   "url": "https://www.srherald.com/suriname/2026/11/27/brunings-wil-groot-deel-olie-en-gasinkomsten-inzetten-voor-milieubescherming/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-09T07:55:35+00:00",
+   "fetched_at": "2026-12-09T23:24:06+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-09T07:55:08+00:00",
+   "count": 13,
+   "fetched_at": "2026-12-09T23:24:03+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "error": "The read operation timed out",
-   "failed_at": "2026-12-09T07:55:35+00:00",
-   "fetched_at": "2026-12-08T23:29:40+00:00",
-   "ok": false
+   "fetched_at": "2026-12-09T23:24:05+00:00",
+   "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "error": "The read operation timed out",
-   "failed_at": "2026-12-09T07:56:01+00:00",
-   "fetched_at": "2026-12-08T23:29:40+00:00",
-   "ok": false
+   "fetched_at": "2026-12-09T23:24:06+00:00",
+   "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-09T07:55:10+00:00",
+   "fetched_at": "2026-12-09T23:24:05+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-09T07:56:02+00:00",
+   "fetched_at": "2026-12-09T23:24:08+00:00",
    "ok": true
   }
  }

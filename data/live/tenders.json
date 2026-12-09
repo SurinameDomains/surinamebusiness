@@ -1,6 +1,58 @@
 {
- "fetched_at": "2026-12-09T07:54:47+00:00",
+ "fetched_at": "2026-12-09T23:23:45+00:00",
  "items": [
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166441",
+   "lang": "nl",
+   "published": "2026-12-09",
+   "source": "gov.sr",
+   "title": "Het leveren van diverse mobiele pompen met bijbehorende tbv de afdeling Sluizen, Gemalen en kanalen",
+   "url": "https://gov.sr/aanbestedingen/het-leveren-van-diverse-mobiele-pompen-met-bijbehorende-tbv-de-afdeling-sluizen-gemalen-en-kanalen/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166438",
+   "lang": "nl",
+   "published": "2026-12-09",
+   "source": "gov.sr",
+   "title": "Het aanhuren van een mobiele pomp voor de tijdelijke ontwatering van het gebied Rahemal gelegen in het district Wanica",
+   "url": "https://gov.sr/aanbestedingen/het-aanhuren-van-een-mobiele-pomp-voor-de-tijdelijke-ontwatering-van-het-gebied-rahemal-gelegen-in-het-district-wanica/"
+  },
+  {
+   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
+   "deadline": null,
+   "id": "gov-166434",
+   "lang": "nl",
+   "published": "2026-12-09",
+   "source": "gov.sr",
+   "title": "Het egaliseren en profileren van diverse zandwegen middels een motorgrader in het district Commewijne",
+   "url": "https://gov.sr/aanbestedingen/het-egaliseren-en-profileren-van-diverse-zandwegen-middels-een-motorgrader-in-het-district-commewijne/"
+  },
+  {
+   "buyer": "Skills for Growth: Improving Education Opportunities and Competitiveness",
+   "deadline": "2026-12-28",
+   "id": "idb-39956",
+   "kind": "Consulting Firms",
+   "lang": "en",
+   "published": "2026-12-08",
+   "source": "IDB",
+   "title": "Supervision Firm for ICT readiness: School Improvement",
+   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000653-1309149739-67"
+  },
+  {
+   "buyer": "Consolidating Access to Inclusive Quality Education in Suriname",
+   "deadline": "2026-12-28",
+   "id": "idb-39955",
+   "kind": "Consulting Firms",
+   "lang": "en",
+   "published": "2026-12-08",
+   "source": "IDB",
+   "title": "SSRA Data Processing and Analysis Firm",
+   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1967619452-1027"
+  },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
    "deadline": null,
@@ -358,23 +410,23 @@
  ],
  "sources": {
   "IDB": {
-   "count": 32,
-   "fetched_at": "2026-12-09T07:54:47+00:00",
+   "count": 33,
+   "fetched_at": "2026-12-09T23:23:45+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-12-09T07:54:46+00:00",
+   "fetched_at": "2026-12-09T23:23:44+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-09T07:54:46+00:00",
+   "fetched_at": "2026-12-09T23:23:44+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-09T07:54:46+00:00",
+   "fetched_at": "2026-12-09T23:23:44+00:00",
    "ok": true
   }
  }
