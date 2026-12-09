@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-09T03:35:48+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Venezuela wil 31 ton goud terug uit Londen",
+   "url": "https://www.dbsuriname.com/2026/12/09/venezuela-wil-31-ton-goud-terug-uit-londen/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-08T22:50:45+00:00",
    "source": "Suriname Herald",
    "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
@@ -412,16 +419,9 @@
    "source": "Starnieuws",
    "title": "Een hogere kredietrating is geen bewijs van behoorlijk bestuur",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95090"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T09:11:47+00:00",
-   "source": "Suriname Herald",
-   "title": "Achterblijvende kinderen betalen emotionele prijs van migratie",
-   "url": "https://www.srherald.com/suriname/2026/11/30/achterblijvende-kinderen-betalen-emotionele-prijs-van-migratie/"
   }
  ],
- "fetched_at": "2026-12-08T23:29:41+00:00",
+ "fetched_at": "2026-12-09T07:56:02+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,36 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-08T23:29:40+00:00",
+   "fetched_at": "2026-12-09T07:55:35+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-08T23:29:39+00:00",
+   "fetched_at": "2026-12-09T07:55:08+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
+   "error": "The read operation timed out",
+   "failed_at": "2026-12-09T07:55:35+00:00",
    "fetched_at": "2026-12-08T23:29:40+00:00",
-   "ok": true
+   "ok": false
   },
   "Suriname Herald economie": {
    "count": 10,
+   "error": "The read operation timed out",
+   "failed_at": "2026-12-09T07:56:01+00:00",
    "fetched_at": "2026-12-08T23:29:40+00:00",
-   "ok": true
+   "ok": false
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-08T23:29:39+00:00",
+   "fetched_at": "2026-12-09T07:55:10+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-08T23:29:41+00:00",
+   "fetched_at": "2026-12-09T07:56:02+00:00",
    "ok": true
   }
  }

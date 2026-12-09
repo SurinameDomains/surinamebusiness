@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T23:29:23+00:00",
+ "fetched_at": "2026-12-09T07:54:47+00:00",
  "items": [
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -102,16 +102,6 @@
    "source": "IDB",
    "title": "AMENDMENT - RFI Potential Implementation Partner for the Early Childhood Development (ECD) Intervention for FBZwHH Households",
    "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000783-1555610092-82"
-  },
-  {
-   "buyer": "Staatsolie Maatschappij Suriname N.V.",
-   "deadline": "2026-12-08",
-   "id": "so-en-procurement-opportunities-rumas-foundation",
-   "lang": "en",
-   "published": "2026-11-23",
-   "source": "Staatsolie",
-   "title": "Request for Expression of Interest for Renovation and Paintwork at the training center of RUMAS Foundation",
-   "url": "https://www.staatsolie.com/en/procurement-opportunities/rumas-foundation/"
   },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -369,22 +359,22 @@
  "sources": {
   "IDB": {
    "count": 32,
-   "fetched_at": "2026-12-08T23:29:23+00:00",
+   "fetched_at": "2026-12-09T07:54:47+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-12-08T23:29:22+00:00",
+   "fetched_at": "2026-12-09T07:54:46+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-08T23:29:23+00:00",
+   "fetched_at": "2026-12-09T07:54:46+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-08T23:29:22+00:00",
+   "fetched_at": "2026-12-09T07:54:46+00:00",
    "ok": true
   }
  }
