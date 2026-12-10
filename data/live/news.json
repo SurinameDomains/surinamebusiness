@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-10T09:53:00+00:00",
+   "source": "Starnieuws",
+   "title": "EBS-klanten wachten ruim een jaar op reeds betaalde stroomaansluiting",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95247"
+  },
+  {
+   "econ": false,
    "published": "2026-12-09T19:18:00+00:00",
    "source": "Starnieuws",
    "title": "Rechter gelast teruggave 3.311 stroommasten aan EBS; beslag was rechtmatig",
@@ -412,17 +419,17 @@
    "source": "Suriname Herald",
    "title": "ECD voert prijscontroles op met nieuwe apparatuur en extra voertuigen",
    "url": "https://www.srherald.com/suriname/2026/12/01/ecd-voert-prijscontroles-op-met-nieuwe-apparatuur-en-extra-voertuigen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-01T18:47:29+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Belastingdienst informeert VSB over vernieuwing belastingwetgeving",
-   "url": "https://www.dbsuriname.com/2026/12/01/belastingdienst-informeert-vsb-over-vernieuwing-belastingwetgeving/"
   }
  ],
- "fetched_at": "2026-12-09T23:24:08+00:00",
+ "fetched_at": "2026-12-10T11:33:33+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-10T01:01:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Aanbieding Local Content-wet markeert nieuwe voorbereidingsfase",
+   "url": "https://dwtonline.com/aanbieding-local-content-wet-markeert-nieuwe-voorbereidingsfase/"
+  },
   {
    "econ": false,
    "published": "2026-12-09T17:16:00+00:00",
@@ -695,44 +702,39 @@
    "source": "Dagblad Suriname",
    "title": "Staatsolie raamt staatsinkomsten uit KrakaWi op 7 miljard US dollar",
    "url": "https://www.dbsuriname.com/2026/11/27/staatsolie-raamt-staatsinkomsten-uit-krakawi-op-7-miljard-us-dollar/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T15:45:05+00:00",
-   "source": "Suriname Herald",
-   "title": "DNA-leden verwelkomen Petronas-FID, maar eisen inzage in contracten",
-   "url": "https://www.srherald.com/suriname/2026/11/27/dna-leden-verwelkomen-petronas-fid-maar-eisen-inzage-in-contracten/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-09T23:24:06+00:00",
+   "fetched_at": "2026-12-10T11:33:31+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-12-09T23:24:03+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-10T11:33:29+00:00",
    "ok": true
   },
   "Suriname Herald": {
-   "count": 10,
-   "fetched_at": "2026-12-09T23:24:05+00:00",
+   "count": 0,
+   "fetched_at": "2026-12-10T11:33:31+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
+   "error": "HTTP Error 404: Not Found",
+   "failed_at": "2026-12-10T11:33:32+00:00",
    "fetched_at": "2026-12-09T23:24:06+00:00",
-   "ok": true
+   "ok": false
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-09T23:24:05+00:00",
+   "fetched_at": "2026-12-10T11:33:31+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-09T23:24:08+00:00",
+   "fetched_at": "2026-12-10T11:33:33+00:00",
    "ok": true
   }
  }

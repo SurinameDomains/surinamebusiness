@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:23:45+00:00",
+ "fetched_at": "2026-12-10T11:33:05+00:00",
  "items": [
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -396,37 +396,27 @@
    "source": "gov.sr",
    "title": "Het vervangen, verfraaien en bedrijfsklaar opleveren van een tweetal VRI’s voor de afdeling Verkeersmonitoring en Digitale Techniek van het Directoraat Veiligheid en Mobiliteit",
    "url": "https://gov.sr/aanbestedingen/het-vervangen-verfraaien-en-bedrijfsklaar-opleveren-van-een-tweetal-vris-voor-de-afdeling-verkeersmonitoring-en-digitale-techniek-van-het-directoraat-veiligheid-en-mobiliteit/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-162604",
-   "lang": "nl",
-   "published": "2026-09-25",
-   "source": "gov.sr",
-   "title": "Het herinrichten van een openruimte van het nieuw gebouw van het ministerie van Arbeid, Werkgelegenheid & Jeugdzaken aan de Lalla Rookhweg #25 (oud Babylon gebouw)",
-   "url": "https://gov.sr/aanbestedingen/het-herinrichten-van-een-openruimte-van-het-nieuw-gebouw-van-het-ministerie-van-arbeid-werkgelegenheid-jeugdzaken-aan-de-lalla-rookhweg-25-oud-babylon-gebouw/"
   }
  ],
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-09T23:23:45+00:00",
+   "fetched_at": "2026-12-10T11:33:05+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
-   "fetched_at": "2026-12-09T23:23:44+00:00",
+   "fetched_at": "2026-12-10T11:33:04+00:00",
    "ok": true
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-09T23:23:44+00:00",
+   "fetched_at": "2026-12-10T11:33:05+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-09T23:23:44+00:00",
+   "fetched_at": "2026-12-10T11:33:04+00:00",
    "ok": true
   }
  }

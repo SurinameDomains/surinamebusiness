@@ -1,6 +1,16 @@
 {
- "fetched_at": "2026-12-09T23:24:03+00:00",
+ "fetched_at": "2026-12-10T11:33:29+00:00",
  "items": [
+  {
+   "deadline": null,
+   "employer": "Newmont Suriname",
+   "id": "nm-45714",
+   "location": "Paramaribo",
+   "published": "2026-12-10",
+   "source": "Newmont",
+   "title": "Specialist, Drill and Blast Suriname",
+   "url": "https://jobs.newmont.com/us/en/job/45714"
+  },
   {
    "deadline": "2026-12-24",
    "employer": "UNDP Suriname",
@@ -125,39 +135,39 @@
  "ok": true,
  "sources": {
   "Newmont": {
-   "count": 3,
-   "fetched_at": "2026-12-09T23:23:48+00:00",
+   "count": 4,
+   "fetched_at": "2026-12-10T11:33:14+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-09T23:23:47+00:00",
+   "fetched_at": "2026-12-10T11:33:14+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-09T23:23:53+00:00",
+   "fetched_at": "2026-12-10T11:33:20+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-09T23:24:03+00:00",
+   "fetched_at": "2026-12-10T11:33:29+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 4,
-   "fetched_at": "2026-12-09T23:23:59+00:00",
+   "fetched_at": "2026-12-10T11:33:26+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-09T23:23:59+00:00",
+   "failed_at": "2026-12-10T11:33:26+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-09T23:24:01+00:00",
+   "fetched_at": "2026-12-10T11:33:27+00:00",
    "ok": true
   }
  }
