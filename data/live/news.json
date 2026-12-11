@@ -2,6 +2,55 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-11T03:59:00+00:00",
+   "source": "Starnieuws",
+   "title": "Column: Pronken met krediet voor een toekomst die nog moet worden waargemaakt",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95256"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-11T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "Niet beleid, maar olievooruitzichten doorslaggevend bij B-kredietrating",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95245"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-11T01:47:00+00:00",
+   "source": "Starnieuws",
+   "title": "EBS wil 26 dorpen in zuiden Suriname van 24-uursstroom voorzien",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95250"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-10T23:34:25+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Suriname, Nederland en IDB-groep starten ontwikkelingsfonds van €33,33 miljoen",
+   "url": "https://www.dbsuriname.com/2026/12/10/suriname-nederland-en-idb-groep-starten-ontwikkelingsfonds-van-e3333-miljoen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-10T23:05:38+00:00",
+   "source": "de Ware Tijd",
+   "title": "Belastingvrijstelling Petronas resultaat van bestuurlijke chaos",
+   "url": "https://dwtonline.com/belastingvrijstelling-petronas-resultaat-van-bestuurlijke-chaos/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-10T22:13:50+00:00",
+   "source": "Suriname Herald",
+   "title": "Suriname, Nederland en IDB lanceren ontwikkelingsfonds van 33,33 miljoen euro",
+   "url": "https://www.srherald.com/suriname/2026/12/10/suriname-nederland-en-idb-lanceren-ontwikkelingsfonds-van-3333-miljoen-euro/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-10T17:31:00+00:00",
+   "source": "Starnieuws",
+   "title": "EBS: Wachttijd voor nieuwe stroomgeneratoren opgelopen tot vijf jaar",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95249"
+  },
+  {
+   "econ": false,
    "published": "2026-12-10T09:53:00+00:00",
    "source": "Starnieuws",
    "title": "EBS-klanten wachten ruim een jaar op reeds betaalde stroomaansluiting",
@@ -370,59 +419,24 @@
    "source": "Suriname Herald",
    "title": "Petronas vindt opnieuw olie voor kust Suriname: raak bij Kiskadee-1 in Blok 52",
    "url": "https://www.srherald.com/suriname/2026/12/03/petronas-vindt-opnieuw-olie-voor-kust-suriname-raak-bij-kiskadee-1-in-blok-52/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T16:29:00+00:00",
-   "source": "Starnieuws",
-   "title": "PETRONAS doet nieuwe olievondst in Blok 52",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95153"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "GranMorgu voor 50 procent voltooid; boringen starten in januari",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95143"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T03:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "‘El Dorado is een Chinees’ (2/slot): ‘In de goudvelden is de winst 200 tot 300 procent, zo ook het risico’",
-   "url": "https://dwtonline.com/el-dorado-is-een-chinees-2-slot-in-de-goudvelden-is-de-winst-200-tot-300-procent-zo-ook-het-risico/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-02T21:04:13+00:00",
-   "source": "Suriname Herald",
-   "title": "Britse exportkredietagentschap biedt Suriname financieringsmogelijkheden tot US$ 300 miljoen",
-   "url": "https://www.srherald.com/suriname/2026/12/02/britse-exportkredietagentschap-biedt-suriname-financieringsmogelijkheden-tot-us-300-miljoen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-02T17:29:00+00:00",
-   "source": "Starnieuws",
-   "title": "Twee verdachten aangehouden na vondst lichaam in goudgebied Silla",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95138"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-02T03:44:00+00:00",
-   "source": "Starnieuws",
-   "title": "DNA neemt Wet Rechtspraak Belastingzaken met 44 stemmen aan",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95130"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-01T21:56:13+00:00",
-   "source": "Suriname Herald",
-   "title": "ECD voert prijscontroles op met nieuwe apparatuur en extra voertuigen",
-   "url": "https://www.srherald.com/suriname/2026/12/01/ecd-voert-prijscontroles-op-met-nieuwe-apparatuur-en-extra-voertuigen/"
   }
  ],
- "fetched_at": "2026-12-10T11:33:33+00:00",
+ "fetched_at": "2026-12-11T04:45:34+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-11T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "Niet beleid, maar olievooruitzichten doorslaggevend bij B-kredietrating",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95245"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-10T23:05:38+00:00",
+   "source": "de Ware Tijd",
+   "title": "Belastingvrijstelling Petronas resultaat van bestuurlijke chaos",
+   "url": "https://dwtonline.com/belastingvrijstelling-petronas-resultaat-van-bestuurlijke-chaos/"
+  },
   {
    "econ": false,
    "published": "2026-12-10T01:01:00+00:00",
@@ -688,53 +702,37 @@
    "source": "Suriname Herald",
    "title": "Belastingvrijstelling Petronas kan al binnen drie tot vier jaar eindigen",
    "url": "https://www.srherald.com/suriname/2026/11/28/belastingvrijstelling-petronas-kan-al-binnen-drie-tot-vier-jaar-eindigen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T20:02:34+00:00",
-   "source": "Suriname Herald",
-   "title": "Jagesar: Suriname heeft inkomsten uit Blok 52 eigenlijk niet meer nodig",
-   "url": "https://www.srherald.com/suriname/2026/11/27/jagesar-suriname-heeft-inkomsten-uit-blok-52-eigenlijk-niet-meer-nodig/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-27T16:06:01+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Staatsolie raamt staatsinkomsten uit KrakaWi op 7 miljard US dollar",
-   "url": "https://www.dbsuriname.com/2026/11/27/staatsolie-raamt-staatsinkomsten-uit-krakawi-op-7-miljard-us-dollar/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-10T11:33:31+00:00",
+   "fetched_at": "2026-12-11T04:45:32+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-10T11:33:29+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-11T04:45:30+00:00",
    "ok": true
   },
   "Suriname Herald": {
-   "count": 0,
-   "fetched_at": "2026-12-10T11:33:31+00:00",
+   "count": 10,
+   "fetched_at": "2026-12-11T04:45:32+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-10T11:33:32+00:00",
-   "fetched_at": "2026-12-09T23:24:06+00:00",
-   "ok": false
+   "fetched_at": "2026-12-11T04:45:33+00:00",
+   "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-10T11:33:31+00:00",
+   "fetched_at": "2026-12-11T04:45:32+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-10T11:33:33+00:00",
+   "fetched_at": "2026-12-11T04:45:34+00:00",
    "ok": true
   }
  }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T11:33:29+00:00",
+ "fetched_at": "2026-12-11T04:45:30+00:00",
  "items": [
   {
    "deadline": null,
@@ -78,16 +78,6 @@
    "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37455"
   },
   {
-   "deadline": "2026-12-10",
-   "employer": "UNDP Suriname",
-   "id": "undp-38314",
-   "location": "Paramaribo, Suriname",
-   "published": "2026-11-26",
-   "source": "UNDP",
-   "title": "Project Associate",
-   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38314"
-  },
-  {
    "deadline": null,
    "employer": "Newmont Suriname",
    "id": "nm-45685",
@@ -136,38 +126,38 @@
  "sources": {
   "Newmont": {
    "count": 4,
-   "fetched_at": "2026-12-10T11:33:14+00:00",
+   "fetched_at": "2026-12-11T04:45:17+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-10T11:33:14+00:00",
+   "fetched_at": "2026-12-11T04:45:16+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-10T11:33:20+00:00",
+   "fetched_at": "2026-12-11T04:45:22+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-10T11:33:29+00:00",
+   "fetched_at": "2026-12-11T04:45:30+00:00",
    "ok": true
   },
   "UNDP": {
-   "count": 4,
-   "fetched_at": "2026-12-10T11:33:26+00:00",
+   "count": 3,
+   "fetched_at": "2026-12-11T04:45:26+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-10T11:33:26+00:00",
+   "failed_at": "2026-12-11T04:45:26+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-10T11:33:27+00:00",
+   "fetched_at": "2026-12-11T04:45:28+00:00",
    "ok": true
   }
  }
