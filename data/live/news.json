@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-11T20:05:29+00:00",
+   "source": "Suriname Herald",
+   "title": "Vreedzaam wil pensioenuitkering beschermen als Centrale Bank bij fonds ingrijpt",
+   "url": "https://www.srherald.com/suriname/2026/12/11/vreedzaam-wil-pensioenuitkering-beschermen-als-centrale-bank-bij-fonds-ingrijpt/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-11T17:33:24+00:00",
+   "source": "Suriname Herald",
+   "title": "Wel betaald, geen stroom: EBS-klanten wachten door tekort aan masten",
+   "url": "https://www.srherald.com/suriname/2026/12/11/wel-betaald-geen-stroom-ebs-klanten-wachten-door-tekort-aan-masten/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-11T03:59:00+00:00",
    "source": "Starnieuws",
    "title": "Column: Pronken met krediet voor een toekomst die nog moet worden waargemaakt",
@@ -405,24 +419,24 @@
    "source": "Suriname Herald",
    "title": "Vrouw achter stuur overvallen en beroofd van dikke gouden halsketting",
    "url": "https://www.srherald.com/suriname/2026/12/03/vrouw-achter-stuur-overvallen-en-beroofd-van-dikke-gouden-halsketting/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T17:36:12+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Nieuwe olievondst PETRONAS in Blok 52: Kiskadee-1 bevestigt weer belofte van offshore Suriname",
-   "url": "https://www.dbsuriname.com/2026/12/03/nieuwe-olievondst-petronas-in-blok-52-kiskadee-1-bevestigt-weer-belofte-van-offshore-suriname/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T16:33:05+00:00",
-   "source": "Suriname Herald",
-   "title": "Petronas vindt opnieuw olie voor kust Suriname: raak bij Kiskadee-1 in Blok 52",
-   "url": "https://www.srherald.com/suriname/2026/12/03/petronas-vindt-opnieuw-olie-voor-kust-suriname-raak-bij-kiskadee-1-in-blok-52/"
   }
  ],
- "fetched_at": "2026-12-11T04:45:34+00:00",
+ "fetched_at": "2026-12-11T21:54:13+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-11T15:00:03+00:00",
+   "source": "de Ware Tijd",
+   "title": "Local content",
+   "url": "https://dwtonline.com/local-content-2/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-11T11:50:00+00:00",
+   "source": "Starnieuws",
+   "title": "Local Content 2: Wanneer gaan we die eerlijke kans daadwerkelijk creëren?",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95252"
+  },
   {
    "econ": false,
    "published": "2026-12-11T03:01:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "SEOB wil uitgavenplafonds en anticorruptiemechanismen vóór komst olie-inkomsten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95088"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T15:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Gas voor de toekomst",
-   "url": "https://dwtonline.com/gas-voor-de-toekomst/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-28T04:47:26+00:00",
-   "source": "Suriname Herald",
-   "title": "Belastingvrijstelling Petronas kan al binnen drie tot vier jaar eindigen",
-   "url": "https://www.srherald.com/suriname/2026/11/28/belastingvrijstelling-petronas-kan-al-binnen-drie-tot-vier-jaar-eindigen/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-11T04:45:32+00:00",
+   "fetched_at": "2026-12-11T21:54:11+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-11T04:45:30+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-11T21:54:09+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-11T04:45:32+00:00",
+   "fetched_at": "2026-12-11T21:54:10+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-11T04:45:33+00:00",
+   "fetched_at": "2026-12-11T21:54:12+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-11T04:45:32+00:00",
+   "fetched_at": "2026-12-11T21:54:10+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-11T04:45:34+00:00",
+   "fetched_at": "2026-12-11T21:54:13+00:00",
    "ok": true
   }
  }

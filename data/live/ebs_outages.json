@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T04:45:42+00:00",
+ "fetched_at": "2026-12-11T21:54:19+00:00",
  "notices": [
   {
    "date": "2026-12-08",
@@ -17,23 +17,6 @@
    "text": "",
    "title": "Gepland onderhoud dinsdag 8 december 2026",
    "url": "https://nvebs.com/nieuws/1679/gepland-onderhoud-dinsdag-8-december-2026"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=756c46b5b6054548b9c20c64af276d0d",
-   "slots": [
-    {
-     "areas": "GEDEELTE COESEWIJNESTRAAT TUSSEN DUISBURGLAAN EN TYRONNEWEG, NW. INDUSTRIEWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-08",
-     "district": "Paramaribo",
-     "from": "09:00",
-     "to": "14:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud dinsdag 8 december 2026",
-   "url": "https://nvebs.com/nieuws/1677/gepland-onderhoud-dinsdag-8-december-2026"
   },
   {
    "date": "2026-12-09",
@@ -70,21 +53,38 @@
    "url": "https://nvebs.com/nieuws/1680/gepland-onderhoud-woensdag-9-december-2026"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d753a3031a4b492b83be6b59852c6a1f",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=8a12999e93d14a39a63127e5ad3f9f69",
    "slots": [
     {
-     "areas": "GEDEELTE KASOEDJIEWEG TUSSEN RODE IBISSTRAAT EN ANTON DRAGTENWEG, GEDEELTE GRAPEFRUITSTRAAT TUSSEN RODE IBISSTRAAT EN ADVOCAATSTRAAT, GEDEELTE LEPELAARSTRAAT TUSSEN SABAKOESTRAAT EN KORTJESTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-11",
+     "areas": "GEDEELTE NIEUW WEERGEVONDENWEG TUSSEN INDIRA GANDHIWEG EN GHIRAOWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-12",
      "district": "Paramaribo",
-     "from": "09:00",
-     "to": "14:00"
+     "from": "08:30",
+     "to": "16:00"
     }
    ],
    "text": "",
-   "title": "Gepland onderhoud vrijdag 11 december 2026",
-   "url": "https://nvebs.com/nieuws/1678/gepland-onderhoud-vrijdag-11-december-2026"
+   "title": "Gepland onderhoud zaterdag 12 december 2026",
+   "url": "https://nvebs.com/nieuws/1682/gepland-onderhoud-zaterdag-12-december-2026"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c624ce9570f04406b99632dfb7310d78",
+   "slots": [
+    {
+     "areas": "GEDEELTE AFOBAKAWEG TUSSEN KRAKKAWEG EN WEG NAAR BABUNHOL, GEHEEL KRAKKAWEG, CABENDADORP EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-13",
+     "district": "Para/Brokonpondo",
+     "from": "08:00",
+     "to": "15:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud zondag 13 december 2026",
+   "url": "https://nvebs.com/nieuws/1683/gepland-onderhoud-zondag-13-december-2026"
   }
  ],
  "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen"
