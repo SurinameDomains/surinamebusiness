@@ -1,57 +1,6 @@
 {
- "fetched_at": "2026-12-11T21:54:19+00:00",
+ "fetched_at": "2026-12-13T04:19:51+00:00",
  "notices": [
-  {
-   "date": "2026-12-08",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=a213aa2a5e304dd5bb24fb0e0b4cdb6a",
-   "slots": [
-    {
-     "areas": "GEDEELTE NIEUWE CHARLESBURGWEG TUSSEN RINGWEG-NOORD EN JAHOERWEG, GEHEEL SCHMELTZWEG, SOEKROELAAN EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-08",
-     "district": "Paramaribo",
-     "from": "08:30",
-     "to": "16:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud dinsdag 8 december 2026",
-   "url": "https://nvebs.com/nieuws/1679/gepland-onderhoud-dinsdag-8-december-2026"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=2b6036af6e59444e81fa5fbd6459a9e4",
-   "slots": [
-    {
-     "areas": "GEDEELTE PRONKWEG TUSSEN COMMISSARIS ROBLESWEG EN DIVISIEWEG, VOORBURGWEG, BEVELHEBBERWEG-NOORD, BEVELHEBBERWEG-ZUID, BRIGADE GENERAALWEG - NOORD EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-09",
-     "district": "Commewijne",
-     "from": "08:00",
-     "to": "14:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud woensdag 9 december 2026",
-   "url": "https://nvebs.com/nieuws/1681/gepland-onderhoud-woensdag-9-december-2026"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=67c06e7dd6bd47f5ba51d7ccd139fc39",
-   "slots": [
-    {
-     "areas": "GEHEEL LEIDING 7A EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-09",
-     "district": "Wanica",
-     "from": "08:30",
-     "to": "14:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud woensdag 9 december 2026",
-   "url": "https://nvebs.com/nieuws/1680/gepland-onderhoud-woensdag-9-december-2026"
-  },
   {
    "date": "2026-12-12",
    "kind": "planned",
@@ -85,6 +34,23 @@
    "text": "",
    "title": "Gepland onderhoud zondag 13 december 2026",
    "url": "https://nvebs.com/nieuws/1683/gepland-onderhoud-zondag-13-december-2026"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795",
+   "slots": [
+    {
+     "areas": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN KARIMANWEG EN SATHOEWEG, BABOE G. SEWRAJSINGHWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-15",
+     "district": "Wanica/ Paramaribo",
+     "from": "08:30",
+     "to": "14:30"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud dinsdag 15 december 2026",
+   "url": "https://nvebs.com/nieuws/1686/gepland-onderhoud-dinsdag-15-december-2026"
   }
  ],
  "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen"

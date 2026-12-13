@@ -2,6 +2,76 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-13T04:05:00+00:00",
+   "source": "Starnieuws",
+   "title": "VHP dreigt financiële toezichtwetten niet te steunen; bevoegdheden CBvS ter discussie",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95290"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "GranMorgu begint in april met aanleg van 200 kilometer onderzeese infrastructuur",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95287"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T23:50:34+00:00",
+   "source": "Suriname Herald",
+   "title": "Beschieting Martin Luther Kingweg: 100 gram ruw goud en US$ 15.000 buitgemaakt",
+   "url": "https://www.srherald.com/suriname/2026/12/12/beschieting-martin-luther-kingweg-100-gram-ruw-goud-en-us-15-000-buitgemaakt/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T23:50:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Twee doden bij afzonderlijke bedrijfsongevallen",
+   "url": "https://dwtonline.com/twee-doden-bij-afzonderlijke-bedrijfsongevallen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T23:11:00+00:00",
+   "source": "Starnieuws",
+   "title": "Rovers beschieten Ford Raptor; US$ 15.000 en 100 gram goud buitgemaakt",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95294"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T22:51:41+00:00",
+   "source": "Dagblad Suriname",
+   "title": "SLM: Hoeveel belastinggeld mag nog verdwijnen zonder antwoorden?",
+   "url": "https://www.dbsuriname.com/2026/12/12/slm-hoeveel-belastinggeld-mag-nog-verdwijnen-zonder-antwoorden/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T21:25:00+00:00",
+   "source": "Starnieuws",
+   "title": "Inbrekers kraken kluis goudopkoopbedrijf; 200 gram goud en US$ 5.000 buit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95286"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T15:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Rol Toerisme Autoriteit",
+   "url": "https://dwtonline.com/rol-toerisme-autoriteit/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T14:34:26+00:00",
+   "source": "Dagblad Suriname",
+   "title": "MP’er vermoedelijk betrokken bij voorbereiding gewapende beroving ondernemer te Kwangu",
+   "url": "https://www.dbsuriname.com/2026/12/12/mper-vermoedelijk-betrokken-bij-voorbereiding-gewapende-beroving-ondernemer-te-kwangu/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T13:52:00+00:00",
+   "source": "Starnieuws",
+   "title": "Guyanese olie verovert meer terrein op Britse markt",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95280"
+  },
+  {
+   "econ": false,
    "published": "2026-12-12T09:56:00+00:00",
    "source": "Starnieuws",
    "title": "TotalEnergies gaat in 2027 op zoek naar nieuwe olievoorraden in Blok 58",
@@ -349,80 +419,24 @@
    "source": "de Ware Tijd",
    "title": "Man Mit’ Man wil investeren in sterke en evenwichtige mannen",
    "url": "https://dwtonline.com/man-mit-man-wil-investeren-in-sterke-en-evenwichtige-mannen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T04:09:00+00:00",
-   "source": "Starnieuws",
-   "title": "Parmessar: Toekomstige olie- en gasovereenkomsten behoeven goedkeuring DNA",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-05T03:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Tax Holiday Petronas mogelijk uit Investeringswet 2002: ‘Belastingen moeten niet in een contract geregeld worden’",
-   "url": "https://dwtonline.com/tax-holiday-petronas-mogelijk-uit-investeringswet-2002-belastingen-moeten-niet-in-een-contract-geregeld-worden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T21:15:13+00:00",
-   "source": "de Ware Tijd",
-   "title": "‘Granmorgu begint vorm te krijgen in Suriname’",
-   "url": "https://dwtonline.com/granmorgu-begint-vorm-te-krijgen-in-suriname/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T15:02:55+00:00",
-   "source": "Suriname Herald",
-   "title": "Bromfietser overleden na botsing tegen EBS-paal in Nickerie",
-   "url": "https://www.srherald.com/suriname/2026/12/04/bromfietser-overleden-na-botsing-tegen-ebs-paal-in-nickerie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T13:35:00+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Belastingdienst krijgt internationale ondersteuning bij aanpak belastingontduiking",
-   "url": "https://www.dbsuriname.com/2026/12/04/belastingdienst-krijgt-internationale-ondersteuning-bij-aanpak-belastingontduiking/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T13:30:00+00:00",
-   "source": "Dagblad Suriname",
-   "title": "UBO-register moet meer inzicht geven in werkelijke eigenaren van bedrijven",
-   "url": "https://www.dbsuriname.com/2026/12/04/ubo-register-moet-meer-inzicht-geven-in-werkelijke-eigenaren-van-bedrijven/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T12:17:54+00:00",
-   "source": "Suriname Herald",
-   "title": "Simons feliciteert Petronas en Staatsolie met olievondst bij Kiskadee-1",
-   "url": "https://www.srherald.com/suriname/2026/12/04/simons-feliciteert-petronas-en-staatsolie-met-olievondst-bij-kiskadee-1/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T04:47:21+00:00",
-   "source": "Suriname Herald",
-   "title": "Adhin vreest dat banen uit olie- en gasindustrie vooral naar buitenlandse arbeidskrachten gaan",
-   "url": "https://www.srherald.com/suriname/2026/12/04/adhin-vreest-dat-banen-uit-olie-en-gasindustrie-vooral-naar-buitenlandse-arbeidskrachten-gaan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T01:55:04+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname zoekt buitenlandse investeerders en partners voor digitale ontwikkeling",
-   "url": "https://www.srherald.com/suriname/2026/12/03/suriname-zoekt-buitenlandse-investeerders-en-partners-voor-digitale-ontwikkeling/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T00:38:19+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname wil investeerders uit Barbados aantrekken met oog op olie- en gasontwikkelingen",
-   "url": "https://www.srherald.com/suriname/2026/12/03/suriname-wil-investeerders-uit-barbados-aantrekken-met-oog-op-olie-en-gasontwikkelingen/"
   }
  ],
- "fetched_at": "2026-12-12T11:50:40+00:00",
+ "fetched_at": "2026-12-13T04:19:40+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-13T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "GranMorgu begint in april met aanleg van 200 kilometer onderzeese infrastructuur",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95287"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-12T13:52:00+00:00",
+   "source": "Starnieuws",
+   "title": "Guyanese olie verovert meer terrein op Britse markt",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95280"
+  },
   {
    "econ": false,
    "published": "2026-12-12T09:56:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Suriname Herald",
    "title": "Olieproductie nadert, maar Surinaamse wetgeving schiet tekort",
    "url": "https://www.srherald.com/suriname/2026/12/01/olieproductie-nadert-maar-surinaamse-wetgeving-schiet-tekort/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-01T18:14:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Studenten stellen: Surinaamse wetgeving niet gereed voor olie en gas",
-   "url": "https://dwtonline.com/studenten-stellen-surinaamse-wetgeving-niet-gereed-voor-olie-en-gas/"
-  },
-  {
-   "econ": false,
-   "published": "2026-11-30T22:16:23+00:00",
-   "source": "Suriname Herald",
-   "title": "Santokhi-Seenacherry eist openheid over miljardenlening: toezicht moet er zijn vóór oliegeld komt",
-   "url": "https://www.srherald.com/suriname/2026/11/30/santokhi-seenacherry-eist-openheid-over-miljardenlening-toezicht-moet-er-zijn-voor-oliegeld-komt/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-12T11:50:39+00:00",
+   "fetched_at": "2026-12-13T04:19:39+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-12-12T11:50:36+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-13T04:19:37+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-12T11:50:38+00:00",
+   "fetched_at": "2026-12-13T04:19:38+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-12T11:50:39+00:00",
+   "fetched_at": "2026-12-13T04:19:39+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-12T11:50:38+00:00",
+   "fetched_at": "2026-12-13T04:19:38+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-12T11:50:40+00:00",
+   "fetched_at": "2026-12-13T04:19:40+00:00",
    "ok": true
   }
  }
