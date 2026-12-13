@@ -2,6 +2,48 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-13T15:43:00+00:00",
+   "source": "Starnieuws",
+   "title": "GranMorgu: ruim US$ 700 miljoen uitgegeven of gecommitteerd in Suriname",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95288"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T13:03:38+00:00",
+   "source": "Suriname Herald",
+   "title": "Jogi wil top Centrale Bank persoonlijk aansprakelijk stellen bij falend toezicht",
+   "url": "https://www.srherald.com/suriname/2026/12/13/jogi-wil-top-centrale-bank-persoonlijk-aansprakelijk-stellen-bij-falend-toezicht/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T13:01:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Dagelijks bestuur VSB versterkt met Rajiv Hieralal en Clint Fazal Alikhan",
+   "url": "https://dwtonline.com/dagelijks-bestuur-vsb-versterkt-met-rajiv-hieralal-en-clint-fazal-alikhan/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T09:18:12+00:00",
+   "source": "Suriname Herald",
+   "title": "Zeven startende ondernemers ontvangen US$ 21.850 aan subsidies via Vonzell Venture Lab",
+   "url": "https://www.srherald.com/suriname/2026/12/13/zeven-startende-ondernemers-ontvangen-us-21-850-aan-subsidies-via-vonzell-venture-lab/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T06:02:00+00:00",
+   "source": "Starnieuws",
+   "title": "Armoede neemt opnieuw toe in Argentinië ondanks economisch beleid Milei",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95291"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T04:53:19+00:00",
+   "source": "Suriname Herald",
+   "title": "Vorswijk: worden Surinaamse ondernemers straks gedwongen hun aandelen te verkopen?",
+   "url": "https://www.srherald.com/suriname/2026/12/13/vorswijk-worden-surinaamse-ondernemers-straks-gedwongen-hun-aandelen-te-verkopen/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-13T04:05:00+00:00",
    "source": "Starnieuws",
    "title": "VHP dreigt financiële toezichtwetten niet te steunen; bevoegdheden CBvS ter discussie",
@@ -377,52 +419,24 @@
    "source": "de Ware Tijd",
    "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
    "url": "https://dwtonline.com/bedrijfsleven-vraagt-om-transparant-investeringsbeleid-ook-wij-lopen-aanzienlijke-risicos-bij-investeringen-in-local-content/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T19:47:48+00:00",
-   "source": "Suriname Herald",
-   "title": "Lau wil voorkomen dat banken extra kosten doorberekenen aan rekeninghouders",
-   "url": "https://www.srherald.com/suriname/2026/12/05/lau-wil-voorkomen-dat-banken-extra-kosten-doorberekenen-aan-rekeninghouders/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T17:54:00+00:00",
-   "source": "Starnieuws",
-   "title": "Suriname betrokken bij Mercosur-top, verdeeldheid zet toekomst handelsblok onder druk",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95179"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T16:36:35+00:00",
-   "source": "Suriname Herald",
-   "title": "Brunings: Suriname kan 60 procent van olie- en gasopbrengsten ontvangen",
-   "url": "https://www.srherald.com/suriname/2026/12/05/brunings-suriname-kan-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T10:03:00+00:00",
-   "source": "Starnieuws",
-   "title": "Stabiele koers, stijgende prijzen: DNA bezorgd over koopkracht en ongelijkheid",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95173"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T09:21:05+00:00",
-   "source": "Suriname Herald",
-   "title": "Betterson wil weten of spaargeld bij alle kredietinstellingen in Suriname veilig is",
-   "url": "https://www.srherald.com/suriname/2026/12/05/betterson-wil-weten-of-spaargeld-bij-alle-kredietinstellingen-in-suriname-veilig-is/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T08:57:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Man Mit’ Man wil investeren in sterke en evenwichtige mannen",
-   "url": "https://dwtonline.com/man-mit-man-wil-investeren-in-sterke-en-evenwichtige-mannen/"
   }
  ],
- "fetched_at": "2026-12-13T04:19:40+00:00",
+ "fetched_at": "2026-12-13T19:29:47+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-13T15:43:00+00:00",
+   "source": "Starnieuws",
+   "title": "GranMorgu: ruim US$ 700 miljoen uitgegeven of gecommitteerd in Suriname",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95288"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T15:01:42+00:00",
+   "source": "Suriname Herald",
+   "title": "Guyana schakelt internationale expert in voor oliekostengeschil van US$ 214,4 miljoen met ExxonMobil",
+   "url": "https://www.srherald.com/buitenland/2026/12/13/guyana-schakelt-internationale-expert-in-voor-oliekostengeschil-van-us-2144-miljoen-met-exxonmobil/"
+  },
   {
    "econ": false,
    "published": "2026-12-13T03:01:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "NMA erkent vervuiling en explosiegevaar na olielekkage Waterland, maar sanering blijft uit",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95132"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-02T01:45:00+00:00",
-   "source": "Starnieuws",
-   "title": "Debipersad herkozen als VES-voorzitter; aandacht voor beheer oliedollars",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95121"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-02T00:21:29+00:00",
-   "source": "Suriname Herald",
-   "title": "Olieproductie nadert, maar Surinaamse wetgeving schiet tekort",
-   "url": "https://www.srherald.com/suriname/2026/12/01/olieproductie-nadert-maar-surinaamse-wetgeving-schiet-tekort/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-13T04:19:39+00:00",
+   "fetched_at": "2026-12-13T19:29:45+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-13T04:19:37+00:00",
+   "count": 12,
+   "fetched_at": "2026-12-13T19:29:42+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-13T04:19:38+00:00",
+   "fetched_at": "2026-12-13T19:29:44+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-13T04:19:39+00:00",
+   "fetched_at": "2026-12-13T19:29:46+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-13T04:19:38+00:00",
+   "fetched_at": "2026-12-13T19:29:44+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-13T04:19:40+00:00",
+   "fetched_at": "2026-12-13T19:29:47+00:00",
    "ok": true
   }
  }
