@@ -8,7 +8,7 @@
    ],
    "fetched_at": "2026-12-13T19:29:56+00:00",
    "key": "finabank",
-   "live": true,
+   "live": false,
    "name": "Finabank",
    "url": "https://www.finabanknv.com/service-desk/koersen-rates/",
    "usd": [
@@ -22,7 +22,7 @@
     40.35,
     41.13
    ],
-   "fetched_at": "2026-12-13T19:29:57+00:00",
+   "fetched_at": "2026-12-14T08:46:18+00:00",
    "key": "hakrinbank",
    "live": true,
    "name": "Hakrinbank",
@@ -38,7 +38,7 @@
     39.9,
     40.71
    ],
-   "fetched_at": "2026-12-13T19:29:58+00:00",
+   "fetched_at": "2026-12-14T08:46:19+00:00",
    "key": "dsb",
    "live": true,
    "name": "De Surinaamsche Bank (DSB)",
@@ -70,7 +70,7 @@
     40.423,
     41.129
    ],
-   "fetched_at": "2026-12-13T19:29:59+00:00",
+   "fetched_at": "2026-12-14T08:46:20+00:00",
    "key": "godo",
    "live": true,
    "name": "Godo",
@@ -81,5 +81,5 @@
    ]
   }
  ],
- "fetched_at": "2026-12-13T19:29:59+00:00"
+ "fetched_at": "2026-12-14T08:46:20+00:00"
 }

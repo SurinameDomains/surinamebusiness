@@ -2,6 +2,48 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-14T03:01:51+00:00",
+   "source": "Suriname Herald",
+   "title": "Vier nieuwe proefboringen in Blok 58 kunnen GranMorgu langer laten produceren",
+   "url": "https://www.srherald.com/suriname/2026/12/14/vier-nieuwe-proefboringen-in-blok-58-kunnen-granmorgu-langer-laten-produceren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "DNA wil grenzen stellen aan bevoegdheden Centrale Bank bij nieuwe toezichtwetten",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95303"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T01:51:57+00:00",
+   "source": "Suriname Herald",
+   "title": "Niet-geregistreerde bedrijven riskeren vanaf 1 mei 2027 een boete",
+   "url": "https://www.srherald.com/suriname/2026/12/13/niet-geregistreerde-bedrijven-riskeren-vanaf-1-mei-2027-een-boete/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T00:12:27+00:00",
+   "source": "Suriname Herald",
+   "title": "Commissariaat Wanica-Zuidoost wil Chinese investeringen in landbouw, wegen en energie",
+   "url": "https://www.srherald.com/suriname/2026/12/13/commissariaat-wanica-zuidoost-wil-chinese-investeringen-in-landbouw-wegen-en-energie/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T21:03:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Symposium buigt zich over economische relatie Suriname-Nederland vóór 1975",
+   "url": "https://dwtonline.com/symposium-buigt-zich-over-economische-relatie-suriname-nederland-voor-1975/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T20:04:46+00:00",
+   "source": "Suriname Herald",
+   "title": "GranMorgu voor helft uitgevoerd, eerste olie blijft gepland voor 2028",
+   "url": "https://www.srherald.com/suriname/2026/12/13/granmorgu-voor-helft-uitgevoerd-eerste-olie-blijft-gepland-voor-2028/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-13T15:43:00+00:00",
    "source": "Starnieuws",
    "title": "GranMorgu: ruim US$ 700 miljoen uitgegeven of gecommitteerd in Suriname",
@@ -377,52 +419,24 @@
    "source": "Starnieuws",
    "title": "Aanval op Pakistaanse goudmijn legt diepere crisis in Balochistan bloot",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95184"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-06T03:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "SEOB: ‘Structurele kwetsbaarheden blijven aandacht vragen’",
-   "url": "https://dwtonline.com/seob-structurele-kwetsbaarheden-blijven-aandacht-vragen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T03:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T01:56:47+00:00",
-   "source": "Suriname Herald",
-   "title": "LVV traint landbouwers Wit Santi in teelt van zoete bataat",
-   "url": "https://www.srherald.com/suriname/2026/12/05/lvv-traint-landbouwers-wit-santi-in-teelt-van-zoete-bataat/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T01:54:00+00:00",
-   "source": "Starnieuws",
-   "title": "Buitenlandse bedrijven maken zich meer zorgen over zakendoen in China",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95183"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T01:02:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Economisch vooruitzicht Suriname gunstig, maar er is veel huiswerk",
-   "url": "https://dwtonline.com/economisch-vooruitzicht-suriname-gunstig-maar-er-is-veel-huiswerk/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-05T21:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
-   "url": "https://dwtonline.com/bedrijfsleven-vraagt-om-transparant-investeringsbeleid-ook-wij-lopen-aanzienlijke-risicos-bij-investeringen-in-local-content/"
   }
  ],
- "fetched_at": "2026-12-13T19:29:47+00:00",
+ "fetched_at": "2026-12-14T08:45:46+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-14T03:01:51+00:00",
+   "source": "Suriname Herald",
+   "title": "Vier nieuwe proefboringen in Blok 58 kunnen GranMorgu langer laten produceren",
+   "url": "https://www.srherald.com/suriname/2026/12/14/vier-nieuwe-proefboringen-in-blok-58-kunnen-granmorgu-langer-laten-produceren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-13T20:04:46+00:00",
+   "source": "Suriname Herald",
+   "title": "GranMorgu voor helft uitgevoerd, eerste olie blijft gepland voor 2028",
+   "url": "https://www.srherald.com/suriname/2026/12/13/granmorgu-voor-helft-uitgevoerd-eerste-olie-blijft-gepland-voor-2028/"
+  },
   {
    "econ": false,
    "published": "2026-12-13T15:43:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "PETRONAS doet nieuwe olievondst in Blok 52",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95153"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "GranMorgu voor 50 procent voltooid; boringen starten in januari",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95143"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-02T11:38:00+00:00",
-   "source": "Starnieuws",
-   "title": "NMA erkent vervuiling en explosiegevaar na olielekkage Waterland, maar sanering blijft uit",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95132"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-13T19:29:45+00:00",
+   "fetched_at": "2026-12-14T08:45:45+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 12,
-   "fetched_at": "2026-12-13T19:29:42+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-14T08:45:43+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-13T19:29:44+00:00",
+   "fetched_at": "2026-12-14T08:45:44+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-13T19:29:46+00:00",
+   "fetched_at": "2026-12-14T08:45:45+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-13T19:29:44+00:00",
+   "fetched_at": "2026-12-14T08:45:44+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-13T19:29:47+00:00",
+   "fetched_at": "2026-12-14T08:45:46+00:00",
    "ok": true
   }
  }
