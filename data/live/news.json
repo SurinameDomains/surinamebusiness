@@ -2,6 +2,55 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-15T05:57:00+00:00",
+   "source": "Starnieuws",
+   "title": "G20-top Florida begint met handelsdeals en verdeeldheid over Oekraïne",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95317"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-15T03:01:17+00:00",
+   "source": "Suriname Herald",
+   "title": "EBS draait volgens Brunswijk opnieuw verlies: “We moeten altijd iets vinden om het gat te dichten”",
+   "url": "https://www.srherald.com/suriname/2026/12/15/ebs-draait-volgens-brunswijk-opnieuw-verlies-we-moeten-altijd-iets-vinden-om-het-gat-te-dichten/"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-14T19:01:26+00:00",
+   "source": "Suriname Herald",
+   "title": "Euro krijgt nieuw uiterlijk: ontwerpen nieuwe bankbiljetten onthuld",
+   "url": "https://www.srherald.com/economie/2026/12/14/euro-krijgt-nieuw-uiterlijk-ontwerpen-nieuwe-bankbiljetten-onthuld/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T17:08:00+00:00",
+   "source": "Starnieuws",
+   "title": "Parmessar wil voorkomen dat zware toezichtregels kleine ondernemers verdringen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95298"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T13:20:00+00:00",
+   "source": "Starnieuws",
+   "title": "Twee arbeiders binnen twee dagen omgekomen bij bedrijfsongevallen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95312"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T11:36:00+00:00",
+   "source": "Starnieuws",
+   "title": "Gouden halsketting buitgemaakt bij gewapende straatroof aan Printastraat",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95309"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-14T09:34:00+00:00",
+   "source": "Starnieuws",
+   "title": "Melkboeren krijgen hogere prijs voor rauwe melk",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95307"
+  },
+  {
+   "econ": false,
    "published": "2026-12-14T03:01:51+00:00",
    "source": "Suriname Herald",
    "title": "Vier nieuwe proefboringen in Blok 58 kunnen GranMorgu langer laten produceren",
@@ -370,59 +419,17 @@
    "source": "de Ware Tijd",
    "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
    "url": "https://dwtonline.com/brunings-roept-lokale-bedrijven-op-contact-te-zoeken-met-oliemaatschappijen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T09:53:00+00:00",
-   "source": "Starnieuws",
-   "title": "DNA-leden willen overgangsperiode en duidelijkheid over herziene negatieve importlijst",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95201"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T01:17:38+00:00",
-   "source": "de Ware Tijd",
-   "title": "Douane houdt drie reizigers aan met vermoedelijk goud en 12.000 euro",
-   "url": "https://dwtonline.com/douane-houdt-drie-reizigers-aan-met-vermoedelijk-goud-en-12-000-euro/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T21:04:03+00:00",
-   "source": "Suriname Herald",
-   "title": "Reyme pleit voor hogere boetes en sluiting winkels bij herhaalde prijsopdrijving",
-   "url": "https://www.srherald.com/suriname/2026/12/06/reyme-pleit-voor-hogere-boetes-en-sluiting-winkels-bij-herhaalde-prijsopdrijving/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T19:04:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Suriname zal circa 60 procent van olie- en gasopbrengsten ontvangen",
-   "url": "https://dwtonline.com/suriname-zal-circa-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T18:15:17+00:00",
-   "source": "Suriname Herald",
-   "title": "Douane onderschept vermoedelijk goud en 12.000 euro op Zanderij; drie reizigers aangehouden",
-   "url": "https://www.srherald.com/suriname/2026/12/06/douane-onderschept-vermoedelijk-goud-en-12-000-euro-op-zanderij-drie-reizigers-aangehouden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T18:13:00+00:00",
-   "source": "Starnieuws",
-   "title": "VSB: Zonder financiering dreigen lokale bedrijven olie- en gaskansen mis te lopen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95174"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T06:05:00+00:00",
-   "source": "Starnieuws",
-   "title": "Aanval op Pakistaanse goudmijn legt diepere crisis in Balochistan bloot",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95184"
   }
  ],
- "fetched_at": "2026-12-14T08:45:46+00:00",
+ "fetched_at": "2026-12-15T06:32:35+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-14T23:54:00+00:00",
+   "source": "Starnieuws",
+   "title": "China bereikt mogelijk piek in olieverbruik, met gevolgen voor wereldwijde oliemarkt",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95306"
+  },
   {
    "econ": false,
    "published": "2026-12-14T03:01:51+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "Petronas vindt opnieuw olie voor kust Suriname: raak bij Kiskadee-1 in Blok 52",
    "url": "https://www.srherald.com/suriname/2026/12/03/petronas-vindt-opnieuw-olie-voor-kust-suriname-raak-bij-kiskadee-1-in-blok-52/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T16:29:00+00:00",
-   "source": "Starnieuws",
-   "title": "PETRONAS doet nieuwe olievondst in Blok 52",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95153"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-14T08:45:45+00:00",
+   "fetched_at": "2026-12-15T06:32:34+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-14T08:45:43+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-15T06:32:32+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-14T08:45:44+00:00",
+   "fetched_at": "2026-12-15T06:32:34+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-14T08:45:45+00:00",
+   "fetched_at": "2026-12-15T06:32:34+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-14T08:45:44+00:00",
+   "fetched_at": "2026-12-15T06:32:33+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-14T08:45:46+00:00",
+   "fetched_at": "2026-12-15T06:32:35+00:00",
    "ok": true
   }
  }
