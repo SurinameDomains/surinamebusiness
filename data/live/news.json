@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-16T14:00:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Visumvrijheid: diplomatieke slib of olie-gladde dans?",
+   "url": "https://www.dbsuriname.com/2026/12/16/visumvrijheid-diplomatieke-slib-of-olie-gladde-dans/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-16T06:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "G20-top in Miami afgesloten met verdeeldheid over Oekraïne, AI en energie",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95336"
+  },
+  {
+   "econ": false,
    "published": "2026-12-15T23:30:00+00:00",
    "source": "Suriname Herald",
    "title": "Ravaksur zet druk op regering: belastingvrije grens moet naar SRD 15.000",
@@ -405,24 +419,24 @@
    "source": "de Ware Tijd",
    "title": "IDB Invest investeert US$ 20 miljoen in aandelenkapitaal Finabank",
    "url": "https://dwtonline.com/idb-invest-investeert-us-20-miljoen-in-aandelenkapitaal-finabank/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T00:29:09+00:00",
-   "source": "Suriname Herald",
-   "title": "SVZ kan dankzij Staatsolie zelf kijkonderzoek van de longen uitvoeren",
-   "url": "https://www.srherald.com/suriname/2026/12/07/svz-kan-dankzij-staatsolie-zelf-kijkonderzoek-van-de-longen-uitvoeren/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T23:16:19+00:00",
-   "source": "Suriname Herald",
-   "title": "Finabank sluit overeenkomst voor SRD 1,5 miljard; IDB Invest wordt aandeelhouder",
-   "url": "https://www.srherald.com/suriname/2026/12/07/finabank-sluit-overeenkomst-voor-srd-15-miljard-idb-invest-wordt-aandeelhouder/"
   }
  ],
- "fetched_at": "2026-12-16T02:39:16+00:00",
+ "fetched_at": "2026-12-16T14:13:43+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-16T14:00:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Visumvrijheid: diplomatieke slib of olie-gladde dans?",
+   "url": "https://www.dbsuriname.com/2026/12/16/visumvrijheid-diplomatieke-slib-of-olie-gladde-dans/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-16T09:03:29+00:00",
+   "source": "Suriname Herald",
+   "title": "Jagesar verdedigt geheimhouding financiële afspraken met oliemaatschappijen",
+   "url": "https://www.srherald.com/suriname/2026/12/16/jagesar-verdedigt-geheimhouding-financiele-afspraken-met-oliemaatschappijen/"
+  },
   {
    "econ": false,
    "published": "2026-12-14T23:54:00+00:00",
@@ -688,51 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Gigantische FPSO GranMorgu bereikt volgende bouwfase in China",
    "url": "https://dwtonline.com/gigantische-fpso-granmorgu-bereikt-volgende-bouwfase-in-china/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T17:36:12+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Nieuwe olievondst PETRONAS in Blok 52: Kiskadee-1 bevestigt weer belofte van offshore Suriname",
-   "url": "https://www.dbsuriname.com/2026/12/03/nieuwe-olievondst-petronas-in-blok-52-kiskadee-1-bevestigt-weer-belofte-van-offshore-suriname/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T16:33:05+00:00",
-   "source": "Suriname Herald",
-   "title": "Petronas vindt opnieuw olie voor kust Suriname: raak bij Kiskadee-1 in Blok 52",
-   "url": "https://www.srherald.com/suriname/2026/12/03/petronas-vindt-opnieuw-olie-voor-kust-suriname-raak-bij-kiskadee-1-in-blok-52/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-16T02:39:14+00:00",
+   "fetched_at": "2026-12-16T14:13:41+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-16T02:39:02+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-16T14:13:39+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-16T02:39:04+00:00",
+   "fetched_at": "2026-12-16T14:13:41+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-16T02:39:15+00:00",
+   "fetched_at": "2026-12-16T14:13:42+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-16T02:39:04+00:00",
+   "fetched_at": "2026-12-16T14:13:41+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-16T02:39:16+00:00",
+   "fetched_at": "2026-12-16T14:13:43+00:00",
    "ok": true
   }
  }
