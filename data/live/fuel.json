@@ -2,8 +2,8 @@
  "gow2": {
   "date": "2026-12-16",
   "diesel": 52.77,
-  "fetched_at": "2026-12-16T14:13:53+00:00",
-  "unleaded": 47.77
+  "fetched_at": "2026-12-16T22:20:45+00:00",
+  "unleaded": 47.52
  },
  "history": {
   "2026-10-26": {
@@ -208,7 +208,7 @@
   },
   "2026-12-16": {
    "diesel": 52.77,
-   "unleaded": 47.77
+   "unleaded": 47.52
   }
  },
  "source": "https://gow2.com/en/fuels/"

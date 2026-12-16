@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-12-16T14:13:53+00:00",
+ "fetched_at": "2026-12-16T22:20:45+00:00",
  "notices": [
-  {
-   "date": "2026-12-13",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c624ce9570f04406b99632dfb7310d78",
-   "slots": [
-    {
-     "areas": "GEDEELTE AFOBAKAWEG TUSSEN KRAKKAWEG EN WEG NAAR BABUNHOL, GEHEEL KRAKKAWEG, CABENDADORP EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-13",
-     "district": "Para/Brokonpondo",
-     "from": "08:00",
-     "to": "15:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud zondag 13 december 2026",
-   "url": "https://nvebs.com/nieuws/1683/gepland-onderhoud-zondag-13-december-2026"
-  },
   {
    "date": "2026-12-15",
    "kind": "planned",
@@ -68,6 +51,24 @@
    "text": "",
    "title": "Gepland onderhoud donderdag 17 december 2026",
    "url": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "planned",
+   "map": "",
+   "slots": [],
+   "text": "ROMULUSWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+   "title": "Gepland onderhoud vrijdag 18 december 2026",
+   "url": "https://nvebs.com/nieuws/1687/gepland-onderhoud-vrijdag-18-december-2026"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "planned",
+   "map": "",
+   "slots": [],
+   "text": "GEDEELTE MOHAMED RASHID PIERKHANWEG TUSSEN MAGENTA KANAALWEG EN SANTOPOLDERWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+   "title": "Gepland onderhoud zondag 20 december 2026",
+   "url": "https://nvebs.com/nieuws/1688/gepland-onderhoud-zondag-20-december-2026"
   }
  ],
  "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen"

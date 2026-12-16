@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-16T20:00:02+00:00",
+   "source": "Suriname Herald",
+   "title": "Mathoera wil wettelijke bescherming van pensioenen tegen inflatie en devaluatie",
+   "url": "https://www.srherald.com/suriname/2026/12/16/mathoera-wil-wettelijke-bescherming-van-pensioenen-tegen-inflatie-en-devaluatie/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-16T19:09:49+00:00",
+   "source": "Suriname Herald",
+   "title": "Dasai wil Algemeen Pensioenfonds onder toezicht van Centrale Bank brengen",
+   "url": "https://www.srherald.com/suriname/2026/12/16/dasai-wil-algemeen-pensioenfonds-onder-toezicht-van-centrale-bank-brengen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-16T15:16:00+00:00",
+   "source": "Starnieuws",
+   "title": "GOw2 verlaagt brandstofprijzen tot onder prijscap regering",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95346"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-16T15:03:22+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Staatsolie verdedigt vertrouwelijkheid van oliecontracten",
+   "url": "https://www.dbsuriname.com/2026/12/16/staatsolie-verdedigt-vertrouwelijkheid-van-oliecontracten/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-16T14:00:00+00:00",
    "source": "Dagblad Suriname",
    "title": "Visumvrijheid: diplomatieke slib of olie-gladde dans?",
@@ -391,38 +419,17 @@
    "source": "Starnieuws",
    "title": "Simons uitgenodigd voor inauguratie Lula; Brazilië wil investeren in Suriname",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95228"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T20:11:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "De losbandige wereld van 2026 (8/slot): Suriname’s ‘Drill Baby Drill’ gas- en olie-koorts",
-   "url": "https://dwtonline.com/de-losbandige-wereld-van-2026-8-slot-surinames-drill-baby-drill-gas-en-olie-koorts/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T09:52:00+00:00",
-   "source": "Starnieuws",
-   "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T08:57:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Bij diploma-uitreiking opleiding Commies 3: ‘Integer handelen vraagt om moed om grenzen te stellen’",
-   "url": "https://dwtonline.com/bij-diploma-uitreiking-opleiding-commies-3-integer-handelen-vraagt-om-moed-om-grenzen-te-stellen/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-08T03:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "IDB Invest investeert US$ 20 miljoen in aandelenkapitaal Finabank",
-   "url": "https://dwtonline.com/idb-invest-investeert-us-20-miljoen-in-aandelenkapitaal-finabank/"
   }
  ],
- "fetched_at": "2026-12-16T14:13:43+00:00",
+ "fetched_at": "2026-12-16T22:20:26+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-16T15:03:22+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Staatsolie verdedigt vertrouwelijkheid van oliecontracten",
+   "url": "https://www.dbsuriname.com/2026/12/16/staatsolie-verdedigt-vertrouwelijkheid-van-oliecontracten/"
+  },
   {
    "econ": false,
    "published": "2026-12-16T14:00:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Dagblad Suriname",
    "title": "Regering feliciteert Petronas en Staatsolie met nieuwe olievondst Blok 52",
    "url": "https://www.dbsuriname.com/2026/12/03/regering-feliciteert-petronas-en-staatsolie-met-nieuwe-olievondst-blok-52/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-03T23:35:59+00:00",
-   "source": "de Ware Tijd",
-   "title": "Gigantische FPSO GranMorgu bereikt volgende bouwfase in China",
-   "url": "https://dwtonline.com/gigantische-fpso-granmorgu-bereikt-volgende-bouwfase-in-china/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-16T14:13:41+00:00",
+   "fetched_at": "2026-12-16T22:20:24+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-16T14:13:39+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-16T22:20:22+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-16T14:13:41+00:00",
+   "fetched_at": "2026-12-16T22:20:23+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-16T14:13:42+00:00",
+   "fetched_at": "2026-12-16T22:20:24+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-16T14:13:41+00:00",
+   "fetched_at": "2026-12-16T22:20:23+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-16T14:13:43+00:00",
+   "fetched_at": "2026-12-16T22:20:26+00:00",
    "ok": true
   }
  }
