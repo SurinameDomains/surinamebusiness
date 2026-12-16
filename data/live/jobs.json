@@ -1,6 +1,26 @@
 {
- "fetched_at": "2026-12-15T06:32:32+00:00",
+ "fetched_at": "2026-12-16T02:39:02+00:00",
  "items": [
+  {
+   "deadline": null,
+   "employer": "Newmont Suriname",
+   "id": "nm-45685",
+   "location": "Paramaribo",
+   "published": "2026-12-15",
+   "source": "Newmont",
+   "title": "Specialist, People Business Partners Suriname",
+   "url": "https://jobs.newmont.com/us/en/job/45685"
+  },
+  {
+   "deadline": null,
+   "employer": "Newmont Suriname",
+   "id": "nm-45684",
+   "location": "Paramaribo",
+   "published": "2026-12-15",
+   "source": "Newmont",
+   "title": "Lead, Employee and Labor Relations, Suriname",
+   "url": "https://jobs.newmont.com/us/en/job/45684"
+  },
   {
    "deadline": null,
    "employer": "Newmont Suriname",
@@ -105,39 +125,39 @@
  "ok": true,
  "sources": {
   "Newmont": {
-   "count": 3,
-   "fetched_at": "2026-12-15T06:32:21+00:00",
+   "count": 5,
+   "fetched_at": "2026-12-16T02:38:50+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-15T06:32:21+00:00",
+   "fetched_at": "2026-12-16T02:38:49+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-15T06:32:26+00:00",
+   "fetched_at": "2026-12-16T02:38:55+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-15T06:32:32+00:00",
+   "fetched_at": "2026-12-16T02:39:02+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-15T06:32:29+00:00",
+   "fetched_at": "2026-12-16T02:38:59+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-15T06:32:29+00:00",
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+   "failed_at": "2026-12-16T02:38:59+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-15T06:32:30+00:00",
+   "fetched_at": "2026-12-16T02:39:00+00:00",
    "ok": true
   }
  }

@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-15T23:30:00+00:00",
+   "source": "Suriname Herald",
+   "title": "Ravaksur zet druk op regering: belastingvrije grens moet naar SRD 15.000",
+   "url": "https://www.srherald.com/suriname/2026/12/15/ravaksur-zet-druk-op-regering-belastingvrije-grens-moet-naar-srd-15-000/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-15T20:13:00+00:00",
+   "source": "Starnieuws",
+   "title": "Noersalim ziet kansen voor rijst- en pluimveeteelt in Marowijne",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95330"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-15T15:22:00+00:00",
+   "source": "Starnieuws",
+   "title": "Vakbeweging stelt regering ultimatum tot 30 december over belastingvrije som",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95333"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-15T08:55:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "BESCHOUWING — Wanhopig charmeoffensief vanuit Washington",
+   "url": "https://dwtonline.com/beschouwing-wanhopig-charmeoffensief-vanuit-washington/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-15T05:57:00+00:00",
    "source": "Starnieuws",
    "title": "G20-top Florida begint met handelsdeals en verdeeldheid over Oekraïne",
@@ -391,37 +419,9 @@
    "source": "Suriname Herald",
    "title": "Finabank sluit overeenkomst voor SRD 1,5 miljard; IDB Invest wordt aandeelhouder",
    "url": "https://www.srherald.com/suriname/2026/12/07/finabank-sluit-overeenkomst-voor-srd-15-miljard-idb-invest-wordt-aandeelhouder/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T22:28:00+00:00",
-   "source": "Starnieuws",
-   "title": "IDB Invest en Staatsolie-pensioenfonds beogen toetreding als aandeelhouders Finabank",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95212"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T20:48:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Shenefiërve Finkie wint toerisme videoprijs: ‘Ik sta graag voor en achter de camera’",
-   "url": "https://dwtonline.com/shenefierve-finkie-wint-toerisme-videoprijs-ik-sta-graag-voor-en-achter-de-camera/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-07T17:10:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Finabank haalt SRD 1,5 miljard op",
-   "url": "https://dwtonline.com/finabank-haalt-srd-15-miljard-op/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T11:02:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
-   "url": "https://dwtonline.com/brunings-roept-lokale-bedrijven-op-contact-te-zoeken-met-oliemaatschappijen/"
   }
  ],
- "fetched_at": "2026-12-15T06:32:35+00:00",
+ "fetched_at": "2026-12-16T02:39:16+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-15T06:32:34+00:00",
+   "fetched_at": "2026-12-16T02:39:14+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-15T06:32:32+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-16T02:39:02+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-15T06:32:34+00:00",
+   "fetched_at": "2026-12-16T02:39:04+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-15T06:32:34+00:00",
+   "fetched_at": "2026-12-16T02:39:15+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-15T06:32:33+00:00",
+   "fetched_at": "2026-12-16T02:39:04+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-15T06:32:35+00:00",
+   "fetched_at": "2026-12-16T02:39:16+00:00",
    "ok": true
   }
  }
