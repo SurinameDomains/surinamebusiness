@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-17T01:35:54+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Trump en Xi bespreken handelsbestand op slotdag G20 in Miami",
+   "url": "https://www.dbsuriname.com/2026/12/16/trump-en-xi-bespreken-handelsbestand-op-slotdag-g20-in-miami/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-17T01:23:53+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Kris met ivoor en goud in museumcollectie Singapore",
+   "url": "https://www.dbsuriname.com/2026/12/16/kris-met-ivoor-en-goud-in-museumcollectie-singapore/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-16T20:00:02+00:00",
    "source": "Suriname Herald",
    "title": "Mathoera wil wettelijke bescherming van pensioenen tegen inflatie en devaluatie",
@@ -405,23 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "Venezuela wil 31 ton goud terug uit Londen",
    "url": "https://www.dbsuriname.com/2026/12/09/venezuela-wil-31-ton-goud-terug-uit-londen/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-08T22:50:45+00:00",
-   "source": "Suriname Herald",
-   "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
-   "url": "https://www.srherald.com/economie/2026/12/08/guyana-wil-eind-2027-dagelijks-14-miljoen-vaten-olie-produceren/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T20:35:00+00:00",
-   "source": "Starnieuws",
-   "title": "Simons uitgenodigd voor inauguratie Lula; Brazilië wil investeren in Suriname",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95228"
   }
  ],
- "fetched_at": "2026-12-16T22:20:26+00:00",
+ "fetched_at": "2026-12-17T02:47:22+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-16T22:20:24+00:00",
+   "fetched_at": "2026-12-17T02:47:20+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-16T22:20:22+00:00",
+   "count": 18,
+   "fetched_at": "2026-12-17T02:47:19+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-16T22:20:23+00:00",
+   "fetched_at": "2026-12-17T02:47:20+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-16T22:20:24+00:00",
+   "fetched_at": "2026-12-17T02:47:21+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-16T22:20:23+00:00",
+   "fetched_at": "2026-12-17T02:47:20+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-16T22:20:26+00:00",
+   "fetched_at": "2026-12-17T02:47:22+00:00",
    "ok": true
   }
  }
