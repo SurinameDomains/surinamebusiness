@@ -6,7 +6,7 @@
     40.05,
     40.854
    ],
-   "fetched_at": "2026-12-17T16:29:57+00:00",
+   "fetched_at": "2026-12-17T20:45:59+00:00",
    "key": "finabank",
    "live": true,
    "name": "Finabank",
@@ -22,7 +22,7 @@
     40.1,
     40.85
    ],
-   "fetched_at": "2026-12-17T16:29:58+00:00",
+   "fetched_at": "2026-12-17T20:46:01+00:00",
    "key": "hakrinbank",
    "live": true,
    "name": "Hakrinbank",
@@ -35,10 +35,10 @@
   {
    "date": "2026-12-17",
    "eur": [
-    39.8,
+    39.81,
     40.62
    ],
-   "fetched_at": "2026-12-17T16:29:59+00:00",
+   "fetched_at": "2026-12-17T20:46:02+00:00",
    "key": "dsb",
    "live": true,
    "name": "De Surinaamsche Bank (DSB)",
@@ -70,7 +70,7 @@
     40.037,
     40.854
    ],
-   "fetched_at": "2026-12-17T16:30:00+00:00",
+   "fetched_at": "2026-12-17T20:46:03+00:00",
    "key": "godo",
    "live": true,
    "name": "Godo",
@@ -81,5 +81,5 @@
    ]
   }
  ],
- "fetched_at": "2026-12-17T16:30:00+00:00"
+ "fetched_at": "2026-12-17T20:46:03+00:00"
 }

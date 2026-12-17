@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-17T20:22:41+00:00",
+   "source": "Suriname Herald",
+   "title": "Bromfietser overleden na harde botsing tegen EBS-mast in Nickerie",
+   "url": "https://www.srherald.com/suriname/2026/12/17/bromfietser-overleden-na-harde-botsing-tegen-ebs-mast-in-nickerie/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-17T20:01:58+00:00",
+   "source": "Suriname Herald",
+   "title": "Beveiligers goudconcessie Brokopondo opgepakt met illegale M16-vuurwapens",
+   "url": "https://www.srherald.com/suriname/2026/12/17/beveiligers-goudconcessie-brokopondo-opgepakt-met-illegale-m16-vuurwapens/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-17T16:51:28+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Drie verdachten opgepakt na vondst automatische vuurwapens op goudconcessie",
+   "url": "https://www.dbsuriname.com/2026/12/17/drie-verdachten-opgepakt-na-vondst-automatische-vuurwapens-op-goudconcessie/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-17T16:35:41+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Suribet ondernemer klemgereden en beroofd van dagopbrengst",
+   "url": "https://www.dbsuriname.com/2026/12/17/suribet-ondernemer-klemgereden-en-beroofd-van-dagopbrengst/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-17T15:03:41+00:00",
    "source": "Suriname Herald",
    "title": "Ondernemer van bettingshop beroofd van dagopbrengst",
@@ -391,37 +419,9 @@
    "source": "Starnieuws",
    "title": "EBS-klanten wachten ruim een jaar op reeds betaalde stroomaansluiting",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95247"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T19:18:00+00:00",
-   "source": "Starnieuws",
-   "title": "Rechter gelast teruggave 3.311 stroommasten aan EBS; beslag was rechtmatig",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95246"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T17:16:00+00:00",
-   "source": "Starnieuws",
-   "title": "Local Content Wet moet bedrijven meer economische kansen bieden",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95237"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T16:47:03+00:00",
-   "source": "Dagblad Suriname",
-   "title": "DNA verruimt toegang tot bankdiensten en beschermt spaargeld",
-   "url": "https://www.dbsuriname.com/2026/12/09/dna-verruimt-toegang-tot-bankdiensten-en-beschermt-spaargeld/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T12:19:51+00:00",
-   "source": "Suriname Herald",
-   "title": "Venezuela krijgt na acht jaar groen licht voor lening van US$ 2,87 miljard",
-   "url": "https://www.srherald.com/buitenland/2026/12/09/venezuela-krijgt-na-acht-jaar-groen-licht-voor-lening-van-us-287-miljard/"
   }
  ],
- "fetched_at": "2026-12-17T16:29:50+00:00",
+ "fetched_at": "2026-12-17T20:45:53+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-17T16:29:49+00:00",
+   "fetched_at": "2026-12-17T20:45:49+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-17T16:29:47+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-17T20:45:44+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-17T16:29:48+00:00",
+   "fetched_at": "2026-12-17T20:45:49+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-17T16:29:49+00:00",
+   "fetched_at": "2026-12-17T20:45:50+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-17T16:29:48+00:00",
+   "fetched_at": "2026-12-17T20:45:49+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-17T16:29:50+00:00",
+   "fetched_at": "2026-12-17T20:45:53+00:00",
    "ok": true
   }
  }
