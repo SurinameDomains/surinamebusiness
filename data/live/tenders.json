@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T02:47:05+00:00",
+ "fetched_at": "2026-12-17T09:40:01+00:00",
  "items": [
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -194,17 +194,6 @@
    "source": "gov.sr",
    "title": "Het reguleren van de afwatering van de Brantimakkaweg te Weg naar Zee en het verrichten van bijbehorende werken",
    "url": "https://gov.sr/aanbestedingen/het-reguleren-van-de-afwatering-van-de-brantimakkaweg-te-weg-naar-zee-en-het-verrichten-van-bijbehorende-werken-2/"
-  },
-  {
-   "buyer": "Support to Safety Nets for Vulnerable Populations in Suriname",
-   "deadline": "2026-12-16",
-   "id": "idb-39873",
-   "kind": "",
-   "lang": "en",
-   "published": "2026-11-30",
-   "source": "IDB",
-   "title": "AMENDMENT - RFI Potential Implementation Partner for the Early Childhood Development (ECD) Intervention for FBZwHH Households",
-   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000783-1555610092-82"
   },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -441,24 +430,24 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-17T02:47:05+00:00",
+   "fetched_at": "2026-12-17T09:40:01+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-17T02:47:04+00:00",
+   "failed_at": "2026-12-17T09:40:00+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-17T02:47:04+00:00",
+   "fetched_at": "2026-12-17T09:40:00+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-17T02:47:04+00:00",
+   "fetched_at": "2026-12-17T09:40:00+00:00",
    "ok": true
   }
  }
