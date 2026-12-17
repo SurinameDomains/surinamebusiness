@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-17T15:03:41+00:00",
+   "source": "Suriname Herald",
+   "title": "Ondernemer van bettingshop beroofd van dagopbrengst",
+   "url": "https://www.srherald.com/suriname/2026/12/17/ondernemer-van-bettingshop-beroofd-van-dagopbrengst/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-17T13:34:00+00:00",
+   "source": "Starnieuws",
+   "title": "Regering houdt vast aan concentratie toezichttaken bij Centrale Bank",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95357"
+  },
+  {
+   "econ": false,
    "published": "2026-12-17T01:35:54+00:00",
    "source": "Dagblad Suriname",
    "title": "Trump en Xi bespreken handelsbestand op slotdag G20 in Miami",
@@ -405,23 +419,9 @@
    "source": "Suriname Herald",
    "title": "Venezuela krijgt na acht jaar groen licht voor lening van US$ 2,87 miljard",
    "url": "https://www.srherald.com/buitenland/2026/12/09/venezuela-krijgt-na-acht-jaar-groen-licht-voor-lening-van-us-287-miljard/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T11:31:00+00:00",
-   "source": "Starnieuws",
-   "title": "Gas aan land verdient de hoogste prioriteit",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95234"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T03:35:48+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Venezuela wil 31 ton goud terug uit Londen",
-   "url": "https://www.dbsuriname.com/2026/12/09/venezuela-wil-31-ton-goud-terug-uit-londen/"
   }
  ],
- "fetched_at": "2026-12-17T09:40:38+00:00",
+ "fetched_at": "2026-12-17T16:29:50+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-17T09:40:36+00:00",
+   "fetched_at": "2026-12-17T16:29:49+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 19,
-   "fetched_at": "2026-12-17T09:40:34+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-17T16:29:47+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-17T09:40:35+00:00",
+   "fetched_at": "2026-12-17T16:29:48+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-17T09:40:37+00:00",
+   "fetched_at": "2026-12-17T16:29:49+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-17T09:40:35+00:00",
+   "fetched_at": "2026-12-17T16:29:48+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-17T09:40:38+00:00",
+   "fetched_at": "2026-12-17T16:29:50+00:00",
    "ok": true
   }
  }
