@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-18T17:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "De prijs van vooruitgang",
+   "url": "https://dwtonline.com/de-prijs-van-vooruitgang/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-18T15:02:31+00:00",
+   "source": "Suriname Herald",
+   "title": "Zorg bejaardentehuis Lunor onder druk door uitblijven salarissen personeel",
+   "url": "https://www.srherald.com/suriname/2026/12/18/zorg-bejaardentehuis-lunor-onder-druk-door-uitblijven-salarissen-personeel/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-18T11:15:23+00:00",
    "source": "Suriname Herald",
    "title": "Brunings bereid parlement vertrouwelijk inzage te geven in contracten Petronas en TotalEnergies",
@@ -48,6 +62,13 @@
    "source": "Suriname Herald",
    "title": "Beveiligers goudconcessie Brokopondo opgepakt met illegale M16-vuurwapens",
    "url": "https://www.srherald.com/suriname/2026/12/17/beveiligers-goudconcessie-brokopondo-opgepakt-met-illegale-m16-vuurwapens/"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-17T17:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "BESCHOUWING — Overheidsapparaat blijft kraken ondanks vele miljoenen voor ‘versterking’",
+   "url": "https://dwtonline.com/beschouwing-overheidsapparaat-blijft-kraken-ondanks-vele-miljoenen-voor-versterking/"
   },
   {
    "econ": false,
@@ -398,30 +419,9 @@
    "source": "Suriname Herald",
    "title": "Wel betaald, geen stroom: EBS-klanten wachten door tekort aan masten",
    "url": "https://www.srherald.com/suriname/2026/12/11/wel-betaald-geen-stroom-ebs-klanten-wachten-door-tekort-aan-masten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T03:59:00+00:00",
-   "source": "Starnieuws",
-   "title": "Column: Pronken met krediet voor een toekomst die nog moet worden waargemaakt",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95256"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "Niet beleid, maar olievooruitzichten doorslaggevend bij B-kredietrating",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95245"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T01:47:00+00:00",
-   "source": "Starnieuws",
-   "title": "EBS wil 26 dorpen in zuiden Suriname van 24-uursstroom voorzien",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95250"
   }
  ],
- "fetched_at": "2026-12-18T12:33:28+00:00",
+ "fetched_at": "2026-12-18T17:53:01+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-18T12:33:25+00:00",
+   "fetched_at": "2026-12-18T17:53:00+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-18T12:33:19+00:00",
+   "fetched_at": "2026-12-18T17:52:57+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-18T12:33:24+00:00",
+   "fetched_at": "2026-12-18T17:52:59+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T12:33:25+00:00",
+   "fetched_at": "2026-12-18T17:53:00+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-18T12:33:24+00:00",
+   "fetched_at": "2026-12-18T17:52:59+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T12:33:28+00:00",
+   "fetched_at": "2026-12-18T17:53:01+00:00",
    "ok": true
   }
  }

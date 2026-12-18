@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-18T12:33:03+00:00",
+ "fetched_at": "2026-12-18T17:52:43+00:00",
  "items": [
+  {
+   "buyer": "Fiscal Support Program to Regain Growth",
+   "deadline": "2027-01-28",
+   "id": "idb-40035",
+   "kind": "",
+   "lang": "en",
+   "published": "2026-12-17",
+   "source": "IDB",
+   "title": "Purchase of Network Infrastructure and Hardware for DoTC",
+   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1922759013-1280"
+  },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
    "deadline": null,
@@ -430,24 +441,24 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-18T12:33:03+00:00",
+   "fetched_at": "2026-12-18T17:52:43+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-18T12:33:02+00:00",
+   "failed_at": "2026-12-18T17:52:42+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-18T12:33:03+00:00",
+   "fetched_at": "2026-12-18T17:52:42+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-18T12:33:01+00:00",
+   "fetched_at": "2026-12-18T17:52:42+00:00",
    "ok": true
   }
  }
