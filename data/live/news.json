@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-18T11:15:23+00:00",
+   "source": "Suriname Herald",
+   "title": "Brunings bereid parlement vertrouwelijk inzage te geven in contracten Petronas en TotalEnergies",
+   "url": "https://www.srherald.com/suriname/2026/12/18/brunings-bereid-parlement-vertrouwelijk-inzage-te-geven-in-contracten-petronas-en-totalenergies/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-18T08:50:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Staatsolie kenmerkt zich door vertrouwen in eigen kunnen",
+   "url": "https://dwtonline.com/staatsolie-kenmerkt-zich-door-vertrouwen-in-eigen-kunnen/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-18T00:52:05+00:00",
    "source": "Suriname Herald",
    "title": "Asabina betwijfelt of Centrale Bank extra toezichtstaken aankan",
@@ -405,24 +419,24 @@
    "source": "Starnieuws",
    "title": "EBS wil 26 dorpen in zuiden Suriname van 24-uursstroom voorzien",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95250"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-10T23:34:25+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Suriname, Nederland en IDB-groep starten ontwikkelingsfonds van €33,33 miljoen",
-   "url": "https://www.dbsuriname.com/2026/12/10/suriname-nederland-en-idb-groep-starten-ontwikkelingsfonds-van-e3333-miljoen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-10T23:05:38+00:00",
-   "source": "de Ware Tijd",
-   "title": "Belastingvrijstelling Petronas resultaat van bestuurlijke chaos",
-   "url": "https://dwtonline.com/belastingvrijstelling-petronas-resultaat-van-bestuurlijke-chaos/"
   }
  ],
- "fetched_at": "2026-12-18T05:53:08+00:00",
+ "fetched_at": "2026-12-18T12:33:28+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-18T11:15:23+00:00",
+   "source": "Suriname Herald",
+   "title": "Brunings bereid parlement vertrouwelijk inzage te geven in contracten Petronas en TotalEnergies",
+   "url": "https://www.srherald.com/suriname/2026/12/18/brunings-bereid-parlement-vertrouwelijk-inzage-te-geven-in-contracten-petronas-en-totalenergies/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-18T08:50:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Staatsolie kenmerkt zich door vertrouwen in eigen kunnen",
+   "url": "https://dwtonline.com/staatsolie-kenmerkt-zich-door-vertrouwen-in-eigen-kunnen/"
+  },
   {
    "econ": false,
    "published": "2026-12-16T15:03:22+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "President Simons verwelkomt nieuwe olievondst in Blok 52",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95162"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T00:38:19+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname wil investeerders uit Barbados aantrekken met oog op olie- en gasontwikkelingen",
-   "url": "https://www.srherald.com/suriname/2026/12/03/suriname-wil-investeerders-uit-barbados-aantrekken-met-oog-op-olie-en-gasontwikkelingen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T00:12:17+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Regering feliciteert Petronas en Staatsolie met nieuwe olievondst Blok 52",
-   "url": "https://www.dbsuriname.com/2026/12/03/regering-feliciteert-petronas-en-staatsolie-met-nieuwe-olievondst-blok-52/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-18T05:53:06+00:00",
+   "fetched_at": "2026-12-18T12:33:25+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-18T05:53:03+00:00",
+   "fetched_at": "2026-12-18T12:33:19+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-18T05:53:05+00:00",
+   "fetched_at": "2026-12-18T12:33:24+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T05:53:06+00:00",
+   "fetched_at": "2026-12-18T12:33:25+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-18T05:53:05+00:00",
+   "fetched_at": "2026-12-18T12:33:24+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T05:53:08+00:00",
+   "fetched_at": "2026-12-18T12:33:28+00:00",
    "ok": true
   }
  }

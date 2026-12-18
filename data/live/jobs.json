@@ -1,6 +1,16 @@
 {
- "fetched_at": "2026-12-18T05:53:03+00:00",
+ "fetched_at": "2026-12-18T12:33:19+00:00",
  "items": [
+  {
+   "deadline": null,
+   "employer": "Newmont Suriname",
+   "id": "nm-46088",
+   "location": "Paramaribo",
+   "published": "2026-12-17",
+   "source": "Newmont",
+   "title": "Geologist",
+   "url": "https://jobs.newmont.com/us/en/job/46088"
+  },
   {
    "deadline": null,
    "employer": "Newmont Suriname",
@@ -10,6 +20,16 @@
    "source": "Newmont",
    "title": "Blast Assistant",
    "url": "https://jobs.newmont.com/us/en/job/46052"
+  },
+  {
+   "deadline": null,
+   "employer": "Newmont Suriname",
+   "id": "nm-45530",
+   "location": "Paramaribo",
+   "published": "2026-12-17",
+   "source": "Newmont",
+   "title": "Coordinator, Mine Operations",
+   "url": "https://jobs.newmont.com/us/en/job/45530"
   },
   {
    "deadline": null,
@@ -125,39 +145,39 @@
  "ok": true,
  "sources": {
   "Newmont": {
-   "count": 6,
-   "fetched_at": "2026-12-18T05:52:54+00:00",
+   "count": 8,
+   "fetched_at": "2026-12-18T12:33:09+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-18T05:52:52+00:00",
+   "fetched_at": "2026-12-18T12:33:08+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-18T05:52:58+00:00",
+   "fetched_at": "2026-12-18T12:33:13+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-18T05:53:03+00:00",
+   "fetched_at": "2026-12-18T12:33:19+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 1,
-   "fetched_at": "2026-12-18T05:53:00+00:00",
+   "fetched_at": "2026-12-18T12:33:15+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-18T05:53:01+00:00",
+   "failed_at": "2026-12-18T12:33:15+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-18T05:53:01+00:00",
+   "fetched_at": "2026-12-18T12:33:16+00:00",
    "ok": true
   }
  }
