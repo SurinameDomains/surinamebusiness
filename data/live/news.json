@@ -421,7 +421,7 @@
    "url": "https://www.srherald.com/suriname/2026/12/11/wel-betaald-geen-stroom-ebs-klanten-wachten-door-tekort-aan-masten/"
   }
  ],
- "fetched_at": "2026-12-18T17:53:01+00:00",
+ "fetched_at": "2026-12-18T21:54:05+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-18T17:53:00+00:00",
+   "fetched_at": "2026-12-18T21:54:02+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-18T17:52:57+00:00",
+   "fetched_at": "2026-12-18T21:53:59+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-18T17:52:59+00:00",
+   "fetched_at": "2026-12-18T21:54:01+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T17:53:00+00:00",
+   "fetched_at": "2026-12-18T21:54:02+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-18T17:52:59+00:00",
+   "fetched_at": "2026-12-18T21:54:01+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T17:53:01+00:00",
+   "fetched_at": "2026-12-18T21:54:05+00:00",
    "ok": true
   }
  }
