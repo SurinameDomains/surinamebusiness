@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-18T00:52:05+00:00",
+   "source": "Suriname Herald",
+   "title": "Asabina betwijfelt of Centrale Bank extra toezichtstaken aankan",
+   "url": "https://www.srherald.com/suriname/2026/12/17/asabina-betwijfelt-of-centrale-bank-extra-toezichtstaken-aankan/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-18T00:15:40+00:00",
    "source": "Dagblad Suriname",
    "title": "EBS-baas Brunswijk licht verdeling van taken rond stroomtarieven toe",
@@ -412,16 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Belastingvrijstelling Petronas resultaat van bestuurlijke chaos",
    "url": "https://dwtonline.com/belastingvrijstelling-petronas-resultaat-van-bestuurlijke-chaos/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-10T22:13:50+00:00",
-   "source": "Suriname Herald",
-   "title": "Suriname, Nederland en IDB lanceren ontwikkelingsfonds van 33,33 miljoen euro",
-   "url": "https://www.srherald.com/suriname/2026/12/10/suriname-nederland-en-idb-lanceren-ontwikkelingsfonds-van-3333-miljoen-euro/"
   }
  ],
- "fetched_at": "2026-12-18T00:28:53+00:00",
+ "fetched_at": "2026-12-18T05:53:08+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-18T00:28:50+00:00",
+   "fetched_at": "2026-12-18T05:53:06+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-18T00:28:48+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-18T05:53:03+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-18T00:28:50+00:00",
+   "fetched_at": "2026-12-18T05:53:05+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T00:28:52+00:00",
+   "fetched_at": "2026-12-18T05:53:06+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-18T00:28:50+00:00",
+   "fetched_at": "2026-12-18T05:53:05+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T00:28:53+00:00",
+   "fetched_at": "2026-12-18T05:53:08+00:00",
    "ok": true
   }
  }

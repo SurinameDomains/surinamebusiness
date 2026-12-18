@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T00:28:33+00:00",
+ "fetched_at": "2026-12-18T05:52:50+00:00",
  "items": [
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -430,24 +430,24 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-18T00:28:33+00:00",
+   "fetched_at": "2026-12-18T05:52:50+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-18T00:28:33+00:00",
+   "failed_at": "2026-12-18T05:52:49+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-18T00:28:33+00:00",
+   "fetched_at": "2026-12-18T05:52:50+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-18T00:28:32+00:00",
+   "fetched_at": "2026-12-18T05:52:49+00:00",
    "ok": true
   }
  }
