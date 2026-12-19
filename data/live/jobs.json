@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T06:56:52+00:00",
+ "fetched_at": "2026-12-19T13:09:43+00:00",
  "items": [
   {
    "deadline": "2027-01-05",
@@ -92,16 +92,6 @@
    "url": "https://jobs.totalenergies.com/careers/JobDetail/Joint-Venture-and-Business-Officer-F-M/87233"
   },
   {
-   "deadline": null,
-   "employer": "Newmont Suriname",
-   "id": "nm-45166",
-   "location": "Paramaribo",
-   "published": "2026-12-06",
-   "source": "Newmont",
-   "title": "Supervisor, Near Mine Exploration Geologist - Suriname",
-   "url": "https://jobs.newmont.com/us/en/job/45166"
-  },
-  {
    "employer": "Ministerie van Olie, Gas en Milieu",
    "id": "gov-166116",
    "published": "2026-12-04",
@@ -145,39 +135,39 @@
  "ok": true,
  "sources": {
   "Newmont": {
-   "count": 7,
-   "fetched_at": "2026-12-19T06:56:40+00:00",
+   "count": 6,
+   "fetched_at": "2026-12-19T13:09:31+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-19T06:56:39+00:00",
+   "fetched_at": "2026-12-19T13:09:30+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-19T06:56:45+00:00",
+   "fetched_at": "2026-12-19T13:09:36+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-19T06:56:52+00:00",
+   "fetched_at": "2026-12-19T13:09:43+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-19T06:56:49+00:00",
+   "fetched_at": "2026-12-19T13:09:39+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-19T06:56:49+00:00",
+   "failed_at": "2026-12-19T13:09:39+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-19T06:56:50+00:00",
+   "fetched_at": "2026-12-19T13:09:41+00:00",
    "ok": true
   }
  }

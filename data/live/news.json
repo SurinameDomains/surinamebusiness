@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-19T11:17:32+00:00",
+   "source": "Suriname Herald",
+   "title": "Taxholiday voor Petronas vereist volgens Shyamnarain afzonderlijke wet",
+   "url": "https://www.srherald.com/suriname/2026/12/19/taxholiday-voor-petronas-vereist-volgens-shyamnarain-afzonderlijke-wet/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-19T08:20:33+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Nobelprijswinnaar Hinton waarschuwt voor cyberaanvallen op banken",
+   "url": "https://www.dbsuriname.com/2026/12/19/nobelprijswinnaar-hinton-waarschuwt-voor-cyberaanvallen-op-banken/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-19T06:00:57+00:00",
    "source": "Suriname Herald",
    "title": "IMF maakt US$ 755 miljoen vrij voor Congo, ebola-uitbraak eist ruim 6700 levens",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "Guyanese olie verovert meer terrein op Britse markt",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95280"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T09:56:00+00:00",
-   "source": "Starnieuws",
-   "title": "TotalEnergies gaat in 2027 op zoek naar nieuwe olievoorraden in Blok 58",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95276"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T03:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "GranMorgu gaat in januari nieuwe fase in met 32 ontwikkelingsboringen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95273"
   }
  ],
- "fetched_at": "2026-12-19T06:56:57+00:00",
+ "fetched_at": "2026-12-19T13:09:47+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-19T11:17:32+00:00",
+   "source": "Suriname Herald",
+   "title": "Taxholiday voor Petronas vereist volgens Shyamnarain afzonderlijke wet",
+   "url": "https://www.srherald.com/suriname/2026/12/19/taxholiday-voor-petronas-vereist-volgens-shyamnarain-afzonderlijke-wet/"
+  },
   {
    "econ": false,
    "published": "2026-12-19T04:46:49+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Kiskadee-1 levert nieuwe olievondst op voor de kust van Suriname",
    "url": "https://dwtonline.com/kiskadee-1-levert-nieuwe-olievondst-op-voor-de-kust-van-suriname/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T04:47:21+00:00",
-   "source": "Suriname Herald",
-   "title": "Adhin vreest dat banen uit olie- en gasindustrie vooral naar buitenlandse arbeidskrachten gaan",
-   "url": "https://www.srherald.com/suriname/2026/12/04/adhin-vreest-dat-banen-uit-olie-en-gasindustrie-vooral-naar-buitenlandse-arbeidskrachten-gaan/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-19T06:56:55+00:00",
+   "fetched_at": "2026-12-19T13:09:45+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-19T06:56:53+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-19T13:09:43+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-19T06:56:54+00:00",
+   "fetched_at": "2026-12-19T13:09:45+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T06:56:55+00:00",
+   "fetched_at": "2026-12-19T13:09:46+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-19T06:56:54+00:00",
+   "fetched_at": "2026-12-19T13:09:44+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T06:56:57+00:00",
+   "fetched_at": "2026-12-19T13:09:47+00:00",
    "ok": true
   }
  }
