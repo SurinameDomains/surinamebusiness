@@ -421,8 +421,15 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95280"
   }
  ],
- "fetched_at": "2026-12-19T13:09:47+00:00",
+ "fetched_at": "2026-12-19T17:53:24+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-19T15:49:33+00:00",
+   "source": "Suriname Herald",
+   "title": "Ali wil Guyanese defensie versterken om miljardeninvesteringen in oliesector te beschermen",
+   "url": "https://www.srherald.com/buitenland/2026/12/19/ali-wil-guyanese-defensie-versterken-om-miljardeninvesteringen-in-oliesector-te-beschermen/"
+  },
   {
    "econ": false,
    "published": "2026-12-19T11:17:32+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "Simons feliciteert Petronas en Staatsolie met olievondst bij Kiskadee-1",
    "url": "https://www.srherald.com/suriname/2026/12/04/simons-feliciteert-petronas-en-staatsolie-met-olievondst-bij-kiskadee-1/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T08:50:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Kiskadee-1 levert nieuwe olievondst op voor de kust van Suriname",
-   "url": "https://dwtonline.com/kiskadee-1-levert-nieuwe-olievondst-op-voor-de-kust-van-suriname/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-19T13:09:45+00:00",
+   "fetched_at": "2026-12-19T17:53:22+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-19T13:09:43+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-19T17:53:20+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-19T13:09:45+00:00",
+   "fetched_at": "2026-12-19T17:53:21+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T13:09:46+00:00",
+   "fetched_at": "2026-12-19T17:53:22+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-19T13:09:44+00:00",
+   "fetched_at": "2026-12-19T17:53:21+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T13:09:47+00:00",
+   "fetched_at": "2026-12-19T17:53:24+00:00",
    "ok": true
   }
  }
