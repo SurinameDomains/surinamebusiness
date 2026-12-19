@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-19T06:00:57+00:00",
+   "source": "Suriname Herald",
+   "title": "IMF maakt US$ 755 miljoen vrij voor Congo, ebola-uitbraak eist ruim 6700 levens",
+   "url": "https://www.srherald.com/buitenland/2026/12/19/imf-maakt-us-755-miljoen-vrij-voor-congo-ebola-uitbraak-eist-ruim-6700-levens/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-19T04:46:49+00:00",
+   "source": "Suriname Herald",
+   "title": "Nieuwe bestuurlijke structuur maakt werk Staatsolie iets ingewikkelder",
+   "url": "https://www.srherald.com/suriname/2026/12/19/nieuwe-bestuurlijke-structuur-maakt-werk-staatsolie-iets-ingewikkelder/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-19T00:23:04+00:00",
    "source": "Suriname Herald",
    "title": "Toerismepolitie krijgt positieve reacties van bedrijfsleven",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "GranMorgu gaat in januari nieuwe fase in met 32 ontwikkelingsboringen",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95273"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T01:31:00+00:00",
-   "source": "Starnieuws",
-   "title": "Ondernemers kunnen van 16 tot 20 december op één locatie hun bedrijf formaliseren",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95278"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T20:05:29+00:00",
-   "source": "Suriname Herald",
-   "title": "Vreedzaam wil pensioenuitkering beschermen als Centrale Bank bij fonds ingrijpt",
-   "url": "https://www.srherald.com/suriname/2026/12/11/vreedzaam-wil-pensioenuitkering-beschermen-als-centrale-bank-bij-fonds-ingrijpt/"
   }
  ],
- "fetched_at": "2026-12-19T01:14:49+00:00",
+ "fetched_at": "2026-12-19T06:56:57+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-19T04:46:49+00:00",
+   "source": "Suriname Herald",
+   "title": "Nieuwe bestuurlijke structuur maakt werk Staatsolie iets ingewikkelder",
+   "url": "https://www.srherald.com/suriname/2026/12/19/nieuwe-bestuurlijke-structuur-maakt-werk-staatsolie-iets-ingewikkelder/"
+  },
   {
    "econ": false,
    "published": "2026-12-18T11:15:23+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "Adhin vreest dat banen uit olie- en gasindustrie vooral naar buitenlandse arbeidskrachten gaan",
    "url": "https://www.srherald.com/suriname/2026/12/04/adhin-vreest-dat-banen-uit-olie-en-gasindustrie-vooral-naar-buitenlandse-arbeidskrachten-gaan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T04:24:00+00:00",
-   "source": "Starnieuws",
-   "title": "President Simons verwelkomt nieuwe olievondst in Blok 52",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95162"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-19T01:14:48+00:00",
+   "fetched_at": "2026-12-19T06:56:55+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-19T01:14:46+00:00",
+   "fetched_at": "2026-12-19T06:56:53+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-19T01:14:47+00:00",
+   "fetched_at": "2026-12-19T06:56:54+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T01:14:48+00:00",
+   "fetched_at": "2026-12-19T06:56:55+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-19T01:14:47+00:00",
+   "fetched_at": "2026-12-19T06:56:54+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T01:14:49+00:00",
+   "fetched_at": "2026-12-19T06:56:57+00:00",
    "ok": true
   }
  }
