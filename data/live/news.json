@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-19T00:23:04+00:00",
+   "source": "Suriname Herald",
+   "title": "Toerismepolitie krijgt positieve reacties van bedrijfsleven",
+   "url": "https://www.srherald.com/suriname/2026/12/18/toerismepolitie-krijgt-positieve-reacties-van-bedrijfsleven/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-18T17:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "De prijs van vooruitgang",
@@ -412,16 +419,9 @@
    "source": "Suriname Herald",
    "title": "Vreedzaam wil pensioenuitkering beschermen als Centrale Bank bij fonds ingrijpt",
    "url": "https://www.srherald.com/suriname/2026/12/11/vreedzaam-wil-pensioenuitkering-beschermen-als-centrale-bank-bij-fonds-ingrijpt/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T17:33:24+00:00",
-   "source": "Suriname Herald",
-   "title": "Wel betaald, geen stroom: EBS-klanten wachten door tekort aan masten",
-   "url": "https://www.srherald.com/suriname/2026/12/11/wel-betaald-geen-stroom-ebs-klanten-wachten-door-tekort-aan-masten/"
   }
  ],
- "fetched_at": "2026-12-18T21:54:05+00:00",
+ "fetched_at": "2026-12-19T01:14:49+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-18T21:54:02+00:00",
+   "fetched_at": "2026-12-19T01:14:48+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-18T21:53:59+00:00",
+   "fetched_at": "2026-12-19T01:14:46+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-18T21:54:01+00:00",
+   "fetched_at": "2026-12-19T01:14:47+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T21:54:02+00:00",
+   "fetched_at": "2026-12-19T01:14:48+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-18T21:54:01+00:00",
+   "fetched_at": "2026-12-19T01:14:47+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-18T21:54:05+00:00",
+   "fetched_at": "2026-12-19T01:14:49+00:00",
    "ok": true
   }
  }

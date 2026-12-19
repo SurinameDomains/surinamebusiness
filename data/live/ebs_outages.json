@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T21:54:11+00:00",
+ "fetched_at": "2026-12-19T01:14:58+00:00",
  "notices": [
   {
    "date": "2026-12-15",
@@ -19,13 +19,21 @@
    "url": "https://nvebs.com/nieuws/1686/gepland-onderhoud-dinsdag-15-december-2026"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "kind": "planned",
-   "map": "",
-   "slots": [],
-   "text": "ROMULUSWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-   "title": "Gepland onderhoud vrijdag 18 december 2026",
-   "url": "https://nvebs.com/nieuws/1687/gepland-onderhoud-vrijdag-18-december-2026"
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eabc39c99e0547838953b2049b64a62a",
+   "slots": [
+    {
+     "areas": "GEDEELTE RINGWEG-NOORD TUSSEN NIEUWE CHARLESBURGWEG EN AMAZONESTRAAT,",
+     "date": "2026-12-17",
+     "district": "Paramaribo",
+     "from": "09:00",
+     "to": "14:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud donderdag 17 december 2026",
+   "url": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026"
   },
   {
    "date": "2026-12-20",

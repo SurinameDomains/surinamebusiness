@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T21:53:33+00:00",
+ "fetched_at": "2026-12-19T01:14:12+00:00",
  "items": [
   {
    "buyer": "Fiscal Support Program to Regain Growth",
@@ -441,25 +441,27 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-18T21:53:33+00:00",
+   "fetched_at": "2026-12-19T01:14:12+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-18T21:53:32+00:00",
+   "failed_at": "2026-12-19T01:14:11+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-18T21:53:33+00:00",
+   "fetched_at": "2026-12-19T01:14:12+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
+   "error": "The read operation timed out",
+   "failed_at": "2026-12-19T01:14:11+00:00",
    "fetched_at": "2026-12-18T21:53:32+00:00",
-   "ok": true
+   "ok": false
   }
  }
 }
