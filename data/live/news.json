@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-20T09:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Renovatie VSB-kantoor vordert",
+   "url": "https://dwtonline.com/renovatie-vsb-kantoor-vordert/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-20T04:07:00+00:00",
    "source": "Starnieuws",
    "title": "President wil één centrale zorgfinancier; olie-inkomsten ook naar gezondheidszorg",
@@ -412,16 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "SLM: Hoeveel belastinggeld mag nog verdwijnen zonder antwoorden?",
    "url": "https://www.dbsuriname.com/2026/12/12/slm-hoeveel-belastinggeld-mag-nog-verdwijnen-zonder-antwoorden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T21:25:00+00:00",
-   "source": "Starnieuws",
-   "title": "Inbrekers kraken kluis goudopkoopbedrijf; 200 gram goud en US$ 5.000 buit",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95286"
   }
  ],
- "fetched_at": "2026-12-20T04:51:02+00:00",
+ "fetched_at": "2026-12-20T10:45:47+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-20T04:51:00+00:00",
+   "fetched_at": "2026-12-20T10:45:45+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-20T04:50:59+00:00",
+   "fetched_at": "2026-12-20T10:45:43+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-20T04:51:00+00:00",
+   "fetched_at": "2026-12-20T10:45:45+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T04:51:01+00:00",
+   "fetched_at": "2026-12-20T10:45:46+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-20T04:51:00+00:00",
+   "fetched_at": "2026-12-20T10:45:45+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T04:51:02+00:00",
+   "fetched_at": "2026-12-20T10:45:47+00:00",
    "ok": true
   }
  }
