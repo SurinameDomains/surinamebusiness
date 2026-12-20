@@ -421,7 +421,7 @@
    "url": "https://www.dbsuriname.com/2026/12/12/slm-hoeveel-belastinggeld-mag-nog-verdwijnen-zonder-antwoorden/"
   }
  ],
- "fetched_at": "2026-12-20T16:06:17+00:00",
+ "fetched_at": "2026-12-20T20:01:26+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-20T16:06:11+00:00",
+   "fetched_at": "2026-12-20T20:01:22+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-20T16:06:09+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-20T20:01:17+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-20T16:06:11+00:00",
+   "fetched_at": "2026-12-20T20:01:21+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T16:06:12+00:00",
+   "fetched_at": "2026-12-20T20:01:22+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-20T16:06:11+00:00",
+   "fetched_at": "2026-12-20T20:01:21+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T16:06:17+00:00",
+   "fetched_at": "2026-12-20T20:01:26+00:00",
    "ok": true
   }
  }
