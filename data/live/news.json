@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-20T04:07:00+00:00",
+   "source": "Starnieuws",
+   "title": "President wil één centrale zorgfinancier; olie-inkomsten ook naar gezondheidszorg",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95407"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-20T03:02:00+00:00",
+   "source": "Starnieuws",
+   "title": "Centrale Bank wettelijk verplicht verzekeringssector te consulteren over richtlijnen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95403"
+  },
+  {
+   "econ": false,
    "published": "2026-12-19T22:15:41+00:00",
    "source": "Suriname Herald",
    "title": "Werknemers Milieubeheer zitten vlak voor pensioen nog in laagste loonschaal",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "Inbrekers kraken kluis goudopkoopbedrijf; 200 gram goud en US$ 5.000 buit",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95286"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T15:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Rol Toerisme Autoriteit",
-   "url": "https://dwtonline.com/rol-toerisme-autoriteit/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T14:34:26+00:00",
-   "source": "Dagblad Suriname",
-   "title": "MP’er vermoedelijk betrokken bij voorbereiding gewapende beroving ondernemer te Kwangu",
-   "url": "https://www.dbsuriname.com/2026/12/12/mper-vermoedelijk-betrokken-bij-voorbereiding-gewapende-beroving-ondernemer-te-kwangu/"
   }
  ],
- "fetched_at": "2026-12-19T23:59:53+00:00",
+ "fetched_at": "2026-12-20T04:51:02+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-20T04:07:00+00:00",
+   "source": "Starnieuws",
+   "title": "President wil één centrale zorgfinancier; olie-inkomsten ook naar gezondheidszorg",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95407"
+  },
   {
    "econ": false,
    "published": "2026-12-19T15:49:33+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "‘Granmorgu begint vorm te krijgen in Suriname’",
    "url": "https://dwtonline.com/granmorgu-begint-vorm-te-krijgen-in-suriname/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T12:17:54+00:00",
-   "source": "Suriname Herald",
-   "title": "Simons feliciteert Petronas en Staatsolie met olievondst bij Kiskadee-1",
-   "url": "https://www.srherald.com/suriname/2026/12/04/simons-feliciteert-petronas-en-staatsolie-met-olievondst-bij-kiskadee-1/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-19T23:59:52+00:00",
+   "fetched_at": "2026-12-20T04:51:00+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-19T23:59:51+00:00",
+   "fetched_at": "2026-12-20T04:50:59+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-19T23:59:52+00:00",
+   "fetched_at": "2026-12-20T04:51:00+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T23:59:52+00:00",
+   "fetched_at": "2026-12-20T04:51:01+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-19T23:59:52+00:00",
+   "fetched_at": "2026-12-20T04:51:00+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T23:59:53+00:00",
+   "fetched_at": "2026-12-20T04:51:02+00:00",
    "ok": true
   }
  }

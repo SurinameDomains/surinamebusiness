@@ -779,6 +779,16 @@
     37.25,
     37.55
    ]
+  },
+  "2026-12-20": {
+   "eur": [
+    39.5,
+    40.35
+   ],
+   "usd": [
+    37.25,
+    37.55
+   ]
   }
  },
  "note": "CME cash rates, one entry per business day"
