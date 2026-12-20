@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-19T22:15:41+00:00",
+   "source": "Suriname Herald",
+   "title": "Werknemers Milieubeheer zitten vlak voor pensioen nog in laagste loonschaal",
+   "url": "https://www.srherald.com/suriname/2026/12/19/werknemers-milieubeheer-zitten-vlak-voor-pensioen-nog-in-laagste-loonschaal/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-19T11:17:32+00:00",
    "source": "Suriname Herald",
    "title": "Taxholiday voor Petronas vereist volgens Shyamnarain afzonderlijke wet",
@@ -412,16 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "MP’er vermoedelijk betrokken bij voorbereiding gewapende beroving ondernemer te Kwangu",
    "url": "https://www.dbsuriname.com/2026/12/12/mper-vermoedelijk-betrokken-bij-voorbereiding-gewapende-beroving-ondernemer-te-kwangu/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T13:52:00+00:00",
-   "source": "Starnieuws",
-   "title": "Guyanese olie verovert meer terrein op Britse markt",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95280"
   }
  ],
- "fetched_at": "2026-12-19T21:12:30+00:00",
+ "fetched_at": "2026-12-19T23:59:53+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-19T21:12:28+00:00",
+   "fetched_at": "2026-12-19T23:59:52+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-19T21:12:26+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-19T23:59:51+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-19T21:12:28+00:00",
+   "fetched_at": "2026-12-19T23:59:52+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T21:12:29+00:00",
+   "fetched_at": "2026-12-19T23:59:52+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-19T21:12:27+00:00",
+   "fetched_at": "2026-12-19T23:59:52+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-19T21:12:30+00:00",
+   "fetched_at": "2026-12-19T23:59:53+00:00",
    "ok": true
   }
  }
