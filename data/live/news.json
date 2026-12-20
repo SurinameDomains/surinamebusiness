@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-20T22:38:28+00:00",
+   "source": "Dagblad Suriname",
+   "title": "18-jarige verdacht van betrokkenheid bij beroving bij Rubis Oil-servicestation",
+   "url": "https://www.dbsuriname.com/2026/12/20/18-jarige-verdacht-van-betrokkenheid-bij-beroving-bij-rubis-oil-servicestation/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-20T09:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Renovatie VSB-kantoor vordert",
@@ -412,17 +419,17 @@
    "source": "Starnieuws",
    "title": "Rovers beschieten Ford Raptor; US$ 15.000 en 100 gram goud buitgemaakt",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95294"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T22:51:41+00:00",
-   "source": "Dagblad Suriname",
-   "title": "SLM: Hoeveel belastinggeld mag nog verdwijnen zonder antwoorden?",
-   "url": "https://www.dbsuriname.com/2026/12/12/slm-hoeveel-belastinggeld-mag-nog-verdwijnen-zonder-antwoorden/"
   }
  ],
- "fetched_at": "2026-12-20T20:01:26+00:00",
+ "fetched_at": "2026-12-20T23:28:08+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-20T22:38:28+00:00",
+   "source": "Dagblad Suriname",
+   "title": "18-jarige verdacht van betrokkenheid bij beroving bij Rubis Oil-servicestation",
+   "url": "https://www.dbsuriname.com/2026/12/20/18-jarige-verdacht-van-betrokkenheid-bij-beroving-bij-rubis-oil-servicestation/"
+  },
   {
    "econ": false,
    "published": "2026-12-20T04:07:00+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Tax Holiday Petronas mogelijk uit Investeringswet 2002: ‘Belastingen moeten niet in een contract geregeld worden’",
    "url": "https://dwtonline.com/tax-holiday-petronas-mogelijk-uit-investeringswet-2002-belastingen-moeten-niet-in-een-contract-geregeld-worden/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-04T21:15:13+00:00",
-   "source": "de Ware Tijd",
-   "title": "‘Granmorgu begint vorm te krijgen in Suriname’",
-   "url": "https://dwtonline.com/granmorgu-begint-vorm-te-krijgen-in-suriname/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-20T20:01:22+00:00",
+   "fetched_at": "2026-12-20T23:28:06+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-20T20:01:17+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-20T23:28:05+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-20T20:01:21+00:00",
+   "fetched_at": "2026-12-20T23:28:06+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T20:01:22+00:00",
+   "fetched_at": "2026-12-20T23:28:07+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-20T20:01:21+00:00",
+   "fetched_at": "2026-12-20T23:28:06+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T20:01:26+00:00",
+   "fetched_at": "2026-12-20T23:28:08+00:00",
    "ok": true
   }
  }
