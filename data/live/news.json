@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-21T17:27:33+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Suniel Shetty benadrukt belang van ondernemerschap",
+   "url": "https://www.dbsuriname.com/2026/12/21/suniel-shetty-benadrukt-belang-van-ondernemerschap/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-21T17:11:39+00:00",
+   "source": "Suriname Herald",
+   "title": "EBS-directeur opgeroepen voor verhoor in zaak stroompalen",
+   "url": "https://www.srherald.com/suriname/2026/12/21/ebs-directeur-opgeroepen-voor-verhoor-in-zaak-stroompalen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-21T17:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "EBS-directeur Leo Brunswijk aangehouden in zaak bruinhartmasten",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95437"
+  },
+  {
+   "econ": false,
    "published": "2026-12-21T03:01:00+00:00",
    "source": "Starnieuws",
    "title": "CBvS sluit hogere verzekeringspremies door nieuwe toezichtregels niet uit",
@@ -398,31 +419,17 @@
    "source": "Starnieuws",
    "title": "VHP dreigt financiële toezichtwetten niet te steunen; bevoegdheden CBvS ter discussie",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95290"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "GranMorgu begint in april met aanleg van 200 kilometer onderzeese infrastructuur",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95287"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T23:50:34+00:00",
-   "source": "Suriname Herald",
-   "title": "Beschieting Martin Luther Kingweg: 100 gram ruw goud en US$ 15.000 buitgemaakt",
-   "url": "https://www.srherald.com/suriname/2026/12/12/beschieting-martin-luther-kingweg-100-gram-ruw-goud-en-us-15-000-buitgemaakt/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T23:50:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Twee doden bij afzonderlijke bedrijfsongevallen",
-   "url": "https://dwtonline.com/twee-doden-bij-afzonderlijke-bedrijfsongevallen/"
   }
  ],
- "fetched_at": "2026-12-21T10:25:24+00:00",
+ "fetched_at": "2026-12-21T19:57:14+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-21T13:40:32+00:00",
+   "source": "Suriname Herald",
+   "title": "Verouderde infrastructuur remt herstel olieproductie Venezuela",
+   "url": "https://www.srherald.com/economie/2026/12/21/verouderde-infrastructuur-remt-herstel-olieproductie-venezuela/"
+  },
   {
    "econ": false,
    "published": "2026-12-20T22:38:28+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "Parmessar: Toekomstige olie- en gasovereenkomsten behoeven goedkeuring DNA",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-05T03:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Tax Holiday Petronas mogelijk uit Investeringswet 2002: ‘Belastingen moeten niet in een contract geregeld worden’",
-   "url": "https://dwtonline.com/tax-holiday-petronas-mogelijk-uit-investeringswet-2002-belastingen-moeten-niet-in-een-contract-geregeld-worden/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-21T10:25:23+00:00",
+   "fetched_at": "2026-12-21T19:57:02+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-21T10:25:21+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-21T19:57:00+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-21T10:25:23+00:00",
+   "fetched_at": "2026-12-21T19:57:02+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-21T10:25:23+00:00",
+   "fetched_at": "2026-12-21T19:57:10+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-21T10:25:23+00:00",
+   "fetched_at": "2026-12-21T19:57:02+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-21T10:25:24+00:00",
+   "fetched_at": "2026-12-21T19:57:14+00:00",
    "ok": true
   }
  }

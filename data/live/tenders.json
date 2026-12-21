@@ -1,6 +1,16 @@
 {
- "fetched_at": "2026-12-21T10:25:09+00:00",
+ "fetched_at": "2026-12-21T19:56:42+00:00",
  "items": [
+  {
+   "buyer": "Ministerie van Landbouw, Veeteelt en Visserij",
+   "deadline": null,
+   "id": "gov-166962",
+   "lang": "nl",
+   "published": "2026-12-21",
+   "source": "gov.sr",
+   "title": "Supply and delivery of Laboratory Supplies, Test Kits, Reagents and Culture Media as part of surveillance activities for the Veterinary Laboratory of the Ministry of LVV",
+   "url": "https://gov.sr/aanbestedingen/supply-and-delivery-of-laboratory-supplies-test-kits-reagents-and-culture-media-as-part-of-surveillance-activities-for-the-veterinary-laboratory-of-the-ministry-of-lvv/"
+  },
   {
    "buyer": "Fiscal Support Program to Regain Growth",
    "deadline": "2027-01-28",
@@ -421,24 +431,24 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-21T10:25:09+00:00",
+   "fetched_at": "2026-12-21T19:56:42+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-21T10:25:09+00:00",
+   "failed_at": "2026-12-21T19:56:42+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-21T10:25:09+00:00",
+   "fetched_at": "2026-12-21T19:56:42+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-21T10:25:09+00:00",
+   "fetched_at": "2026-12-21T19:56:41+00:00",
    "ok": true
   }
  }
