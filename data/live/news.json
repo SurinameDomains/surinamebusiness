@@ -421,7 +421,7 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95294"
   }
  ],
- "fetched_at": "2026-12-20T23:28:08+00:00",
+ "fetched_at": "2026-12-21T02:38:19+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-20T23:28:06+00:00",
+   "fetched_at": "2026-12-21T02:38:18+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 17,
-   "fetched_at": "2026-12-20T23:28:05+00:00",
+   "fetched_at": "2026-12-21T02:38:16+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-20T23:28:06+00:00",
+   "fetched_at": "2026-12-21T02:38:17+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T23:28:07+00:00",
+   "fetched_at": "2026-12-21T02:38:18+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-20T23:28:06+00:00",
+   "fetched_at": "2026-12-21T02:38:17+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-20T23:28:08+00:00",
+   "fetched_at": "2026-12-21T02:38:19+00:00",
    "ok": true
   }
  }
