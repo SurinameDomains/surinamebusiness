@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T02:38:03+00:00",
+ "fetched_at": "2026-12-21T10:25:09+00:00",
  "items": [
   {
    "buyer": "Fiscal Support Program to Regain Growth",
@@ -416,39 +416,29 @@
    "source": "gov.sr",
    "title": "Het leveren van vuilcontainers en afvalkorven ten behoeve van de afdeling Vuilophaal van het Ministerie van Openbare Werken en Ruimtelijke Ordening",
    "url": "https://gov.sr/aanbestedingen/het-leveren-van-vuilcontainers-en-afvalkorven-ten-behoeve-van-de-afdeling-vuilophaal-van-het-ministerie-van-openbare-werken-en-ruimtelijke-ordening/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-163076",
-   "lang": "nl",
-   "published": "2026-10-06",
-   "source": "gov.sr",
-   "title": "Het maken van een houten beschoeiing bij het nannieverdeelwerk in het district Nickerie",
-   "url": "https://gov.sr/aanbestedingen/het-maken-van-een-houten-beschoeiing-bij-het-nannieverdeelwerk-in-het-district-nickerie/"
   }
  ],
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-21T02:38:03+00:00",
+   "fetched_at": "2026-12-21T10:25:09+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-21T02:38:02+00:00",
+   "failed_at": "2026-12-21T10:25:09+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-21T02:38:02+00:00",
+   "fetched_at": "2026-12-21T10:25:09+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-21T02:38:02+00:00",
+   "fetched_at": "2026-12-21T10:25:09+00:00",
    "ok": true
   }
  }

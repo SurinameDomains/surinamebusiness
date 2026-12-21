@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-21T03:01:00+00:00",
+   "source": "Starnieuws",
+   "title": "CBvS sluit hogere verzekeringspremies door nieuwe toezichtregels niet uit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95416"
+  },
+  {
+   "econ": false,
    "published": "2026-12-20T22:38:28+00:00",
    "source": "Dagblad Suriname",
    "title": "18-jarige verdacht van betrokkenheid bij beroving bij Rubis Oil-servicestation",
@@ -412,16 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Twee doden bij afzonderlijke bedrijfsongevallen",
    "url": "https://dwtonline.com/twee-doden-bij-afzonderlijke-bedrijfsongevallen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-12T23:11:00+00:00",
-   "source": "Starnieuws",
-   "title": "Rovers beschieten Ford Raptor; US$ 15.000 en 100 gram goud buitgemaakt",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95294"
   }
  ],
- "fetched_at": "2026-12-21T02:38:19+00:00",
+ "fetched_at": "2026-12-21T10:25:24+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-21T02:38:18+00:00",
+   "fetched_at": "2026-12-21T10:25:23+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 17,
-   "fetched_at": "2026-12-21T02:38:16+00:00",
+   "fetched_at": "2026-12-21T10:25:21+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-21T02:38:17+00:00",
+   "fetched_at": "2026-12-21T10:25:23+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-21T02:38:18+00:00",
+   "fetched_at": "2026-12-21T10:25:23+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-21T02:38:17+00:00",
+   "fetched_at": "2026-12-21T10:25:23+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-21T02:38:19+00:00",
+   "fetched_at": "2026-12-21T10:25:24+00:00",
    "ok": true
   }
  }
