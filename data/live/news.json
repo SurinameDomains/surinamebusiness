@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-22T08:06:00+00:00",
+   "source": "Starnieuws",
+   "title": "CariCRIS handhaaft kredietratings Finabank en verhoogt outlook naar positief",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95427"
+  },
+  {
+   "econ": false,
    "published": "2026-12-21T21:46:23+00:00",
    "source": "Dagblad Suriname",
    "title": "EBS-directeur Leo Brunswijk in verzekering gesteld",
@@ -27,6 +34,13 @@
    "source": "Starnieuws",
    "title": "EBS-directeur Leo Brunswijk aangehouden in zaak bruinhartmasten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95437"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-21T13:40:32+00:00",
+   "source": "Suriname Herald",
+   "title": "Verouderde infrastructuur remt herstel olieproductie Venezuela",
+   "url": "https://www.srherald.com/economie/2026/12/21/verouderde-infrastructuur-remt-herstel-olieproductie-venezuela/"
   },
   {
    "econ": false,
@@ -405,26 +419,12 @@
    "source": "Suriname Herald",
    "title": "Zeven startende ondernemers ontvangen US$ 21.850 aan subsidies via Vonzell Venture Lab",
    "url": "https://www.srherald.com/suriname/2026/12/13/zeven-startende-ondernemers-ontvangen-us-21-850-aan-subsidies-via-vonzell-venture-lab/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T06:02:00+00:00",
-   "source": "Starnieuws",
-   "title": "Armoede neemt opnieuw toe in Argentinië ondanks economisch beleid Milei",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95291"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T04:53:19+00:00",
-   "source": "Suriname Herald",
-   "title": "Vorswijk: worden Surinaamse ondernemers straks gedwongen hun aandelen te verkopen?",
-   "url": "https://www.srherald.com/suriname/2026/12/13/vorswijk-worden-surinaamse-ondernemers-straks-gedwongen-hun-aandelen-te-verkopen/"
   }
  ],
- "fetched_at": "2026-12-22T02:05:28+00:00",
+ "fetched_at": "2026-12-22T08:49:50+00:00",
  "oil": [
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-21T13:40:32+00:00",
    "source": "Suriname Herald",
    "title": "Verouderde infrastructuur remt herstel olieproductie Venezuela",
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-22T02:05:27+00:00",
+   "fetched_at": "2026-12-22T08:49:47+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-22T02:05:25+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-22T08:49:46+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-22T02:05:26+00:00",
+   "fetched_at": "2026-12-22T08:49:47+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-22T02:05:27+00:00",
+   "fetched_at": "2026-12-22T08:49:48+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-22T02:05:26+00:00",
+   "fetched_at": "2026-12-22T08:49:47+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-22T02:05:28+00:00",
+   "fetched_at": "2026-12-22T08:49:50+00:00",
    "ok": true
   }
  }
