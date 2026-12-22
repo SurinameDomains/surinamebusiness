@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-22T13:00:18+00:00",
+   "source": "Suriname Herald",
+   "title": "Finabank behoudt AA+-kredietrating, vooruitzichten bijgesteld naar positief",
+   "url": "https://www.srherald.com/suriname/2026/12/22/finabank-behoudt-aa-kredietrating-vooruitzichten-bijgesteld-naar-positief/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-22T11:01:37+00:00",
+   "source": "Suriname Herald",
+   "title": "Sapoen wil dat alle Surinamers profiteren van olie- en gasinkomsten",
+   "url": "https://www.srherald.com/suriname/2026/12/22/sapoen-wil-dat-alle-surinamers-profiteren-van-olie-en-gasinkomsten/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-22T08:06:00+00:00",
    "source": "Starnieuws",
    "title": "CariCRIS handhaaft kredietratings Finabank en verhoogt outlook naar positief",
@@ -405,24 +419,24 @@
    "source": "Suriname Herald",
    "title": "Jogi wil top Centrale Bank persoonlijk aansprakelijk stellen bij falend toezicht",
    "url": "https://www.srherald.com/suriname/2026/12/13/jogi-wil-top-centrale-bank-persoonlijk-aansprakelijk-stellen-bij-falend-toezicht/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T13:01:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Dagelijks bestuur VSB versterkt met Rajiv Hieralal en Clint Fazal Alikhan",
-   "url": "https://dwtonline.com/dagelijks-bestuur-vsb-versterkt-met-rajiv-hieralal-en-clint-fazal-alikhan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T09:18:12+00:00",
-   "source": "Suriname Herald",
-   "title": "Zeven startende ondernemers ontvangen US$ 21.850 aan subsidies via Vonzell Venture Lab",
-   "url": "https://www.srherald.com/suriname/2026/12/13/zeven-startende-ondernemers-ontvangen-us-21-850-aan-subsidies-via-vonzell-venture-lab/"
   }
  ],
- "fetched_at": "2026-12-22T08:49:50+00:00",
+ "fetched_at": "2026-12-22T16:41:11+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-22T12:11:00+00:00",
+   "source": "Starnieuws",
+   "title": "Volkskerstzang: Gebed voor rechtvaardige verdeling toekomstige olierijkdom",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95441"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-22T11:01:37+00:00",
+   "source": "Suriname Herald",
+   "title": "Sapoen wil dat alle Surinamers profiteren van olie- en gasinkomsten",
+   "url": "https://www.srherald.com/suriname/2026/12/22/sapoen-wil-dat-alle-surinamers-profiteren-van-olie-en-gasinkomsten/"
+  },
   {
    "econ": true,
    "published": "2026-12-21T13:40:32+00:00",
@@ -688,51 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
    "url": "https://dwtonline.com/bedrijfsleven-vraagt-om-transparant-investeringsbeleid-ook-wij-lopen-aanzienlijke-risicos-bij-investeringen-in-local-content/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T16:36:35+00:00",
-   "source": "Suriname Herald",
-   "title": "Brunings: Suriname kan 60 procent van olie- en gasopbrengsten ontvangen",
-   "url": "https://www.srherald.com/suriname/2026/12/05/brunings-suriname-kan-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-05T04:09:00+00:00",
-   "source": "Starnieuws",
-   "title": "Parmessar: Toekomstige olie- en gasovereenkomsten behoeven goedkeuring DNA",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95172"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-22T08:49:47+00:00",
+   "fetched_at": "2026-12-22T16:41:09+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 16,
-   "fetched_at": "2026-12-22T08:49:46+00:00",
+   "fetched_at": "2026-12-22T16:41:07+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-22T08:49:47+00:00",
+   "fetched_at": "2026-12-22T16:41:09+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-22T08:49:48+00:00",
+   "fetched_at": "2026-12-22T16:41:10+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-22T08:49:47+00:00",
+   "fetched_at": "2026-12-22T16:41:08+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-22T08:49:50+00:00",
+   "fetched_at": "2026-12-22T16:41:11+00:00",
    "ok": true
   }
  }

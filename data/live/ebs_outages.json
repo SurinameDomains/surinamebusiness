@@ -1,15 +1,6 @@
 {
- "fetched_at": "2026-12-21T02:38:25+00:00",
+ "fetched_at": "2026-12-22T16:41:23+00:00",
  "notices": [
-  {
-   "date": "2026-12-21",
-   "kind": "planned",
-   "map": "",
-   "slots": [],
-   "text": "GEHEEL WARNERWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-   "title": "Gepland onderhoud maandag 21 december 2026",
-   "url": "https://nvebs.com/nieuws/1690/gepland-onderhoud-maandag-21-december-2026"
-  },
   {
    "date": "2026-12-22",
    "kind": "planned",
@@ -18,6 +9,23 @@
    "text": "GEDEELTE OOST-WEST VERBINDING SARAMACCA TUSSEN DE COPPENAMEBRUG EN CALCUTTAWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
    "title": "Gepland onderhoud dinsdag 22 december 2026",
    "url": "https://nvebs.com/nieuws/1689/gepland-onderhoud-dinsdag-22-december-2026"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "planned",
+   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=02edc809d2184ba8ba3969b5d29f5181",
+   "slots": [
+    {
+     "areas": "GEDEELTE SIR WINSTON CHURCHILLWEG TUSSEN MANJADAM EN LA VIGILATIA, GEDEELTE LATERIETWEG TUSSEN WALTER READWEG EN GRANMORGOELAAN, GEDEELTE LA VIGILANTIA TUSSEN DS. MARTIN LUTHER KINGWEG EN SIR WINSTON CHURCHILLWEG, NIEUWEWEG, BANANENSTEEG, ZUIDSTRAAT, NOORDSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
+     "date": "2026-12-24",
+     "district": "Para",
+     "from": "08:30",
+     "to": "14:00"
+    }
+   ],
+   "text": "",
+   "title": "Gepland onderhoud donderdag 24 december 2026",
+   "url": "https://nvebs.com/nieuws/1691/gepland-onderhoud-donderdag-24-december-2026"
   }
  ],
  "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen"
