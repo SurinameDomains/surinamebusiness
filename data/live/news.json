@@ -2,10 +2,31 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-22T20:23:20+00:00",
+   "source": "Suriname Herald",
+   "title": "Burgers en ondernemers willen zwaardere straffen voor geweldsdelicten",
+   "url": "https://www.srherald.com/suriname/2026/12/22/burgers-en-ondernemers-willen-zwaardere-straffen-voor-geweldsdelicten/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-22T17:01:27+00:00",
+   "source": "Suriname Herald",
+   "title": "Vergunning geeft cambio geen recht op bankrekening",
+   "url": "https://www.srherald.com/suriname/2026/12/22/vergunning-geeft-cambio-geen-recht-op-bankrekening/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-22T13:00:18+00:00",
    "source": "Suriname Herald",
    "title": "Finabank behoudt AA+-kredietrating, vooruitzichten bijgesteld naar positief",
    "url": "https://www.srherald.com/suriname/2026/12/22/finabank-behoudt-aa-kredietrating-vooruitzichten-bijgesteld-naar-positief/"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-22T11:03:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Caricris verhoogt vooruitzicht Finabank van stabiel naar positief",
+   "url": "https://dwtonline.com/caricris-verhoogt-vooruitzicht-finabank-van-stabiel-naar-positief/"
   },
   {
    "econ": false,
@@ -398,30 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Symposium buigt zich over economische relatie Suriname-Nederland vóór 1975",
    "url": "https://dwtonline.com/symposium-buigt-zich-over-economische-relatie-suriname-nederland-voor-1975/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T20:04:46+00:00",
-   "source": "Suriname Herald",
-   "title": "GranMorgu voor helft uitgevoerd, eerste olie blijft gepland voor 2028",
-   "url": "https://www.srherald.com/suriname/2026/12/13/granmorgu-voor-helft-uitgevoerd-eerste-olie-blijft-gepland-voor-2028/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T15:43:00+00:00",
-   "source": "Starnieuws",
-   "title": "GranMorgu: ruim US$ 700 miljoen uitgegeven of gecommitteerd in Suriname",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95288"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-13T13:03:38+00:00",
-   "source": "Suriname Herald",
-   "title": "Jogi wil top Centrale Bank persoonlijk aansprakelijk stellen bij falend toezicht",
-   "url": "https://www.srherald.com/suriname/2026/12/13/jogi-wil-top-centrale-bank-persoonlijk-aansprakelijk-stellen-bij-falend-toezicht/"
   }
  ],
- "fetched_at": "2026-12-22T16:41:11+00:00",
+ "fetched_at": "2026-12-22T21:54:40+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,34 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-22T16:41:09+00:00",
+   "fetched_at": "2026-12-22T21:54:31+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-22T16:41:07+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-22T21:54:30+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-22T16:41:09+00:00",
+   "fetched_at": "2026-12-22T21:54:30+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-22T16:41:10+00:00",
+   "fetched_at": "2026-12-22T21:54:31+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
+   "error": "HTTP Error 500: Internal Server Error",
+   "failed_at": "2026-12-22T21:54:30+00:00",
    "fetched_at": "2026-12-22T16:41:08+00:00",
-   "ok": true
+   "ok": false
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-22T16:41:11+00:00",
+   "fetched_at": "2026-12-22T21:54:40+00:00",
    "ok": true
   }
  }
