@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-23T21:00:14+00:00",
+   "source": "Suriname Herald",
+   "title": "EBS-vakbond verzet zich niet tegen aanhouding Leo Brunswijk",
+   "url": "https://www.srherald.com/suriname/2026/12/23/ebs-vakbond-verzet-zich-niet-tegen-aanhouding-leo-brunswijk/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-23T19:33:39+00:00",
+   "source": "Suriname Herald",
+   "title": "Landvreugd: geen invloed op aanhouding EBS-directeur Leo Brunswijk",
+   "url": "https://www.srherald.com/suriname/2026/12/23/landvreugd-geen-invloed-op-aanhouding-ebs-directeur-leo-brunswijk/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-23T17:54:00+00:00",
+   "source": "Starnieuws",
+   "title": "DNA wil scherper financieel toezicht zonder ondernemerschap te belemmeren",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95454"
+  },
+  {
+   "econ": false,
    "published": "2026-12-23T14:11:30+00:00",
    "source": "Dagblad Suriname",
    "title": "Landvreugd ontkent betrokkenheid bij aanhouding EBS-directeur Leo Brunswijk",
@@ -398,30 +419,9 @@
    "source": "Starnieuws",
    "title": "Twee arbeiders binnen twee dagen omgekomen bij bedrijfsongevallen",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95312"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T11:36:00+00:00",
-   "source": "Starnieuws",
-   "title": "Gouden halsketting buitgemaakt bij gewapende straatroof aan Printastraat",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95309"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T09:34:00+00:00",
-   "source": "Starnieuws",
-   "title": "Melkboeren krijgen hogere prijs voor rauwe melk",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95307"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T03:01:51+00:00",
-   "source": "Suriname Herald",
-   "title": "Vier nieuwe proefboringen in Blok 58 kunnen GranMorgu langer laten produceren",
-   "url": "https://www.srherald.com/suriname/2026/12/14/vier-nieuwe-proefboringen-in-blok-58-kunnen-granmorgu-langer-laten-produceren/"
   }
  ],
- "fetched_at": "2026-12-23T16:34:05+00:00",
+ "fetched_at": "2026-12-23T21:33:32+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-23T16:34:03+00:00",
+   "fetched_at": "2026-12-23T21:33:31+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-23T16:33:59+00:00",
+   "fetched_at": "2026-12-23T21:33:28+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-23T16:34:02+00:00",
+   "fetched_at": "2026-12-23T21:33:30+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-23T16:34:04+00:00",
+   "fetched_at": "2026-12-23T21:33:31+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-23T16:34:02+00:00",
+   "fetched_at": "2026-12-23T21:33:30+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-23T16:34:05+00:00",
+   "fetched_at": "2026-12-23T21:33:32+00:00",
    "ok": true
   }
  }
