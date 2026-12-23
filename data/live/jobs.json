@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T21:54:30+00:00",
+ "fetched_at": "2026-12-23T02:14:38+00:00",
  "items": [
   {
    "deadline": "2027-01-05",
@@ -126,38 +126,38 @@
  "sources": {
   "Newmont": {
    "count": 5,
-   "fetched_at": "2026-12-22T21:54:20+00:00",
+   "fetched_at": "2026-12-23T02:14:30+00:00",
    "ok": true
   },
   "Suriname Business": {
    "count": 0,
-   "fetched_at": "2026-12-22T21:54:19+00:00",
+   "fetched_at": "2026-12-23T02:14:29+00:00",
    "ok": true
   },
   "TotalEnergies": {
    "count": 5,
-   "fetched_at": "2026-12-22T21:54:24+00:00",
+   "fetched_at": "2026-12-23T02:14:34+00:00",
    "ok": true
   },
   "UN Careers": {
    "count": 0,
-   "fetched_at": "2026-12-22T21:54:30+00:00",
+   "fetched_at": "2026-12-23T02:14:38+00:00",
    "ok": true
   },
   "UNDP": {
    "count": 2,
-   "fetched_at": "2026-12-22T21:54:27+00:00",
+   "fetched_at": "2026-12-23T02:14:36+00:00",
    "ok": true
   },
   "UNICEF": {
    "count": 0,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-22T21:54:28+00:00",
+   "failed_at": "2026-12-23T02:14:37+00:00",
    "ok": false
   },
   "US Embassy": {
    "count": 0,
-   "fetched_at": "2026-12-22T21:54:28+00:00",
+   "fetched_at": "2026-12-23T02:14:37+00:00",
    "ok": true
   }
  }
