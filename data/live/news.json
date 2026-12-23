@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-23T14:11:30+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Landvreugd ontkent betrokkenheid bij aanhouding EBS-directeur Leo Brunswijk",
+   "url": "https://www.dbsuriname.com/2026/12/23/landvreugd-ontkent-betrokkenheid-bij-aanhouding-ebs-directeur-leo-brunswijk/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-23T14:02:43+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Bankoverschrijvingen vanaf maart 2027 binnen vijftien minuten",
+   "url": "https://www.dbsuriname.com/2026/12/23/bankoverschrijvingen-vanaf-maart-2027-binnen-vijftien-minuten/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-23T13:58:00+00:00",
+   "source": "Starnieuws",
+   "title": "LVV wil landbouwgronden Commewijne beter benutten",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95451"
+  },
+  {
+   "econ": false,
    "published": "2026-12-22T23:51:12+00:00",
    "source": "Dagblad Suriname",
    "title": "Minister Baasaron wil verborgen handelskosten onderzoeken",
@@ -398,30 +419,9 @@
    "source": "Suriname Herald",
    "title": "Vier nieuwe proefboringen in Blok 58 kunnen GranMorgu langer laten produceren",
    "url": "https://www.srherald.com/suriname/2026/12/14/vier-nieuwe-proefboringen-in-blok-58-kunnen-granmorgu-langer-laten-produceren/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "DNA wil grenzen stellen aan bevoegdheden Centrale Bank bij nieuwe toezichtwetten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95303"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T01:51:57+00:00",
-   "source": "Suriname Herald",
-   "title": "Niet-geregistreerde bedrijven riskeren vanaf 1 mei 2027 een boete",
-   "url": "https://www.srherald.com/suriname/2026/12/13/niet-geregistreerde-bedrijven-riskeren-vanaf-1-mei-2027-een-boete/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T00:12:27+00:00",
-   "source": "Suriname Herald",
-   "title": "Commissariaat Wanica-Zuidoost wil Chinese investeringen in landbouw, wegen en energie",
-   "url": "https://www.srherald.com/suriname/2026/12/13/commissariaat-wanica-zuidoost-wil-chinese-investeringen-in-landbouw-wegen-en-energie/"
   }
  ],
- "fetched_at": "2026-12-23T09:05:14+00:00",
+ "fetched_at": "2026-12-23T16:34:05+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-23T09:05:12+00:00",
+   "fetched_at": "2026-12-23T16:34:03+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-12-23T09:05:05+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-23T16:33:59+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-23T09:05:07+00:00",
+   "fetched_at": "2026-12-23T16:34:02+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-23T09:05:12+00:00",
+   "fetched_at": "2026-12-23T16:34:04+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-23T09:05:07+00:00",
+   "fetched_at": "2026-12-23T16:34:02+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-23T09:05:14+00:00",
+   "fetched_at": "2026-12-23T16:34:05+00:00",
    "ok": true
   }
  }
