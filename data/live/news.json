@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-24T00:25:00+00:00",
+   "source": "Starnieuws",
+   "title": "Trustbank Amanah combineert SRD 10 miljoen aan financiering met ondernemerstrainingen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95459"
+  },
+  {
+   "econ": false,
    "published": "2026-12-23T21:00:14+00:00",
    "source": "Suriname Herald",
    "title": "EBS-vakbond verzet zich niet tegen aanhouding Leo Brunswijk",
@@ -412,16 +419,9 @@
    "source": "Starnieuws",
    "title": "Parmessar wil voorkomen dat zware toezichtregels kleine ondernemers verdringen",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95298"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T13:20:00+00:00",
-   "source": "Starnieuws",
-   "title": "Twee arbeiders binnen twee dagen omgekomen bij bedrijfsongevallen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95312"
   }
  ],
- "fetched_at": "2026-12-23T21:33:32+00:00",
+ "fetched_at": "2026-12-24T01:53:22+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-23T21:33:31+00:00",
+   "fetched_at": "2026-12-24T01:53:21+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-23T21:33:28+00:00",
+   "count": 16,
+   "fetched_at": "2026-12-24T01:53:19+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-23T21:33:30+00:00",
+   "fetched_at": "2026-12-24T01:53:20+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-23T21:33:31+00:00",
+   "fetched_at": "2026-12-24T01:53:21+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-23T21:33:30+00:00",
+   "fetched_at": "2026-12-24T01:53:20+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-23T21:33:32+00:00",
+   "fetched_at": "2026-12-24T01:53:22+00:00",
    "ok": true
   }
  }
