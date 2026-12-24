@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-24T19:57:00+00:00",
+   "source": "Starnieuws",
+   "title": "Beleidsnota BMG: landbouw kan uitgroeien tot sector van US$ 3,1 miljard",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95465"
+  },
+  {
+   "econ": false,
    "published": "2026-12-24T13:52:04+00:00",
    "source": "Dagblad Suriname",
    "title": "Ronnie Brunswijk vraagt onderzoek naar rol transporteur in EBS-mastenzaak",
@@ -412,16 +419,9 @@
    "source": "Suriname Herald",
    "title": "Ravaksur zet druk op regering: belastingvrije grens moet naar SRD 15.000",
    "url": "https://www.srherald.com/suriname/2026/12/15/ravaksur-zet-druk-op-regering-belastingvrije-grens-moet-naar-srd-15-000/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-15T20:13:00+00:00",
-   "source": "Starnieuws",
-   "title": "Noersalim ziet kansen voor rijst- en pluimveeteelt in Marowijne",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95330"
   }
  ],
- "fetched_at": "2026-12-24T16:25:41+00:00",
+ "fetched_at": "2026-12-24T21:29:43+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-24T16:25:38+00:00",
+   "fetched_at": "2026-12-24T21:29:42+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 19,
-   "fetched_at": "2026-12-24T16:25:34+00:00",
+   "fetched_at": "2026-12-24T21:29:41+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-24T16:25:37+00:00",
+   "fetched_at": "2026-12-24T21:29:42+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-24T16:25:38+00:00",
+   "fetched_at": "2026-12-24T21:29:42+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-24T16:25:37+00:00",
+   "fetched_at": "2026-12-24T21:29:42+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-24T16:25:41+00:00",
+   "fetched_at": "2026-12-24T21:29:43+00:00",
    "ok": true
   }
  }
