@@ -19,33 +19,33 @@
   {
    "date": "",
    "eur": [
-    39.8,
-    40.65
+    39.5,
+    40.39
    ],
-   "fetched_at": "2026-12-24T08:45:27+00:00",
+   "fetched_at": "2026-12-24T16:25:44+00:00",
    "key": "hakrinbank",
    "live": true,
    "name": "Hakrinbank",
    "url": "https://www.hakrinbank.com/en/private/foreign-exchange/",
    "usd": [
     37.0,
-    37.64
+    37.63
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "eur": [
-    39.38,
-    40.18
+    39.41,
+    40.22
    ],
-   "fetched_at": "2026-12-24T08:45:28+00:00",
+   "fetched_at": "2026-12-24T16:25:44+00:00",
    "key": "dsb",
    "live": true,
    "name": "De Surinaamsche Bank (DSB)",
    "url": "https://www.dsb.sr/",
    "usd": [
-    36.89,
-    37.64
+    36.88,
+    37.63
    ]
   },
   {
@@ -65,21 +65,21 @@
    ]
   },
   {
-   "date": "Woensdag 23 december 2026",
+   "date": "Donderdag 24 december 2026",
    "eur": [
-    39.956,
-    40.646
+    39.686,
+    40.39
    ],
-   "fetched_at": "2026-12-24T08:45:29+00:00",
+   "fetched_at": "2026-12-24T16:25:45+00:00",
    "key": "godo",
    "live": true,
    "name": "Godo",
    "url": "https://www.godo.sr/",
    "usd": [
-    37.175,
-    37.644
+    37.094,
+    37.639
    ]
   }
  ],
- "fetched_at": "2026-12-24T08:45:29+00:00"
+ "fetched_at": "2026-12-24T16:25:45+00:00"
 }

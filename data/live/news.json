@@ -2,6 +2,48 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-24T13:52:04+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Ronnie Brunswijk vraagt onderzoek naar rol transporteur in EBS-mastenzaak",
+   "url": "https://www.dbsuriname.com/2026/12/24/ronnie-brunswijk-vraagt-onderzoek-naar-rol-transporteur-in-ebs-mastenzaak/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-24T13:46:16+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Fatehmahomed pleit voor betere salarissen",
+   "url": "https://www.dbsuriname.com/2026/12/24/fatehmahomed-pleit-voor-betere-salarissen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-24T13:39:20+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Centrale Bank heeft meer personeel en middelen nodig",
+   "url": "https://www.dbsuriname.com/2026/12/24/centrale-bank-heeft-meer-personeel-en-middelen-nodig/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-24T13:30:08+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Inflatie in Suriname gestegen naar 7,4 procent",
+   "url": "https://www.dbsuriname.com/2026/12/24/inflatie-in-suriname-gestegen-naar-74-procent/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-24T12:05:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Trustbank trekt SRD 10 miljoen uit voor ondernemers",
+   "url": "https://dwtonline.com/trustbank-trekt-srd-10-miljoen-uit-voor-ondernemers/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-24T11:40:00+00:00",
+   "source": "Starnieuws",
+   "title": "Centrale Bank heeft extra personeel en middelen nodig voor financieel toezicht",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95464"
+  },
+  {
+   "econ": false,
    "published": "2026-12-24T00:25:00+00:00",
    "source": "Starnieuws",
    "title": "Trustbank Amanah combineert SRD 10 miljoen aan financiering met ondernemerstrainingen",
@@ -377,51 +419,9 @@
    "source": "Starnieuws",
    "title": "Noersalim ziet kansen voor rijst- en pluimveeteelt in Marowijne",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95330"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-15T15:22:00+00:00",
-   "source": "Starnieuws",
-   "title": "Vakbeweging stelt regering ultimatum tot 30 december over belastingvrije som",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95333"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-15T08:55:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "BESCHOUWING — Wanhopig charmeoffensief vanuit Washington",
-   "url": "https://dwtonline.com/beschouwing-wanhopig-charmeoffensief-vanuit-washington/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-15T05:57:00+00:00",
-   "source": "Starnieuws",
-   "title": "G20-top Florida begint met handelsdeals en verdeeldheid over Oekraïne",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95317"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-15T03:01:17+00:00",
-   "source": "Suriname Herald",
-   "title": "EBS draait volgens Brunswijk opnieuw verlies: “We moeten altijd iets vinden om het gat te dichten”",
-   "url": "https://www.srherald.com/suriname/2026/12/15/ebs-draait-volgens-brunswijk-opnieuw-verlies-we-moeten-altijd-iets-vinden-om-het-gat-te-dichten/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-14T19:01:26+00:00",
-   "source": "Suriname Herald",
-   "title": "Euro krijgt nieuw uiterlijk: ontwerpen nieuwe bankbiljetten onthuld",
-   "url": "https://www.srherald.com/economie/2026/12/14/euro-krijgt-nieuw-uiterlijk-ontwerpen-nieuwe-bankbiljetten-onthuld/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-14T17:08:00+00:00",
-   "source": "Starnieuws",
-   "title": "Parmessar wil voorkomen dat zware toezichtregels kleine ondernemers verdringen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95298"
   }
  ],
- "fetched_at": "2026-12-24T08:45:24+00:00",
+ "fetched_at": "2026-12-24T16:25:41+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-24T08:45:22+00:00",
+   "fetched_at": "2026-12-24T16:25:38+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-24T08:45:20+00:00",
+   "count": 19,
+   "fetched_at": "2026-12-24T16:25:34+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-24T08:45:21+00:00",
+   "fetched_at": "2026-12-24T16:25:37+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-24T08:45:23+00:00",
+   "fetched_at": "2026-12-24T16:25:38+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-24T08:45:21+00:00",
+   "fetched_at": "2026-12-24T16:25:37+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-24T08:45:24+00:00",
+   "fetched_at": "2026-12-24T16:25:41+00:00",
    "ok": true
   }
  }
