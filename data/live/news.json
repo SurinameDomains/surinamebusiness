@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-25T03:59:00+00:00",
+   "source": "Starnieuws",
+   "title": "Column: De rijkdom die olie en gas ons niet kunnen geven",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95480"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-25T03:00:00+00:00",
+   "source": "Starnieuws",
+   "title": "Bisschop Choennie: Onze hoop ligt niet in de olie, maar in de mens",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95482"
+  },
+  {
+   "econ": false,
    "published": "2026-12-24T19:57:00+00:00",
    "source": "Starnieuws",
    "title": "Beleidsnota BMG: landbouw kan uitgroeien tot sector van US$ 3,1 miljard",
@@ -405,24 +419,24 @@
    "source": "Dagblad Suriname",
    "title": "Visumvrijheid: diplomatieke slib of olie-gladde dans?",
    "url": "https://www.dbsuriname.com/2026/12/16/visumvrijheid-diplomatieke-slib-of-olie-gladde-dans/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-16T06:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "G20-top in Miami afgesloten met verdeeldheid over Oekraïne, AI en energie",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95336"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-15T23:30:00+00:00",
-   "source": "Suriname Herald",
-   "title": "Ravaksur zet druk op regering: belastingvrije grens moet naar SRD 15.000",
-   "url": "https://www.srherald.com/suriname/2026/12/15/ravaksur-zet-druk-op-regering-belastingvrije-grens-moet-naar-srd-15-000/"
   }
  ],
- "fetched_at": "2026-12-25T01:46:43+00:00",
+ "fetched_at": "2026-12-25T08:56:30+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-25T03:59:00+00:00",
+   "source": "Starnieuws",
+   "title": "Column: De rijkdom die olie en gas ons niet kunnen geven",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95480"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-25T03:00:00+00:00",
+   "source": "Starnieuws",
+   "title": "Bisschop Choennie: Onze hoop ligt niet in de olie, maar in de mens",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95482"
+  },
   {
    "econ": false,
    "published": "2026-12-22T12:11:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "VSB: Zonder financiering dreigen lokale bedrijven olie- en gaskansen mis te lopen",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95174"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T03:00:00+00:00",
-   "source": "Starnieuws",
-   "title": "PETRONAS: Hoge productiviteit oliereservoir Kiskadee-1 in Blok 52",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95180"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-05T21:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Bedrijfsleven vraagt om transparant investeringsbeleid: ‘Ook wij lopen aanzienlijke risico’s bij investeringen in local content’",
-   "url": "https://dwtonline.com/bedrijfsleven-vraagt-om-transparant-investeringsbeleid-ook-wij-lopen-aanzienlijke-risicos-bij-investeringen-in-local-content/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-25T01:46:39+00:00",
+   "fetched_at": "2026-12-25T08:56:28+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 18,
-   "fetched_at": "2026-12-25T01:46:36+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-25T08:56:26+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-25T01:46:38+00:00",
+   "fetched_at": "2026-12-25T08:56:28+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-25T01:46:42+00:00",
+   "fetched_at": "2026-12-25T08:56:29+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-25T01:46:38+00:00",
+   "fetched_at": "2026-12-25T08:56:28+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-25T01:46:43+00:00",
+   "fetched_at": "2026-12-25T08:56:30+00:00",
    "ok": true
   }
  }
