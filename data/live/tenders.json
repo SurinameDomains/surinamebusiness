@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T08:56:06+00:00",
+ "fetched_at": "2026-12-25T16:30:30+00:00",
  "items": [
   {
    "buyer": "Ministerie van Landbouw, Veeteelt en Visserij",
@@ -104,17 +104,6 @@
    "url": "https://gov.sr/aanbestedingen/het-egaliseren-en-profileren-van-diverse-zandwegen-middels-een-motorgrader-in-het-district-commewijne/"
   },
   {
-   "buyer": "Skills for Growth: Improving Education Opportunities and Competitiveness",
-   "deadline": "2026-12-28",
-   "id": "idb-39956",
-   "kind": "Consulting Firms",
-   "lang": "en",
-   "published": "2026-12-08",
-   "source": "IDB",
-   "title": "Supervision Firm for ICT readiness: School Improvement",
-   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000653-1309149739-67"
-  },
-  {
    "buyer": "Consolidating Access to Inclusive Quality Education in Suriname",
    "deadline": "2026-12-28",
    "id": "idb-39955",
@@ -124,6 +113,17 @@
    "source": "IDB",
    "title": "SSRA Data Processing and Analysis Firm",
    "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1967619452-1027"
+  },
+  {
+   "buyer": "Skills for Growth: Improving Education Opportunities and Competitiveness",
+   "deadline": "2026-12-28",
+   "id": "idb-39956",
+   "kind": "Consulting Firms",
+   "lang": "en",
+   "published": "2026-12-08",
+   "source": "IDB",
+   "title": "Supervision Firm for ICT readiness: School Improvement",
+   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000653-1309149739-67"
   },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -401,24 +401,24 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-25T08:56:06+00:00",
+   "fetched_at": "2026-12-25T16:30:30+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-25T08:56:06+00:00",
+   "failed_at": "2026-12-25T16:30:29+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-25T08:56:06+00:00",
+   "fetched_at": "2026-12-25T16:30:30+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-25T08:56:06+00:00",
+   "fetched_at": "2026-12-25T16:30:29+00:00",
    "ok": true
   }
  }

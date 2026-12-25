@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-25T11:16:39+00:00",
+   "source": "Suriname Herald",
+   "title": "Miljoenencontracten in Guyanese oliesector binnen bereik Surinaamse bedrijven",
+   "url": "https://www.srherald.com/suriname/2026/12/25/miljoenencontracten-in-guyanese-oliesector-binnen-bereik-surinaamse-bedrijven/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-25T09:53:00+00:00",
+   "source": "Starnieuws",
+   "title": "Inflatie naar 7,4%; groenten en fruit 44,6% duurder",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95477"
+  },
+  {
+   "econ": false,
    "published": "2026-12-25T03:59:00+00:00",
    "source": "Starnieuws",
    "title": "Column: De rijkdom die olie en gas ons niet kunnen geven",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "GOw2 verlaagt brandstofprijzen tot onder prijscap regering",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95346"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-16T15:03:22+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Staatsolie verdedigt vertrouwelijkheid van oliecontracten",
-   "url": "https://www.dbsuriname.com/2026/12/16/staatsolie-verdedigt-vertrouwelijkheid-van-oliecontracten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-16T14:00:00+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Visumvrijheid: diplomatieke slib of olie-gladde dans?",
-   "url": "https://www.dbsuriname.com/2026/12/16/visumvrijheid-diplomatieke-slib-of-olie-gladde-dans/"
   }
  ],
- "fetched_at": "2026-12-25T08:56:30+00:00",
+ "fetched_at": "2026-12-25T16:31:05+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-25T11:16:39+00:00",
+   "source": "Suriname Herald",
+   "title": "Miljoenencontracten in Guyanese oliesector binnen bereik Surinaamse bedrijven",
+   "url": "https://www.srherald.com/suriname/2026/12/25/miljoenencontracten-in-guyanese-oliesector-binnen-bereik-surinaamse-bedrijven/"
+  },
   {
    "econ": false,
    "published": "2026-12-25T03:59:00+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Suriname zal circa 60 procent van olie- en gasopbrengsten ontvangen",
    "url": "https://dwtonline.com/suriname-zal-circa-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T18:13:00+00:00",
-   "source": "Starnieuws",
-   "title": "VSB: Zonder financiering dreigen lokale bedrijven olie- en gaskansen mis te lopen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95174"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-25T08:56:28+00:00",
+   "fetched_at": "2026-12-25T16:30:59+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2026-12-25T08:56:26+00:00",
+   "count": 13,
+   "fetched_at": "2026-12-25T16:30:53+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-25T08:56:28+00:00",
+   "fetched_at": "2026-12-25T16:30:58+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-25T08:56:29+00:00",
+   "fetched_at": "2026-12-25T16:30:59+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-25T08:56:28+00:00",
+   "fetched_at": "2026-12-25T16:30:58+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-25T08:56:30+00:00",
+   "fetched_at": "2026-12-25T16:31:05+00:00",
    "ok": true
   }
  }
