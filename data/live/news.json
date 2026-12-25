@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-25T19:00:07+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Hoger beroep in zaak EBS-directeur Tweede Kerstdag bij Hof",
+   "url": "https://www.dbsuriname.com/2026/12/25/hoger-beroep-in-zaak-ebs-directeur-tweede-kerstdag-bij-hof/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-25T17:20:28+00:00",
+   "source": "Suriname Herald",
+   "title": "Bisschop Choennie: olie-inkomsten mogen niet alleen een kleine groep rijk maken",
+   "url": "https://www.srherald.com/suriname/2026/12/25/bisschop-choennie-olie-inkomsten-mogen-niet-alleen-een-kleine-groep-rijk-maken/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-25T11:16:39+00:00",
    "source": "Suriname Herald",
    "title": "Miljoenencontracten in Guyanese oliesector binnen bereik Surinaamse bedrijven",
@@ -405,24 +419,17 @@
    "source": "Suriname Herald",
    "title": "Mathoera wil wettelijke bescherming van pensioenen tegen inflatie en devaluatie",
    "url": "https://www.srherald.com/suriname/2026/12/16/mathoera-wil-wettelijke-bescherming-van-pensioenen-tegen-inflatie-en-devaluatie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-16T19:09:49+00:00",
-   "source": "Suriname Herald",
-   "title": "Dasai wil Algemeen Pensioenfonds onder toezicht van Centrale Bank brengen",
-   "url": "https://www.srherald.com/suriname/2026/12/16/dasai-wil-algemeen-pensioenfonds-onder-toezicht-van-centrale-bank-brengen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-16T15:16:00+00:00",
-   "source": "Starnieuws",
-   "title": "GOw2 verlaagt brandstofprijzen tot onder prijscap regering",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95346"
   }
  ],
- "fetched_at": "2026-12-25T16:31:05+00:00",
+ "fetched_at": "2026-12-25T21:35:38+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-25T17:20:28+00:00",
+   "source": "Suriname Herald",
+   "title": "Bisschop Choennie: olie-inkomsten mogen niet alleen een kleine groep rijk maken",
+   "url": "https://www.srherald.com/suriname/2026/12/25/bisschop-choennie-olie-inkomsten-mogen-niet-alleen-een-kleine-groep-rijk-maken/"
+  },
   {
    "econ": false,
    "published": "2026-12-25T11:16:39+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "Pawiroredjo: openbaarmaking oliecontracten kan Suriname duur komen te staan",
    "url": "https://www.srherald.com/suriname/2026/12/07/pawiroredjo-openbaarmaking-oliecontracten-kan-suriname-duur-komen-te-staan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-06T19:04:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Suriname zal circa 60 procent van olie- en gasopbrengsten ontvangen",
-   "url": "https://dwtonline.com/suriname-zal-circa-60-procent-van-olie-en-gasopbrengsten-ontvangen/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-25T16:30:59+00:00",
+   "fetched_at": "2026-12-25T21:35:36+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-12-25T16:30:53+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-25T21:35:35+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-25T16:30:58+00:00",
+   "fetched_at": "2026-12-25T21:35:36+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-25T16:30:59+00:00",
+   "fetched_at": "2026-12-25T21:35:37+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-25T16:30:58+00:00",
+   "fetched_at": "2026-12-25T21:35:36+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-25T16:31:05+00:00",
+   "fetched_at": "2026-12-25T21:35:38+00:00",
    "ok": true
   }
  }
