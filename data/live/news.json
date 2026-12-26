@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-26T19:58:24+00:00",
+   "source": "de Ware Tijd",
+   "title": "Eén lichaam geborgen na ‘aardverschuiving’ bij goudnederzetting 21 Bergi",
+   "url": "https://dwtonline.com/een-lichaam-geborgen-na-aardverschuiving-bij-goudnederzetting-21-bergi/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T19:44:43+00:00",
+   "source": "Suriname Herald",
+   "title": "Bergstorting in Matawai-gebied eist leven van goudzoeker",
+   "url": "https://www.srherald.com/suriname/2026/12/26/bergstorting-in-matawai-gebied-eist-leven-van-goudzoeker/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-26T18:07:04+00:00",
    "source": "Dagblad Suriname",
    "title": "Ondernemer beroofd tijdens verkoopafspraak",
@@ -405,23 +419,9 @@
    "source": "de Ware Tijd",
    "title": "Staatsolie kenmerkt zich door vertrouwen in eigen kunnen",
    "url": "https://dwtonline.com/staatsolie-kenmerkt-zich-door-vertrouwen-in-eigen-kunnen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-18T00:52:05+00:00",
-   "source": "Suriname Herald",
-   "title": "Asabina betwijfelt of Centrale Bank extra toezichtstaken aankan",
-   "url": "https://www.srherald.com/suriname/2026/12/17/asabina-betwijfelt-of-centrale-bank-extra-toezichtstaken-aankan/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-18T00:15:40+00:00",
-   "source": "Dagblad Suriname",
-   "title": "EBS-baas Brunswijk licht verdeling van taken rond stroomtarieven toe",
-   "url": "https://www.dbsuriname.com/2026/12/17/ebs-baas-brunswijk-licht-verdeling-van-taken-rond-stroomtarieven-toe/"
   }
  ],
- "fetched_at": "2026-12-26T19:41:33+00:00",
+ "fetched_at": "2026-12-26T23:37:57+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-26T19:41:31+00:00",
+   "fetched_at": "2026-12-26T23:37:56+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-26T19:41:29+00:00",
+   "fetched_at": "2026-12-26T23:37:54+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-26T19:41:31+00:00",
+   "fetched_at": "2026-12-26T23:37:55+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-26T19:41:32+00:00",
+   "fetched_at": "2026-12-26T23:37:56+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-26T19:41:31+00:00",
+   "fetched_at": "2026-12-26T23:37:55+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-26T19:41:33+00:00",
+   "fetched_at": "2026-12-26T23:37:57+00:00",
    "ok": true
   }
  }
