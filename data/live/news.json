@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-26T05:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Monseigneur Karel Choennie: ‘Onze rijkdom ligt niet in de olie, maar in de mens’",
+   "url": "https://dwtonline.com/monseigneur-karel-choennie-onze-rijkdom-ligt-niet-in-de-olie-maar-in-de-mens/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T03:01:23+00:00",
+   "source": "Suriname Herald",
+   "title": "Van der San: overhaast ontslag Leo Brunswijk kan EBS duur komen te staan",
+   "url": "https://www.srherald.com/suriname/2026/12/26/van-der-san-overhaast-ontslag-leo-brunswijk-kan-ebs-duur-komen-te-staan/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-25T19:00:07+00:00",
    "source": "Dagblad Suriname",
    "title": "Hoger beroep in zaak EBS-directeur Tweede Kerstdag bij Hof",
@@ -405,24 +419,17 @@
    "source": "Dagblad Suriname",
    "title": "Trump en Xi bespreken handelsbestand op slotdag G20 in Miami",
    "url": "https://www.dbsuriname.com/2026/12/16/trump-en-xi-bespreken-handelsbestand-op-slotdag-g20-in-miami/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-17T01:23:53+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Kris met ivoor en goud in museumcollectie Singapore",
-   "url": "https://www.dbsuriname.com/2026/12/16/kris-met-ivoor-en-goud-in-museumcollectie-singapore/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-16T20:00:02+00:00",
-   "source": "Suriname Herald",
-   "title": "Mathoera wil wettelijke bescherming van pensioenen tegen inflatie en devaluatie",
-   "url": "https://www.srherald.com/suriname/2026/12/16/mathoera-wil-wettelijke-bescherming-van-pensioenen-tegen-inflatie-en-devaluatie/"
   }
  ],
- "fetched_at": "2026-12-26T01:46:00+00:00",
+ "fetched_at": "2026-12-26T08:34:37+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-26T05:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Monseigneur Karel Choennie: ‘Onze rijkdom ligt niet in de olie, maar in de mens’",
+   "url": "https://dwtonline.com/monseigneur-karel-choennie-onze-rijkdom-ligt-niet-in-de-olie-maar-in-de-mens/"
+  },
   {
    "econ": false,
    "published": "2026-12-25T17:20:28+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
    "url": "https://dwtonline.com/brunings-roept-lokale-bedrijven-op-contact-te-zoeken-met-oliemaatschappijen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T09:22:18+00:00",
-   "source": "Suriname Herald",
-   "title": "Pawiroredjo: openbaarmaking oliecontracten kan Suriname duur komen te staan",
-   "url": "https://www.srherald.com/suriname/2026/12/07/pawiroredjo-openbaarmaking-oliecontracten-kan-suriname-duur-komen-te-staan/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-26T01:45:59+00:00",
+   "fetched_at": "2026-12-26T08:34:34+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 14,
-   "fetched_at": "2026-12-26T01:45:56+00:00",
+   "fetched_at": "2026-12-26T08:34:32+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-26T01:45:58+00:00",
+   "fetched_at": "2026-12-26T08:34:34+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-26T01:45:59+00:00",
+   "fetched_at": "2026-12-26T08:34:35+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-26T01:45:58+00:00",
+   "fetched_at": "2026-12-26T08:34:34+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-26T01:46:00+00:00",
+   "fetched_at": "2026-12-26T08:34:37+00:00",
    "ok": true
   }
  }
