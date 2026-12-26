@@ -2,6 +2,48 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-26T18:07:04+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Ondernemer beroofd tijdens verkoopafspraak",
+   "url": "https://www.dbsuriname.com/2026/12/26/ondernemer-beroofd-tijdens-verkoopafspraak/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T17:55:50+00:00",
+   "source": "Dagblad Suriname",
+   "title": "EBS-directeur Brunswijk weer een vrij man na uitspraak Hof",
+   "url": "https://www.dbsuriname.com/2026/12/26/ebs-directeur-brunswijk-weer-een-vrij-man-na-uitspraak-hof/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T17:49:05+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Suriname zoekt samenwerking met China om landbouwproductie te verhogen",
+   "url": "https://www.dbsuriname.com/2026/12/26/suriname-zoekt-samenwerking-met-china-om-landbouwproductie-te-verhogen/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T17:44:56+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Mogelijk meerdere goudzoekers door grondafkalving bevolven te Moeroekreek Hilltop",
+   "url": "https://www.dbsuriname.com/2026/12/26/mogelijk-meerdere-goudzoekers-door-grondafkalving-bevolven-te-moeroekreek-hilltop/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T17:23:58+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Werkt de verplichte dollarverkoop goudsmokkel in de hand?",
+   "url": "https://www.dbsuriname.com/2026/12/26/werkt-de-verplichte-dollarverkoop-goudsmokkel-in-de-hand/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-26T15:36:01+00:00",
+   "source": "Suriname Herald",
+   "title": "Breaking: Hof stelt Leo Brunswijk in vrijheid; EBS-directeur mag naar huis",
+   "url": "https://www.srherald.com/suriname/2026/12/26/breaking-hof-stelt-leo-brunswijk-in-vrijheid-ebs-directeur-mag-naar-huis/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-26T13:48:08+00:00",
    "source": "Suriname Herald",
    "title": "Rosebel verleent bijstand na instorting Moeroekreek; mogelijk meerdere goudzoekers bedolven",
@@ -377,51 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "EBS-baas Brunswijk licht verdeling van taken rond stroomtarieven toe",
    "url": "https://www.dbsuriname.com/2026/12/17/ebs-baas-brunswijk-licht-verdeling-van-taken-rond-stroomtarieven-toe/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-17T22:36:15+00:00",
-   "source": "Suriname Herald",
-   "title": "Jogi verdedigt VHP-beleid en wijst op economische herstelmaatregelen onder vorige regering",
-   "url": "https://www.srherald.com/suriname/2026/12/17/jogi-verdedigt-vhp-beleid-en-wijst-op-economische-herstelmaatregelen-onder-vorige-regering/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-17T20:22:41+00:00",
-   "source": "Suriname Herald",
-   "title": "Bromfietser overleden na harde botsing tegen EBS-mast in Nickerie",
-   "url": "https://www.srherald.com/suriname/2026/12/17/bromfietser-overleden-na-harde-botsing-tegen-ebs-mast-in-nickerie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-17T20:01:58+00:00",
-   "source": "Suriname Herald",
-   "title": "Beveiligers goudconcessie Brokopondo opgepakt met illegale M16-vuurwapens",
-   "url": "https://www.srherald.com/suriname/2026/12/17/beveiligers-goudconcessie-brokopondo-opgepakt-met-illegale-m16-vuurwapens/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-17T17:02:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "BESCHOUWING — Overheidsapparaat blijft kraken ondanks vele miljoenen voor ‘versterking’",
-   "url": "https://dwtonline.com/beschouwing-overheidsapparaat-blijft-kraken-ondanks-vele-miljoenen-voor-versterking/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-17T16:51:28+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Drie verdachten opgepakt na vondst automatische vuurwapens op goudconcessie",
-   "url": "https://www.dbsuriname.com/2026/12/17/drie-verdachten-opgepakt-na-vondst-automatische-vuurwapens-op-goudconcessie/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-17T16:35:41+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Suribet ondernemer klemgereden en beroofd van dagopbrengst",
-   "url": "https://www.dbsuriname.com/2026/12/17/suribet-ondernemer-klemgereden-en-beroofd-van-dagopbrengst/"
   }
  ],
- "fetched_at": "2026-12-26T15:16:01+00:00",
+ "fetched_at": "2026-12-26T19:41:33+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-26T15:16:00+00:00",
+   "fetched_at": "2026-12-26T19:41:31+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-26T15:15:57+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-26T19:41:29+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-26T15:15:59+00:00",
+   "fetched_at": "2026-12-26T19:41:31+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-26T15:16:00+00:00",
+   "fetched_at": "2026-12-26T19:41:32+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-26T15:15:59+00:00",
+   "fetched_at": "2026-12-26T19:41:31+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-26T15:16:01+00:00",
+   "fetched_at": "2026-12-26T19:41:33+00:00",
    "ok": true
   }
  }
