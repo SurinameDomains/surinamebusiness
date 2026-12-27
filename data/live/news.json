@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-27T09:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Verwevenheid informele, criminele en formele economie: Waarom regeringen de plank misslaan",
+   "url": "https://dwtonline.com/verwevenheid-informele-criminele-en-formele-economie-waarom-regeringen-de-plank-misslaan/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-27T05:46:00+00:00",
+   "source": "Starnieuws",
+   "title": "Dominicaanse Republiek onderschept brandstof voor Cuba",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95513"
+  },
+  {
+   "econ": false,
    "published": "2026-12-27T00:10:38+00:00",
    "source": "Dagblad Suriname",
    "title": "17-jarige goudzoeker omgekomen door zandafkalving te 21 Bergi",
@@ -405,23 +419,9 @@
    "source": "de Ware Tijd",
    "title": "De prijs van vooruitgang",
    "url": "https://dwtonline.com/de-prijs-van-vooruitgang/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-18T15:02:31+00:00",
-   "source": "Suriname Herald",
-   "title": "Zorg bejaardentehuis Lunor onder druk door uitblijven salarissen personeel",
-   "url": "https://www.srherald.com/suriname/2026/12/18/zorg-bejaardentehuis-lunor-onder-druk-door-uitblijven-salarissen-personeel/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-18T11:15:23+00:00",
-   "source": "Suriname Herald",
-   "title": "Brunings bereid parlement vertrouwelijk inzage te geven in contracten Petronas en TotalEnergies",
-   "url": "https://www.srherald.com/suriname/2026/12/18/brunings-bereid-parlement-vertrouwelijk-inzage-te-geven-in-contracten-petronas-en-totalenergies/"
   }
  ],
- "fetched_at": "2026-12-27T05:34:00+00:00",
+ "fetched_at": "2026-12-27T12:04:46+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-27T05:33:59+00:00",
+   "fetched_at": "2026-12-27T12:04:45+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-27T05:33:57+00:00",
+   "fetched_at": "2026-12-27T12:04:43+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-27T05:33:58+00:00",
+   "fetched_at": "2026-12-27T12:04:44+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-27T05:33:59+00:00",
+   "fetched_at": "2026-12-27T12:04:45+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-27T05:33:58+00:00",
+   "fetched_at": "2026-12-27T12:04:44+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-27T05:34:00+00:00",
+   "fetched_at": "2026-12-27T12:04:46+00:00",
    "ok": true
   }
  }
