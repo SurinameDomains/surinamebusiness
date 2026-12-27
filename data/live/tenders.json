@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:37:38+00:00",
+ "fetched_at": "2026-12-27T05:33:42+00:00",
  "items": [
   {
    "buyer": "Ministerie van Landbouw, Veeteelt en Visserij",
@@ -386,39 +386,29 @@
    "source": "gov.sr",
    "title": "Het bestraten van de Waterloostraat in het district Nickerie",
    "url": "https://gov.sr/aanbestedingen/het-bestraten-van-de-waterloostraat-in-het-district-nickerie/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-163240",
-   "lang": "nl",
-   "published": "2026-10-12",
-   "source": "gov.sr",
-   "title": "Het vervangen, verfraaien en bedrijfsklaar opleveren van een tweetal VRI’s voor de afdeling Verkeersmonitoring en Digitale Techniek van het Directoraat Veiligheid en Mobiliteit",
-   "url": "https://gov.sr/aanbestedingen/het-vervangen-verfraaien-en-bedrijfsklaar-opleveren-van-een-tweetal-vris-voor-de-afdeling-verkeersmonitoring-en-digitale-techniek-van-het-directoraat-veiligheid-en-mobiliteit-2/"
   }
  ],
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-26T23:37:38+00:00",
+   "fetched_at": "2026-12-27T05:33:42+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-26T23:37:38+00:00",
+   "failed_at": "2026-12-27T05:33:42+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-26T23:37:38+00:00",
+   "fetched_at": "2026-12-27T05:33:42+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-26T23:37:37+00:00",
+   "fetched_at": "2026-12-27T05:33:41+00:00",
    "ok": true
   }
  }
