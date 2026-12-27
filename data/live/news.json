@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-27T16:23:25+00:00",
+   "source": "Suriname Herald",
+   "title": "Oud-minister Guyana keert zich tegen koers president Ali inzake Cuba",
+   "url": "https://www.srherald.com/buitenland/2026/12/27/oud-minister-guyana-keert-zich-tegen-koers-president-ali-inzake-cuba/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-27T14:28:00+00:00",
+   "source": "Starnieuws",
+   "title": "17-jarige goudzoeker dood onder zand vandaan gehaald in Bergi 21",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95519"
+  },
+  {
+   "econ": false,
    "published": "2026-12-27T09:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Verwevenheid informele, criminele en formele economie: Waarom regeringen de plank misslaan",
@@ -405,23 +419,9 @@
    "source": "Suriname Herald",
    "title": "Nieuwe bestuurlijke structuur maakt werk Staatsolie iets ingewikkelder",
    "url": "https://www.srherald.com/suriname/2026/12/19/nieuwe-bestuurlijke-structuur-maakt-werk-staatsolie-iets-ingewikkelder/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-19T00:23:04+00:00",
-   "source": "Suriname Herald",
-   "title": "Toerismepolitie krijgt positieve reacties van bedrijfsleven",
-   "url": "https://www.srherald.com/suriname/2026/12/18/toerismepolitie-krijgt-positieve-reacties-van-bedrijfsleven/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-18T17:00:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "De prijs van vooruitgang",
-   "url": "https://dwtonline.com/de-prijs-van-vooruitgang/"
   }
  ],
- "fetched_at": "2026-12-27T12:04:46+00:00",
+ "fetched_at": "2026-12-27T18:00:33+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-27T12:04:45+00:00",
+   "fetched_at": "2026-12-27T18:00:32+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-27T12:04:43+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-27T18:00:30+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-27T12:04:44+00:00",
+   "fetched_at": "2026-12-27T18:00:31+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-27T12:04:45+00:00",
+   "fetched_at": "2026-12-27T18:00:32+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-27T12:04:44+00:00",
+   "fetched_at": "2026-12-27T18:00:31+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-27T12:04:46+00:00",
+   "fetched_at": "2026-12-27T18:00:33+00:00",
    "ok": true
   }
  }
