@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-27T20:01:32+00:00",
+   "source": "Suriname Herald",
+   "title": "Triplexplaten vallen van vrachtwagen en beschadigen EBS-mast in Para",
+   "url": "https://www.srherald.com/suriname/2026/12/27/triplexplaten-vallen-van-vrachtwagen-en-beschadigen-ebs-mast-in-para/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-27T19:26:00+00:00",
+   "source": "Starnieuws",
+   "title": "VSB wil in 2027 concrete verbeteringen voor Surinaamse ondernemers",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95498"
+  },
+  {
+   "econ": false,
    "published": "2026-12-27T16:23:25+00:00",
    "source": "Suriname Herald",
    "title": "Oud-minister Guyana keert zich tegen koers president Ali inzake Cuba",
@@ -405,23 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "Nobelprijswinnaar Hinton waarschuwt voor cyberaanvallen op banken",
    "url": "https://www.dbsuriname.com/2026/12/19/nobelprijswinnaar-hinton-waarschuwt-voor-cyberaanvallen-op-banken/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-19T06:00:57+00:00",
-   "source": "Suriname Herald",
-   "title": "IMF maakt US$ 755 miljoen vrij voor Congo, ebola-uitbraak eist ruim 6700 levens",
-   "url": "https://www.srherald.com/buitenland/2026/12/19/imf-maakt-us-755-miljoen-vrij-voor-congo-ebola-uitbraak-eist-ruim-6700-levens/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-19T04:46:49+00:00",
-   "source": "Suriname Herald",
-   "title": "Nieuwe bestuurlijke structuur maakt werk Staatsolie iets ingewikkelder",
-   "url": "https://www.srherald.com/suriname/2026/12/19/nieuwe-bestuurlijke-structuur-maakt-werk-staatsolie-iets-ingewikkelder/"
   }
  ],
- "fetched_at": "2026-12-27T18:00:33+00:00",
+ "fetched_at": "2026-12-27T22:09:37+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,33 +707,37 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-27T18:00:32+00:00",
+   "fetched_at": "2026-12-27T22:09:36+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 14,
-   "fetched_at": "2026-12-27T18:00:30+00:00",
+   "fetched_at": "2026-12-27T22:09:35+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-27T18:00:31+00:00",
+   "fetched_at": "2026-12-27T22:09:35+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-27T18:00:32+00:00",
+   "fetched_at": "2026-12-27T22:09:36+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
+   "error": "HTTP Error 500: Internal Server Error",
+   "failed_at": "2026-12-27T22:09:35+00:00",
    "fetched_at": "2026-12-27T18:00:31+00:00",
-   "ok": true
+   "ok": false
   },
   "de Ware Tijd economie": {
    "count": 10,
+   "error": "HTTP Error 500: Internal Server Error",
+   "failed_at": "2026-12-27T22:09:37+00:00",
    "fetched_at": "2026-12-27T18:00:33+00:00",
-   "ok": true
+   "ok": false
   }
  }
 }
