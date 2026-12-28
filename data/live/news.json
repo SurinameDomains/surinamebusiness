@@ -2,6 +2,27 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-28T19:19:05+00:00",
+   "source": "Suriname Herald",
+   "title": "Man met schotwonden dood aangetroffen in goudzoekersdorp Antonio do Brinco",
+   "url": "https://www.srherald.com/suriname/2026/12/28/man-met-schotwonden-dood-aangetroffen-in-goudzoekersdorp-antonio-do-brinco/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-28T18:26:15+00:00",
+   "source": "Suriname Herald",
+   "title": "Jongeman omgekomen bij brand in Albina; twee handelszaken verwoest",
+   "url": "https://www.srherald.com/suriname/2026/12/28/jongeman-omgekomen-bij-brand-in-albina-twee-handelszaken-verwoest/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-28T15:46:59+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Trinidad en Tobago verdedigt eigen koers in Cubacrisis",
+   "url": "https://www.dbsuriname.com/2026/12/28/trinidad-en-tobago-verdedigt-eigen-koers-in-cubacrisis/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-28T05:02:00+00:00",
    "source": "de Ware Tijd",
    "title": "Verongelukte goudzoeker amper 17 jaar oud",
@@ -398,30 +419,9 @@
    "source": "Starnieuws",
    "title": "President wil één centrale zorgfinancier; olie-inkomsten ook naar gezondheidszorg",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95407"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-20T03:02:00+00:00",
-   "source": "Starnieuws",
-   "title": "Centrale Bank wettelijk verplicht verzekeringssector te consulteren over richtlijnen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95403"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-19T22:15:41+00:00",
-   "source": "Suriname Herald",
-   "title": "Werknemers Milieubeheer zitten vlak voor pensioen nog in laagste loonschaal",
-   "url": "https://www.srherald.com/suriname/2026/12/19/werknemers-milieubeheer-zitten-vlak-voor-pensioen-nog-in-laagste-loonschaal/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-19T11:17:32+00:00",
-   "source": "Suriname Herald",
-   "title": "Taxholiday voor Petronas vereist volgens Shyamnarain afzonderlijke wet",
-   "url": "https://www.srherald.com/suriname/2026/12/19/taxholiday-voor-petronas-vereist-volgens-shyamnarain-afzonderlijke-wet/"
   }
  ],
- "fetched_at": "2026-12-28T10:21:09+00:00",
+ "fetched_at": "2026-12-28T21:07:20+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-28T10:21:08+00:00",
+   "fetched_at": "2026-12-28T21:07:19+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-28T10:21:06+00:00",
+   "count": 17,
+   "fetched_at": "2026-12-28T21:07:17+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-28T10:21:07+00:00",
+   "fetched_at": "2026-12-28T21:07:18+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-28T10:21:08+00:00",
+   "fetched_at": "2026-12-28T21:07:19+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-28T10:21:07+00:00",
+   "fetched_at": "2026-12-28T21:07:18+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-28T10:21:09+00:00",
+   "fetched_at": "2026-12-28T21:07:20+00:00",
    "ok": true
   }
  }
