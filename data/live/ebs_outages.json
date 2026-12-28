@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-12-28T02:22:51+00:00",
+ "fetched_at": "2026-12-28T10:21:16+00:00",
  "notices": [
-  {
-   "date": "2026-12-24",
-   "kind": "planned",
-   "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=02edc809d2184ba8ba3969b5d29f5181",
-   "slots": [
-    {
-     "areas": "GEDEELTE SIR WINSTON CHURCHILLWEG TUSSEN MANJADAM EN LA VIGILATIA, GEDEELTE LATERIETWEG TUSSEN WALTER READWEG EN GRANMORGOELAAN, GEDEELTE LA VIGILANTIA TUSSEN DS. MARTIN LUTHER KINGWEG EN SIR WINSTON CHURCHILLWEG, NIEUWEWEG, BANANENSTEEG, ZUIDSTRAAT, NOORDSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED.",
-     "date": "2026-12-24",
-     "district": "Para",
-     "from": "08:30",
-     "to": "14:00"
-    }
-   ],
-   "text": "",
-   "title": "Gepland onderhoud donderdag 24 december 2026",
-   "url": "https://nvebs.com/nieuws/1691/gepland-onderhoud-donderdag-24-december-2026"
-  },
   {
    "date": "",
    "kind": "notice",

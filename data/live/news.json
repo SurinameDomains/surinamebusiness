@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-28T05:02:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Verongelukte goudzoeker amper 17 jaar oud",
+   "url": "https://dwtonline.com/verongelukte-goudzoeker-amper-17-jaar-oud/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-27T20:01:32+00:00",
    "source": "Suriname Herald",
    "title": "Triplexplaten vallen van vrachtwagen en beschadigen EBS-mast in Para",
@@ -29,7 +36,7 @@
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95519"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-27T09:00:00+00:00",
    "source": "de Ware Tijd",
    "title": "Verwevenheid informele, criminele en formele economie: Waarom regeringen de plank misslaan",
@@ -412,17 +419,17 @@
    "source": "Suriname Herald",
    "title": "Taxholiday voor Petronas vereist volgens Shyamnarain afzonderlijke wet",
    "url": "https://www.srherald.com/suriname/2026/12/19/taxholiday-voor-petronas-vereist-volgens-shyamnarain-afzonderlijke-wet/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-19T08:20:33+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Nobelprijswinnaar Hinton waarschuwt voor cyberaanvallen op banken",
-   "url": "https://www.dbsuriname.com/2026/12/19/nobelprijswinnaar-hinton-waarschuwt-voor-cyberaanvallen-op-banken/"
   }
  ],
- "fetched_at": "2026-12-28T02:22:44+00:00",
+ "fetched_at": "2026-12-28T10:21:09+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-28T09:52:00+00:00",
+   "source": "Starnieuws",
+   "title": "Guyana krijgt te maken met toenemende concurrentie op internationale oliemarkt",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95528"
+  },
   {
    "econ": false,
    "published": "2026-12-26T05:02:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "IDB Invest en Staatsolie-pensioenfonds beogen toetreding als aandeelhouders Finabank",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95212"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T11:02:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Brunings roept lokale bedrijven op contact te zoeken met oliemaatschappijen",
-   "url": "https://dwtonline.com/brunings-roept-lokale-bedrijven-op-contact-te-zoeken-met-oliemaatschappijen/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-28T02:22:42+00:00",
+   "fetched_at": "2026-12-28T10:21:08+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-28T02:22:36+00:00",
+   "fetched_at": "2026-12-28T10:21:06+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-28T02:22:41+00:00",
+   "fetched_at": "2026-12-28T10:21:07+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-28T02:22:42+00:00",
+   "fetched_at": "2026-12-28T10:21:08+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-28T02:22:41+00:00",
+   "fetched_at": "2026-12-28T10:21:07+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-28T02:22:44+00:00",
+   "fetched_at": "2026-12-28T10:21:09+00:00",
    "ok": true
   }
  }
