@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-29T05:57:00+00:00",
+   "source": "Starnieuws",
+   "title": "Wall Street lager, olie en goud verliezen terrein",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95539"
+  },
+  {
+   "econ": false,
    "published": "2026-12-29T03:00:00+00:00",
    "source": "Starnieuws",
    "title": "Meriba claimt rechtmatige overname Gonini Volkspartij; registratie niet te vinden bij KKF",
@@ -412,17 +419,17 @@
    "source": "Starnieuws",
    "title": "CBvS sluit hogere verzekeringspremies door nieuwe toezichtregels niet uit",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95416"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-20T22:38:28+00:00",
-   "source": "Dagblad Suriname",
-   "title": "18-jarige verdacht van betrokkenheid bij beroving bij Rubis Oil-servicestation",
-   "url": "https://www.dbsuriname.com/2026/12/20/18-jarige-verdacht-van-betrokkenheid-bij-beroving-bij-rubis-oil-servicestation/"
   }
  ],
- "fetched_at": "2026-12-29T03:42:33+00:00",
+ "fetched_at": "2026-12-29T12:23:48+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-29T05:57:00+00:00",
+   "source": "Starnieuws",
+   "title": "Wall Street lager, olie en goud verliezen terrein",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95539"
+  },
   {
    "econ": false,
    "published": "2026-12-28T09:52:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Suriname Herald",
    "title": "SVZ kan dankzij Staatsolie zelf kijkonderzoek van de longen uitvoeren",
    "url": "https://www.srherald.com/suriname/2026/12/07/svz-kan-dankzij-staatsolie-zelf-kijkonderzoek-van-de-longen-uitvoeren/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-07T22:28:00+00:00",
-   "source": "Starnieuws",
-   "title": "IDB Invest en Staatsolie-pensioenfonds beogen toetreding als aandeelhouders Finabank",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95212"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-29T03:42:32+00:00",
+   "fetched_at": "2026-12-29T12:23:47+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 16,
-   "fetched_at": "2026-12-29T03:42:30+00:00",
+   "fetched_at": "2026-12-29T12:23:45+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-29T03:42:31+00:00",
+   "fetched_at": "2026-12-29T12:23:46+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-29T03:42:32+00:00",
+   "fetched_at": "2026-12-29T12:23:47+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-29T03:42:31+00:00",
+   "fetched_at": "2026-12-29T12:23:46+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-29T03:42:33+00:00",
+   "fetched_at": "2026-12-29T12:23:48+00:00",
    "ok": true
   }
  }
