@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T21:07:02+00:00",
+ "fetched_at": "2026-12-29T03:42:14+00:00",
  "items": [
   {
    "buyer": "Ministerie van Landbouw, Veeteelt en Visserij",
@@ -102,28 +102,6 @@
    "source": "gov.sr",
    "title": "Het egaliseren en profileren van diverse zandwegen middels een motorgrader in het district Commewijne",
    "url": "https://gov.sr/aanbestedingen/het-egaliseren-en-profileren-van-diverse-zandwegen-middels-een-motorgrader-in-het-district-commewijne/"
-  },
-  {
-   "buyer": "Consolidating Access to Inclusive Quality Education in Suriname",
-   "deadline": "2026-12-28",
-   "id": "idb-39955",
-   "kind": "Consulting Firms",
-   "lang": "en",
-   "published": "2026-12-08",
-   "source": "IDB",
-   "title": "SSRA Data Processing and Analysis Firm",
-   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1967619452-1027"
-  },
-  {
-   "buyer": "Skills for Growth: Improving Education Opportunities and Competitiveness",
-   "deadline": "2026-12-28",
-   "id": "idb-39956",
-   "kind": "Consulting Firms",
-   "lang": "en",
-   "published": "2026-12-08",
-   "source": "IDB",
-   "title": "Supervision Firm for ICT readiness: School Improvement",
-   "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000653-1309149739-67"
   },
   {
    "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
@@ -356,59 +334,29 @@
    "source": "gov.sr",
    "title": "Het verrichten van advies- en supervisiewerkzaamheden op het project: “Het maken van een Houten beschoeiing tbv waterkerende dam te Johanna Margretha aan de rechteroever van de Commewijne rivier in het district Commewijne”",
    "url": "https://gov.sr/aanbestedingen/het-verrichten-van-advies-en-supervisiewerkzaamheden-op-het-project-het-maken-van-een-houten-beschoeiing-tbv-waterkerende-dam-te-johanna-margretha-aan-de-rechteroever-van-de-commewijne-rivier-in-h/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-163336",
-   "lang": "nl",
-   "published": "2026-10-14",
-   "source": "gov.sr",
-   "title": "Het opschonen en waar nodig ophogen van de lekbeteugelingsdam, het opschonen van Surinamkanaal en het onderhouden daarvan over een periode van 2(twee) jaren in het district Nickerie",
-   "url": "https://gov.sr/aanbestedingen/het-opschonen-en-waar-nodig-ophogen-van-de-lekbeteugelingsdam-het-opschonen-van-surinamkanaal-en-het-onderhouden-daarvan-over-een-periode-van-2twee-jaren-in-het-district-nickerie/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-163333",
-   "lang": "nl",
-   "published": "2026-10-14",
-   "source": "gov.sr",
-   "title": "Aanhuur van zwaarmaterieel voor het ontbossen, Transporteren en verwerken van lateriet in de wegstrekking Apoera- Southdrain",
-   "url": "https://gov.sr/aanbestedingen/aanhuur-van-zwaarmaterieel-voor-het-ontbossen-transporteren-en-verwerken-van-lateriet-in-de-wegstrekking-apoera-southdrain/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-163330",
-   "lang": "nl",
-   "published": "2026-10-14",
-   "source": "gov.sr",
-   "title": "Het bestraten van de Waterloostraat in het district Nickerie",
-   "url": "https://gov.sr/aanbestedingen/het-bestraten-van-de-waterloostraat-in-het-district-nickerie/"
   }
  ],
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-28T21:07:02+00:00",
+   "fetched_at": "2026-12-29T03:42:14+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-28T21:07:01+00:00",
+   "failed_at": "2026-12-29T03:42:14+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-28T21:07:02+00:00",
+   "fetched_at": "2026-12-29T03:42:14+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-28T21:07:01+00:00",
+   "fetched_at": "2026-12-29T03:42:13+00:00",
    "ok": true
   }
  }
