@@ -1,8 +1,13 @@
 {
- "checked_at": "2026-12-29T12:24:00+00:00",
- "effective": "2026-12-15",
- "fetched_at": "2026-12-16T02:39:55+00:00",
+ "checked_at": "2026-12-29T20:27:38+00:00",
+ "effective": "2026-12-29",
+ "fetched_at": "2026-12-29T20:27:38+00:00",
  "history": [
+  {
+   "effective": "2026-12-15",
+   "eur": 40.83,
+   "usd": 37.93
+  },
   {
    "effective": "2026-12-01",
    "eur": 41.14,
@@ -34,97 +39,97 @@
    "usd": 37.8
   }
  ],
- "next_expected": "2026-12-29",
- "pdf": "https://www.cbvs.sr/images/content/publicaties/Douanekoersen/2026/UWKOVZ-15122026.pdf",
- "period_end": "2026-12-27",
- "period_start": "2026-12-14",
+ "next_expected": "2027-01-12",
+ "pdf": "https://www.cbvs.sr/images/content/publicaties/Douanekoersen/2026/UWKOVZ-29122026.pdf",
+ "period_end": "2027-01-10",
+ "period_start": "2026-12-28",
  "rates": {
   "AUD": {
-   "sell": 24.67,
+   "sell": 24.65,
    "unit": 1
   },
   "AWG": {
-   "sell": 21.13,
+   "sell": 21.06,
    "unit": 1
   },
   "BBD": {
-   "sell": 18.75,
+   "sell": 18.69,
    "unit": 1
   },
   "BRL": {
-   "sell": 6.6,
+   "sell": 6.68,
    "unit": 1
   },
   "BSD": {
-   "sell": 38.04,
+   "sell": 37.91,
    "unit": 1
   },
   "BZD": {
-   "sell": 19.02,
+   "sell": 18.96,
    "unit": 1
   },
   "CAD": {
-   "sell": 26.38,
+   "sell": 26.42,
    "unit": 1
   },
   "CHF": {
-   "sell": 43.95,
+   "sell": 43.82,
    "unit": 1
   },
   "CNY": {
-   "sell": 5.68,
+   "sell": 5.67,
    "unit": 1
   },
   "DKK": {
-   "sell": 5.47,
+   "sell": 5.42,
    "unit": 1
   },
   "EUR": {
-   "sell": 40.83,
+   "sell": 40.51,
    "unit": 1
   },
   "GBP": {
-   "sell": 48.96,
+   "sell": 48.46,
    "unit": 1
   },
   "GYD": {
-   "sell": 18.07,
+   "sell": 18.02,
    "unit": 100
   },
   "HKD": {
-   "sell": 4.86,
+   "sell": 4.84,
    "unit": 1
   },
   "INR": {
-   "sell": 41.26,
+   "sell": 40.55,
    "unit": 100
   },
   "JPY": {
-   "sell": 2349.78,
+   "sell": 2331.96,
    "unit": 10000
   },
   "NOK": {
-   "sell": 3.8,
+   "sell": 3.81,
    "unit": 1
   },
   "SEK": {
-   "sell": 3.62,
+   "sell": 3.6,
    "unit": 1
   },
   "TTD": {
-   "sell": 5.63,
+   "sell": 5.58,
    "unit": 1
   },
   "USD": {
-   "sell": 37.93,
+   "sell": 37.73,
    "unit": 1
   },
   "XCD": {
-   "sell": 14.09,
+   "sell": 14.04,
    "unit": 1
   },
   "XCG": {
-   "sell": 20.9,
+   "sell": 20.83,
    "unit": 1
   }
  }

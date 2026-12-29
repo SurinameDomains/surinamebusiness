@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-29T16:16:05+00:00",
+   "source": "Suriname Herald",
+   "title": "65 containers vuurwerk geïmporteerd; ondernemers positief over verkoopperiode",
+   "url": "https://www.srherald.com/suriname/2026/12/29/65-containers-vuurwerk-geimporteerd-ondernemers-positief-over-verkoopperiode/"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-29T06:28:28+00:00",
+   "source": "Suriname Herald",
+   "title": "Braziliaanse staatsschuld dreigt in 2031 op te lopen tot ruim 92 procent van bbp",
+   "url": "https://www.srherald.com/economie/2026/12/29/braziliaanse-staatsschuld-dreigt-in-2031-op-te-lopen-tot-ruim-92-procent-van-bbp/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-29T05:57:00+00:00",
    "source": "Starnieuws",
    "title": "Wall Street lager, olie en goud verliezen terrein",
@@ -405,23 +419,9 @@
    "source": "Starnieuws",
    "title": "EBS-directeur Leo Brunswijk aangehouden in zaak bruinhartmasten",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95437"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-21T13:40:32+00:00",
-   "source": "Suriname Herald",
-   "title": "Verouderde infrastructuur remt herstel olieproductie Venezuela",
-   "url": "https://www.srherald.com/economie/2026/12/21/verouderde-infrastructuur-remt-herstel-olieproductie-venezuela/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-21T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "CBvS sluit hogere verzekeringspremies door nieuwe toezichtregels niet uit",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95416"
   }
  ],
- "fetched_at": "2026-12-29T12:23:48+00:00",
+ "fetched_at": "2026-12-29T20:27:30+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-29T12:23:47+00:00",
+   "fetched_at": "2026-12-29T20:27:28+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 16,
-   "fetched_at": "2026-12-29T12:23:45+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-29T20:27:26+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-29T12:23:46+00:00",
+   "fetched_at": "2026-12-29T20:27:28+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-29T12:23:47+00:00",
+   "fetched_at": "2026-12-29T20:27:29+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-29T12:23:46+00:00",
+   "fetched_at": "2026-12-29T20:27:28+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-29T12:23:48+00:00",
+   "fetched_at": "2026-12-29T20:27:30+00:00",
    "ok": true
   }
  }
