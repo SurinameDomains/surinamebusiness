@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-30T03:05:49+00:00",
+   "source": "Suriname Herald",
+   "title": "Pokie dreigt salaris ruim 600 afwezige Sozavo-ambtenaren te blokkeren",
+   "url": "https://www.srherald.com/suriname/2026/12/30/pokie-dreigt-salaris-ruim-600-afwezige-sozavo-ambtenaren-te-blokkeren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T03:00:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Zes nieuwe onderstations voor EBS in stad en districten",
+   "url": "https://dwtonline.com/zes-nieuwe-onderstations-voor-ebs-in-stad-en-districten/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-29T16:16:05+00:00",
    "source": "Suriname Herald",
    "title": "65 containers vuurwerk geïmporteerd; ondernemers positief over verkoopperiode",
@@ -405,24 +419,17 @@
    "source": "Dagblad Suriname",
    "title": "Suniel Shetty benadrukt belang van ondernemerschap",
    "url": "https://www.dbsuriname.com/2026/12/21/suniel-shetty-benadrukt-belang-van-ondernemerschap/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-21T17:11:39+00:00",
-   "source": "Suriname Herald",
-   "title": "EBS-directeur opgeroepen voor verhoor in zaak stroompalen",
-   "url": "https://www.srherald.com/suriname/2026/12/21/ebs-directeur-opgeroepen-voor-verhoor-in-zaak-stroompalen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-21T17:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "EBS-directeur Leo Brunswijk aangehouden in zaak bruinhartmasten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95437"
   }
  ],
- "fetched_at": "2026-12-30T01:35:20+00:00",
+ "fetched_at": "2026-12-30T08:39:39+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-30T06:19:04+00:00",
+   "source": "Suriname Herald",
+   "title": "Guyana nadert Venezuela met olieproductie van één miljoen vaten per dag",
+   "url": "https://www.srherald.com/economie/2026/12/30/guyana-nadert-venezuela-met-olieproductie-van-een-miljoen-vaten-per-dag/"
+  },
   {
    "econ": false,
    "published": "2026-12-29T05:57:00+00:00",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T00:29:09+00:00",
-   "source": "Suriname Herald",
-   "title": "SVZ kan dankzij Staatsolie zelf kijkonderzoek van de longen uitvoeren",
-   "url": "https://www.srherald.com/suriname/2026/12/07/svz-kan-dankzij-staatsolie-zelf-kijkonderzoek-van-de-longen-uitvoeren/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-30T01:35:18+00:00",
+   "fetched_at": "2026-12-30T08:39:37+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 15,
-   "fetched_at": "2026-12-30T01:35:14+00:00",
+   "fetched_at": "2026-12-30T08:39:36+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-30T01:35:15+00:00",
+   "fetched_at": "2026-12-30T08:39:37+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T01:35:19+00:00",
+   "fetched_at": "2026-12-30T08:39:38+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-30T01:35:15+00:00",
+   "fetched_at": "2026-12-30T08:39:37+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T01:35:20+00:00",
+   "fetched_at": "2026-12-30T08:39:39+00:00",
    "ok": true
   }
  }

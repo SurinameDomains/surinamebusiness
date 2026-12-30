@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T01:34:59+00:00",
+ "fetched_at": "2026-12-30T08:39:21+00:00",
  "items": [
   {
    "buyer": "Ministerie van Landbouw, Veeteelt en Visserij",
@@ -324,39 +324,29 @@
    "source": "gov.sr",
    "title": "Het verrichten van advies- en supervisiewerkzaamheden op het project: “Het maken van eeb houten beschoeiing tbv Waterkerende dam te Johanna Margetha aan de recheteroever van de Commewijne rivier in het district Commewijne”",
    "url": "https://gov.sr/aanbestedingen/het-verrichten-van-advies-en-supervisiewerkzaamheden-op-het-project-het-maken-van-eeb-houten-beschoeiing-tbv-waterkerende-dam-te-johanna-margetha-aan-de-recheteroever-van-de-commewijne-rivier-in-h/"
-  },
-  {
-   "buyer": "Ministerie van Openbare Werken & Ruimtelijke Ordening",
-   "deadline": null,
-   "id": "gov-163413",
-   "lang": "nl",
-   "published": "2026-10-15",
-   "source": "gov.sr",
-   "title": "Het verrichten van advies- en supervisiewerkzaamheden op het project: “Het maken van een Houten beschoeiing tbv waterkerende dam te Johanna Margretha aan de rechteroever van de Commewijne rivier in het district Commewijne”",
-   "url": "https://gov.sr/aanbestedingen/het-verrichten-van-advies-en-supervisiewerkzaamheden-op-het-project-het-maken-van-een-houten-beschoeiing-tbv-waterkerende-dam-te-johanna-margretha-aan-de-rechteroever-van-de-commewijne-rivier-in-h/"
   }
  ],
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2026-12-30T01:34:59+00:00",
+   "fetched_at": "2026-12-30T08:39:21+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2026-12-30T01:34:59+00:00",
+   "failed_at": "2026-12-30T08:39:21+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2026-12-30T01:34:59+00:00",
+   "fetched_at": "2026-12-30T08:39:21+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2026-12-30T01:34:59+00:00",
+   "fetched_at": "2026-12-30T08:39:21+00:00",
    "ok": true
   }
  }
