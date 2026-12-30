@@ -2,6 +2,34 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-30T13:56:00+00:00",
+   "source": "Starnieuws",
+   "title": "Verhoogd financieel risico bij delen bankgegevens met AI-agenten",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95560"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T13:35:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Suriname’s “miljardenverhaal”: olie- en gasreus temidden van schulden — wie verkoopt illusies?",
+   "url": "https://www.dbsuriname.com/2026/12/30/surinames-miljardenverhaal-olie-en-gasreus-temidden-van-schulden-wie-verkoopt-illusies/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T13:25:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Het gouden vergif: hoe Suriname zijn eigen rivieren vergiftigt",
+   "url": "https://www.dbsuriname.com/2026/12/30/het-gouden-vergif-hoe-suriname-zijn-eigen-rivieren-vergiftigt/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T11:54:00+00:00",
+   "source": "Starnieuws",
+   "title": "EBS versterkt elektriciteitsnet met zes nieuwe en uitgebreide onderstations",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95559"
+  },
+  {
+   "econ": false,
    "published": "2026-12-30T03:05:49+00:00",
    "source": "Suriname Herald",
    "title": "Pokie dreigt salaris ruim 600 afwezige Sozavo-ambtenaren te blokkeren",
@@ -391,38 +419,31 @@
    "source": "de Ware Tijd",
    "title": "Caricris verhoogt vooruitzicht Finabank van stabiel naar positief",
    "url": "https://dwtonline.com/caricris-verhoogt-vooruitzicht-finabank-van-stabiel-naar-positief/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-22T11:01:37+00:00",
-   "source": "Suriname Herald",
-   "title": "Sapoen wil dat alle Surinamers profiteren van olie- en gasinkomsten",
-   "url": "https://www.srherald.com/suriname/2026/12/22/sapoen-wil-dat-alle-surinamers-profiteren-van-olie-en-gasinkomsten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-22T08:06:00+00:00",
-   "source": "Starnieuws",
-   "title": "CariCRIS handhaaft kredietratings Finabank en verhoogt outlook naar positief",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95427"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-21T21:46:23+00:00",
-   "source": "Dagblad Suriname",
-   "title": "EBS-directeur Leo Brunswijk in verzekering gesteld",
-   "url": "https://www.dbsuriname.com/2026/12/21/ebs-directeur-leo-brunswijk-in-verzekering-gesteld/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-21T17:27:33+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Suniel Shetty benadrukt belang van ondernemerschap",
-   "url": "https://www.dbsuriname.com/2026/12/21/suniel-shetty-benadrukt-belang-van-ondernemerschap/"
   }
  ],
- "fetched_at": "2026-12-30T08:39:39+00:00",
+ "fetched_at": "2026-12-30T16:57:39+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-30T13:40:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Het oliegeld is van het volk, maar wie geeft garanties?",
+   "url": "https://www.dbsuriname.com/2026/12/30/het-oliegeld-is-van-het-volk-maar-wie-geeft-garanties/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T13:35:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Suriname’s “miljardenverhaal”: olie- en gasreus temidden van schulden — wie verkoopt illusies?",
+   "url": "https://www.dbsuriname.com/2026/12/30/surinames-miljardenverhaal-olie-en-gasreus-temidden-van-schulden-wie-verkoopt-illusies/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T13:22:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Wat heeft de kleine man aan de toekomstige olierijkdom?",
+   "url": "https://www.dbsuriname.com/2026/12/30/wat-heeft-de-kleine-man-aan-de-toekomstige-olierijkdom/"
+  },
   {
    "econ": false,
    "published": "2026-12-30T06:19:04+00:00",
@@ -681,58 +702,37 @@
    "source": "Starnieuws",
    "title": "Gas aan land verdient de hoogste prioriteit",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95234"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-08T22:50:45+00:00",
-   "source": "Suriname Herald",
-   "title": "Guyana wil eind 2027 dagelijks 1,4 miljoen vaten olie produceren",
-   "url": "https://www.srherald.com/economie/2026/12/08/guyana-wil-eind-2027-dagelijks-14-miljoen-vaten-olie-produceren/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T20:11:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "De losbandige wereld van 2026 (8/slot): Suriname’s ‘Drill Baby Drill’ gas- en olie-koorts",
-   "url": "https://dwtonline.com/de-losbandige-wereld-van-2026-8-slot-surinames-drill-baby-drill-gas-en-olie-koorts/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-08T09:52:00+00:00",
-   "source": "Starnieuws",
-   "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-30T08:39:37+00:00",
+   "fetched_at": "2026-12-30T16:57:36+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-30T08:39:36+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-30T16:57:33+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-30T08:39:37+00:00",
+   "fetched_at": "2026-12-30T16:57:36+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T08:39:38+00:00",
+   "fetched_at": "2026-12-30T16:57:37+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-30T08:39:37+00:00",
+   "fetched_at": "2026-12-30T16:57:35+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T08:39:39+00:00",
+   "fetched_at": "2026-12-30T16:57:39+00:00",
    "ok": true
   }
  }

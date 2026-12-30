@@ -19,17 +19,17 @@
   {
    "date": "",
    "eur": [
-    39.65,
-    40.51
+    39.7,
+    40.54
    ],
-   "fetched_at": "2026-12-30T08:39:41+00:00",
+   "fetched_at": "2026-12-30T16:57:46+00:00",
    "key": "hakrinbank",
    "live": true,
    "name": "Hakrinbank",
    "url": "https://www.hakrinbank.com/en/private/foreign-exchange/",
    "usd": [
-    37.05,
-    37.79
+    37.0,
+    37.72
    ]
   },
   {
@@ -65,21 +65,21 @@
    ]
   },
   {
-   "date": "Dinsdag 29 december 2026",
+   "date": "Woensdag 30 december 2026",
    "eur": [
-    39.644,
-    40.514
+    39.623,
+    40.541
    ],
-   "fetched_at": "2026-12-30T08:39:42+00:00",
+   "fetched_at": "2026-12-30T16:57:47+00:00",
    "key": "godo",
    "live": true,
    "name": "Godo",
    "url": "https://www.godo.sr/",
    "usd": [
-    37.183,
-    37.786
+    37.178,
+    37.723
    ]
   }
  ],
- "fetched_at": "2026-12-30T08:39:42+00:00"
+ "fetched_at": "2026-12-30T16:57:47+00:00"
 }
