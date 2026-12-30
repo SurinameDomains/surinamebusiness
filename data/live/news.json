@@ -2,6 +2,41 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-30T22:06:57+00:00",
+   "source": "Suriname Herald",
+   "title": "Valutatekort kan ondernemers naar illegale wisselmarkt drijven",
+   "url": "https://www.srherald.com/suriname/2026/12/30/valutatekort-kan-ondernemers-naar-illegale-wisselmarkt-drijven/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T21:44:00+00:00",
+   "source": "Starnieuws",
+   "title": "Rovers maken US$ 20.000 en 400 gram ruw goud buit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95575"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T21:42:00+00:00",
+   "source": "de Ware Tijd",
+   "title": "Grassalco nuanceert uitspraken over terugbetaling lening door SLM",
+   "url": "https://dwtonline.com/grassalco-nuanceert-uitspraken-over-terugbetaling-lening-door-slm/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T18:12:58+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Pokie wil salaris van ruim 600 afwezige ambtenaren blokkeren",
+   "url": "https://www.dbsuriname.com/2026/12/30/pokie-wil-salaris-van-ruim-600-afwezige-ambtenaren-blokkeren/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T18:00:09+00:00",
+   "source": "Suriname Herald",
+   "title": "Olie, veiligheid en geopolitiek: de belangen van Guyana en Trinidad bij Washington",
+   "url": "https://www.srherald.com/buitenland/2026/12/30/olie-veiligheid-en-geopolitiek-de-belangen-van-guyana-en-trinidad-bij-washington/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-30T13:56:00+00:00",
    "source": "Starnieuws",
    "title": "Verhoogd financieel risico bij delen bankgegevens met AI-agenten",
@@ -27,6 +62,13 @@
    "source": "Starnieuws",
    "title": "EBS versterkt elektriciteitsnet met zes nieuwe en uitgebreide onderstations",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95559"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-30T06:19:04+00:00",
+   "source": "Suriname Herald",
+   "title": "Guyana nadert Venezuela met olieproductie van één miljoen vaten per dag",
+   "url": "https://www.srherald.com/economie/2026/12/30/guyana-nadert-venezuela-met-olieproductie-van-een-miljoen-vaten-per-dag/"
   },
   {
    "econ": false,
@@ -377,52 +419,17 @@
    "source": "Dagblad Suriname",
    "title": "Bankoverschrijvingen vanaf maart 2027 binnen vijftien minuten",
    "url": "https://www.dbsuriname.com/2026/12/23/bankoverschrijvingen-vanaf-maart-2027-binnen-vijftien-minuten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-23T13:58:00+00:00",
-   "source": "Starnieuws",
-   "title": "LVV wil landbouwgronden Commewijne beter benutten",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95451"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-22T23:51:12+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Minister Baasaron wil verborgen handelskosten onderzoeken",
-   "url": "https://www.dbsuriname.com/2026/12/22/minister-baasaron-wil-verborgen-handelskosten-onderzoeken/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-22T20:23:20+00:00",
-   "source": "Suriname Herald",
-   "title": "Burgers en ondernemers willen zwaardere straffen voor geweldsdelicten",
-   "url": "https://www.srherald.com/suriname/2026/12/22/burgers-en-ondernemers-willen-zwaardere-straffen-voor-geweldsdelicten/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-22T17:01:27+00:00",
-   "source": "Suriname Herald",
-   "title": "Vergunning geeft cambio geen recht op bankrekening",
-   "url": "https://www.srherald.com/suriname/2026/12/22/vergunning-geeft-cambio-geen-recht-op-bankrekening/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-22T13:00:18+00:00",
-   "source": "Suriname Herald",
-   "title": "Finabank behoudt AA+-kredietrating, vooruitzichten bijgesteld naar positief",
-   "url": "https://www.srherald.com/suriname/2026/12/22/finabank-behoudt-aa-kredietrating-vooruitzichten-bijgesteld-naar-positief/"
-  },
-  {
-   "econ": true,
-   "published": "2026-12-22T11:03:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Caricris verhoogt vooruitzicht Finabank van stabiel naar positief",
-   "url": "https://dwtonline.com/caricris-verhoogt-vooruitzicht-finabank-van-stabiel-naar-positief/"
   }
  ],
- "fetched_at": "2026-12-30T16:57:39+00:00",
+ "fetched_at": "2026-12-30T22:45:28+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-30T18:00:09+00:00",
+   "source": "Suriname Herald",
+   "title": "Olie, veiligheid en geopolitiek: de belangen van Guyana en Trinidad bij Washington",
+   "url": "https://www.srherald.com/buitenland/2026/12/30/olie-veiligheid-en-geopolitiek-de-belangen-van-guyana-en-trinidad-bij-washington/"
+  },
   {
    "econ": false,
    "published": "2026-12-30T13:40:00+00:00",
@@ -445,7 +452,7 @@
    "url": "https://www.dbsuriname.com/2026/12/30/wat-heeft-de-kleine-man-aan-de-toekomstige-olierijkdom/"
   },
   {
-   "econ": false,
+   "econ": true,
    "published": "2026-12-30T06:19:04+00:00",
    "source": "Suriname Herald",
    "title": "Guyana nadert Venezuela met olieproductie van één miljoen vaten per dag",
@@ -695,44 +702,37 @@
    "source": "Starnieuws",
    "title": "Local Content Wet moet bedrijven meer economische kansen bieden",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95237"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T11:31:00+00:00",
-   "source": "Starnieuws",
-   "title": "Gas aan land verdient de hoogste prioriteit",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95234"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-30T16:57:36+00:00",
+   "fetched_at": "2026-12-30T22:45:27+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-30T16:57:33+00:00",
+   "count": 13,
+   "fetched_at": "2026-12-30T22:45:25+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-30T16:57:36+00:00",
+   "fetched_at": "2026-12-30T22:45:27+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T16:57:37+00:00",
+   "fetched_at": "2026-12-30T22:45:27+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-30T16:57:35+00:00",
+   "fetched_at": "2026-12-30T22:45:27+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T16:57:39+00:00",
+   "fetched_at": "2026-12-30T22:45:28+00:00",
    "ok": true
   }
  }
