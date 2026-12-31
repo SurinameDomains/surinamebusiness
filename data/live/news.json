@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-30T23:40:50+00:00",
+   "source": "Dagblad Suriname",
+   "title": "EBS kan stroom tijdens onderhoud omleiden dankzij zes nieuwe onderstations",
+   "url": "https://www.dbsuriname.com/2026/12/30/ebs-kan-stroom-tijdens-onderhoud-omleiden-dankzij-zes-nieuwe-onderstations/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-30T23:33:41+00:00",
+   "source": "Suriname Herald",
+   "title": "Staatsolie verwacht US$ 520 miljoen af te dragen aan staatskas",
+   "url": "https://www.srherald.com/suriname/2026/12/30/staatsolie-verwacht-us-520-miljoen-af-te-dragen-aan-staatskas/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-30T22:06:57+00:00",
    "source": "Suriname Herald",
    "title": "Valutatekort kan ondernemers naar illegale wisselmarkt drijven",
@@ -405,24 +419,17 @@
    "source": "Starnieuws",
    "title": "DNA wil scherper financieel toezicht zonder ondernemerschap te belemmeren",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95454"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-23T14:11:30+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Landvreugd ontkent betrokkenheid bij aanhouding EBS-directeur Leo Brunswijk",
-   "url": "https://www.dbsuriname.com/2026/12/23/landvreugd-ontkent-betrokkenheid-bij-aanhouding-ebs-directeur-leo-brunswijk/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-23T14:02:43+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Bankoverschrijvingen vanaf maart 2027 binnen vijftien minuten",
-   "url": "https://www.dbsuriname.com/2026/12/23/bankoverschrijvingen-vanaf-maart-2027-binnen-vijftien-minuten/"
   }
  ],
- "fetched_at": "2026-12-30T22:45:28+00:00",
+ "fetched_at": "2026-12-31T03:40:13+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-30T23:33:41+00:00",
+   "source": "Suriname Herald",
+   "title": "Staatsolie verwacht US$ 520 miljoen af te dragen aan staatskas",
+   "url": "https://www.srherald.com/suriname/2026/12/30/staatsolie-verwacht-us-520-miljoen-af-te-dragen-aan-staatskas/"
+  },
   {
    "econ": false,
    "published": "2026-12-30T18:00:09+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Aanbieding Local Content-wet markeert nieuwe voorbereidingsfase",
    "url": "https://dwtonline.com/aanbieding-local-content-wet-markeert-nieuwe-voorbereidingsfase/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-09T17:16:00+00:00",
-   "source": "Starnieuws",
-   "title": "Local Content Wet moet bedrijven meer economische kansen bieden",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95237"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-30T22:45:27+00:00",
+   "fetched_at": "2026-12-31T03:40:11+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 13,
-   "fetched_at": "2026-12-30T22:45:25+00:00",
+   "fetched_at": "2026-12-31T03:40:09+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-30T22:45:27+00:00",
+   "fetched_at": "2026-12-31T03:40:10+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T22:45:27+00:00",
+   "fetched_at": "2026-12-31T03:40:12+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-30T22:45:27+00:00",
+   "fetched_at": "2026-12-31T03:40:10+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-30T22:45:28+00:00",
+   "fetched_at": "2026-12-31T03:40:13+00:00",
    "ok": true
   }
  }
