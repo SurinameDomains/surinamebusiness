@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-31T04:42:00+00:00",
+   "source": "Starnieuws",
+   "title": "Staatsolie raamt staatsafdracht op US$ 520 miljoen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95565"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-31T04:29:19+00:00",
+   "source": "Suriname Herald",
+   "title": "Export visfilets zakt met bijna twee derde",
+   "url": "https://www.srherald.com/suriname/2026/12/31/export-visfilets-zakt-met-bijna-twee-derde/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-30T23:40:50+00:00",
    "source": "Dagblad Suriname",
    "title": "EBS kan stroom tijdens onderhoud omleiden dankzij zes nieuwe onderstations",
@@ -405,24 +419,17 @@
    "source": "Suriname Herald",
    "title": "EBS-vakbond verzet zich niet tegen aanhouding Leo Brunswijk",
    "url": "https://www.srherald.com/suriname/2026/12/23/ebs-vakbond-verzet-zich-niet-tegen-aanhouding-leo-brunswijk/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-23T19:33:39+00:00",
-   "source": "Suriname Herald",
-   "title": "Landvreugd: geen invloed op aanhouding EBS-directeur Leo Brunswijk",
-   "url": "https://www.srherald.com/suriname/2026/12/23/landvreugd-geen-invloed-op-aanhouding-ebs-directeur-leo-brunswijk/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-23T17:54:00+00:00",
-   "source": "Starnieuws",
-   "title": "DNA wil scherper financieel toezicht zonder ondernemerschap te belemmeren",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95454"
   }
  ],
- "fetched_at": "2026-12-31T03:40:13+00:00",
+ "fetched_at": "2026-12-31T12:12:25+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-31T04:42:00+00:00",
+   "source": "Starnieuws",
+   "title": "Staatsolie raamt staatsafdracht op US$ 520 miljoen",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95565"
+  },
   {
    "econ": false,
    "published": "2026-12-30T23:33:41+00:00",
@@ -695,44 +702,37 @@
    "source": "de Ware Tijd",
    "title": "Belastingvrijstelling Petronas resultaat van bestuurlijke chaos",
    "url": "https://dwtonline.com/belastingvrijstelling-petronas-resultaat-van-bestuurlijke-chaos/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-10T01:01:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Aanbieding Local Content-wet markeert nieuwe voorbereidingsfase",
-   "url": "https://dwtonline.com/aanbieding-local-content-wet-markeert-nieuwe-voorbereidingsfase/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-31T03:40:11+00:00",
+   "fetched_at": "2026-12-31T12:12:23+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 13,
-   "fetched_at": "2026-12-31T03:40:09+00:00",
+   "count": 14,
+   "fetched_at": "2026-12-31T12:12:22+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-31T03:40:10+00:00",
+   "fetched_at": "2026-12-31T12:12:23+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-31T03:40:12+00:00",
+   "fetched_at": "2026-12-31T12:12:24+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-31T03:40:10+00:00",
+   "fetched_at": "2026-12-31T12:12:23+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-31T03:40:13+00:00",
+   "fetched_at": "2026-12-31T12:12:25+00:00",
    "ok": true
   }
  }
