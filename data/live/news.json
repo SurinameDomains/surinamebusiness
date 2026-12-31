@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2026-12-31T17:35:00+00:00",
+   "source": "Starnieuws",
+   "title": "CARICOM ziet groeiende regionale uitdagingen door klimaat, economie en veiligheid",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95574"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-31T15:55:42+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Surinaamse export van visfilets met ruim 62 procent gedaald",
+   "url": "https://www.dbsuriname.com/2026/12/31/surinaamse-export-van-visfilets-met-ruim-62-procent-gedaald/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-31T04:42:00+00:00",
    "source": "Starnieuws",
    "title": "Staatsolie raamt staatsafdracht op US$ 520 miljoen",
@@ -405,24 +419,24 @@
    "source": "Starnieuws",
    "title": "Centrale Bank heeft extra personeel en middelen nodig voor financieel toezicht",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95464"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T00:25:00+00:00",
-   "source": "Starnieuws",
-   "title": "Trustbank Amanah combineert SRD 10 miljoen aan financiering met ondernemerstrainingen",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95459"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-23T21:00:14+00:00",
-   "source": "Suriname Herald",
-   "title": "EBS-vakbond verzet zich niet tegen aanhouding Leo Brunswijk",
-   "url": "https://www.srherald.com/suriname/2026/12/23/ebs-vakbond-verzet-zich-niet-tegen-aanhouding-leo-brunswijk/"
   }
  ],
- "fetched_at": "2026-12-31T12:12:25+00:00",
+ "fetched_at": "2026-12-31T20:12:16+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2026-12-31T17:06:27+00:00",
+   "source": "Suriname Herald",
+   "title": "Vier internationale olieverdragen op agenda MAS voor 2027",
+   "url": "https://www.srherald.com/suriname/2026/12/31/vier-internationale-olieverdragen-op-agenda-mas-voor-2027/"
+  },
+  {
+   "econ": false,
+   "published": "2026-12-31T16:03:00+00:00",
+   "source": "Dagblad Suriname",
+   "title": "Vijf voorstellen voor olieonderzoek voor Surinaamse kust",
+   "url": "https://www.dbsuriname.com/2026/12/31/vijf-voorstellen-voor-olieonderzoek-voor-surinaamse-kust/"
+  },
   {
    "econ": false,
    "published": "2026-12-31T04:42:00+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "Local Content 2: Wanneer gaan we die eerlijke kans daadwerkelijk creëren?",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95252"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T03:01:00+00:00",
-   "source": "Starnieuws",
-   "title": "Niet beleid, maar olievooruitzichten doorslaggevend bij B-kredietrating",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95245"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-10T23:05:38+00:00",
-   "source": "de Ware Tijd",
-   "title": "Belastingvrijstelling Petronas resultaat van bestuurlijke chaos",
-   "url": "https://dwtonline.com/belastingvrijstelling-petronas-resultaat-van-bestuurlijke-chaos/"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-31T12:12:23+00:00",
+   "fetched_at": "2026-12-31T20:12:14+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2026-12-31T12:12:22+00:00",
+   "count": 15,
+   "fetched_at": "2026-12-31T20:12:12+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-31T12:12:23+00:00",
+   "fetched_at": "2026-12-31T20:12:13+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-31T12:12:24+00:00",
+   "fetched_at": "2026-12-31T20:12:14+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-31T12:12:23+00:00",
+   "fetched_at": "2026-12-31T20:12:13+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-31T12:12:25+00:00",
+   "fetched_at": "2026-12-31T20:12:16+00:00",
    "ok": true
   }
  }
