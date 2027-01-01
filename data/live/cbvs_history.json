@@ -824,6 +824,17 @@
     37.663
    ],
    "gold": 3573.7
+  },
+  "2027-01-01": {
+   "EUR": [
+    39.601,
+    40.704
+   ],
+   "USD": [
+    37.109,
+    37.663
+   ],
+   "gold": 3573.7
   }
  },
  "note": "CBvS weighted average rates, giraal buy/sell"

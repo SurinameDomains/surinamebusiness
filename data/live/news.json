@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2027-01-01T14:39:41+00:00",
+   "source": "Dagblad Suriname",
+   "title": "President Simons in nieuwjaarsboodschap: “Investeren in mensen, productie en goed bestuur”",
+   "url": "https://www.dbsuriname.com/2027/01/01/president-simons-in-nieuwjaarsboodschap-investeren-in-mensen-productie-en-goed-bestuur/"
+  },
+  {
+   "econ": false,
+   "published": "2027-01-01T12:40:00+00:00",
+   "source": "Starnieuws",
+   "title": "Sekswerk als ondernemerschap: een structurele oplossing?",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95570"
+  },
+  {
+   "econ": false,
    "published": "2027-01-01T01:03:08+00:00",
    "source": "Suriname Herald",
    "title": "Schoten bij beroving ondernemer; US$ 20.000 en goud buitgemaakt",
@@ -405,23 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "Fatehmahomed pleit voor betere salarissen",
    "url": "https://www.dbsuriname.com/2026/12/24/fatehmahomed-pleit-voor-betere-salarissen/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T13:39:20+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Centrale Bank heeft meer personeel en middelen nodig",
-   "url": "https://www.dbsuriname.com/2026/12/24/centrale-bank-heeft-meer-personeel-en-middelen-nodig/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T13:30:08+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Inflatie in Suriname gestegen naar 7,4 procent",
-   "url": "https://www.dbsuriname.com/2026/12/24/inflatie-in-suriname-gestegen-naar-74-procent/"
   }
  ],
- "fetched_at": "2027-01-01T09:40:52+00:00",
+ "fetched_at": "2027-01-01T18:08:56+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2027-01-01T09:40:51+00:00",
+   "fetched_at": "2027-01-01T18:08:54+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 17,
-   "fetched_at": "2027-01-01T09:40:49+00:00",
+   "fetched_at": "2027-01-01T18:08:52+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2027-01-01T09:40:50+00:00",
+   "fetched_at": "2027-01-01T18:08:54+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2027-01-01T09:40:51+00:00",
+   "fetched_at": "2027-01-01T18:08:55+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2027-01-01T09:40:50+00:00",
+   "fetched_at": "2027-01-01T18:08:54+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2027-01-01T09:40:52+00:00",
+   "fetched_at": "2027-01-01T18:08:56+00:00",
    "ok": true
   }
  }
