@@ -421,8 +421,22 @@
    "url": "https://www.dbsuriname.com/2026/12/24/inflatie-in-suriname-gestegen-naar-74-procent/"
   }
  ],
- "fetched_at": "2027-01-01T01:38:58+00:00",
+ "fetched_at": "2027-01-01T09:40:52+00:00",
  "oil": [
+  {
+   "econ": false,
+   "published": "2027-01-01T04:14:09+00:00",
+   "source": "Suriname Herald",
+   "title": "Simons trekt grens bij oliegeld: toekomstige inkomsten niet vooraf uitgeven",
+   "url": "https://www.srherald.com/suriname/2027/01/01/simons-trekt-grens-bij-oliegeld-toekomstige-inkomsten-niet-vooraf-uitgeven/"
+  },
+  {
+   "econ": false,
+   "published": "2027-01-01T02:15:00+00:00",
+   "source": "Starnieuws",
+   "title": "Olieprijs stijgt na berichten over mogelijke nieuwe Amerikaanse aanvallen op Iran",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95580"
+  },
   {
    "econ": false,
    "published": "2026-12-31T17:06:27+00:00",
@@ -688,51 +702,37 @@
    "source": "Starnieuws",
    "title": "GranMorgu gaat in januari nieuwe fase in met 32 ontwikkelingsboringen",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95273"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T15:00:03+00:00",
-   "source": "de Ware Tijd",
-   "title": "Local content",
-   "url": "https://dwtonline.com/local-content-2/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-11T11:50:00+00:00",
-   "source": "Starnieuws",
-   "title": "Local Content 2: Wanneer gaan we die eerlijke kans daadwerkelijk creëren?",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95252"
   }
  ],
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2027-01-01T01:38:56+00:00",
+   "fetched_at": "2027-01-01T09:40:51+00:00",
    "ok": true
   },
   "Starnieuws": {
    "count": 17,
-   "fetched_at": "2027-01-01T01:38:55+00:00",
+   "fetched_at": "2027-01-01T09:40:49+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2027-01-01T01:38:56+00:00",
+   "fetched_at": "2027-01-01T09:40:50+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2027-01-01T01:38:57+00:00",
+   "fetched_at": "2027-01-01T09:40:51+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2027-01-01T01:38:56+00:00",
+   "fetched_at": "2027-01-01T09:40:50+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2027-01-01T01:38:58+00:00",
+   "fetched_at": "2027-01-01T09:40:52+00:00",
    "ok": true
   }
  }
