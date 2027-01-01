@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2027-01-01T01:03:08+00:00",
+   "source": "Suriname Herald",
+   "title": "Schoten bij beroving ondernemer; US$ 20.000 en goud buitgemaakt",
+   "url": "https://www.srherald.com/suriname/2026/12/31/schoten-bij-beroving-ondernemer-us-20-000-en-goud-buitgemaakt/"
+  },
+  {
+   "econ": false,
    "published": "2026-12-31T17:35:00+00:00",
    "source": "Starnieuws",
    "title": "CARICOM ziet groeiende regionale uitdagingen door klimaat, economie en veiligheid",
@@ -13,6 +20,13 @@
    "source": "Dagblad Suriname",
    "title": "Surinaamse export van visfilets met ruim 62 procent gedaald",
    "url": "https://www.dbsuriname.com/2026/12/31/surinaamse-export-van-visfilets-met-ruim-62-procent-gedaald/"
+  },
+  {
+   "econ": true,
+   "published": "2026-12-31T10:04:11+00:00",
+   "source": "Suriname Herald",
+   "title": "Amerikaanse dollar op weg naar sterkste jaar sinds 2015",
+   "url": "https://www.srherald.com/economie/2026/12/31/amerikaanse-dollar-op-weg-naar-sterkste-jaar-sinds-2015/"
   },
   {
    "econ": false,
@@ -405,23 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "Inflatie in Suriname gestegen naar 7,4 procent",
    "url": "https://www.dbsuriname.com/2026/12/24/inflatie-in-suriname-gestegen-naar-74-procent/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T12:05:00+00:00",
-   "source": "de Ware Tijd",
-   "title": "Trustbank trekt SRD 10 miljoen uit voor ondernemers",
-   "url": "https://dwtonline.com/trustbank-trekt-srd-10-miljoen-uit-voor-ondernemers/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T11:40:00+00:00",
-   "source": "Starnieuws",
-   "title": "Centrale Bank heeft extra personeel en middelen nodig voor financieel toezicht",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95464"
   }
  ],
- "fetched_at": "2026-12-31T20:12:16+00:00",
+ "fetched_at": "2027-01-01T01:38:58+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2026-12-31T20:12:14+00:00",
+   "fetched_at": "2027-01-01T01:38:56+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 15,
-   "fetched_at": "2026-12-31T20:12:12+00:00",
+   "count": 17,
+   "fetched_at": "2027-01-01T01:38:55+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2026-12-31T20:12:13+00:00",
+   "fetched_at": "2027-01-01T01:38:56+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2026-12-31T20:12:14+00:00",
+   "fetched_at": "2027-01-01T01:38:57+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2026-12-31T20:12:13+00:00",
+   "fetched_at": "2027-01-01T01:38:56+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2026-12-31T20:12:16+00:00",
+   "fetched_at": "2027-01-01T01:38:58+00:00",
    "ok": true
   }
  }
