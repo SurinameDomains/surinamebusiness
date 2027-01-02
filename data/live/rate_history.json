@@ -909,6 +909,16 @@
     37.25,
     37.65
    ]
+  },
+  "2027-01-02": {
+   "eur": [
+    39.0,
+    39.9
+   ],
+   "usd": [
+    37.25,
+    37.65
+   ]
   }
  },
  "note": "CME cash rates, one entry per business day"

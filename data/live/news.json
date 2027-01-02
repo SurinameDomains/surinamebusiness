@@ -2,6 +2,13 @@
  "business": [
   {
    "econ": false,
+   "published": "2027-01-02T04:22:00+00:00",
+   "source": "Starnieuws",
+   "title": "Ultimatum vakbeweging verstreken; belastingverlichting wacht op politiek besluit",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95597"
+  },
+  {
+   "econ": false,
    "published": "2027-01-01T14:39:41+00:00",
    "source": "Dagblad Suriname",
    "title": "President Simons in nieuwjaarsboodschap: “Investeren in mensen, productie en goed bestuur”",
@@ -412,16 +419,9 @@
    "source": "Dagblad Suriname",
    "title": "Ronnie Brunswijk vraagt onderzoek naar rol transporteur in EBS-mastenzaak",
    "url": "https://www.dbsuriname.com/2026/12/24/ronnie-brunswijk-vraagt-onderzoek-naar-rol-transporteur-in-ebs-mastenzaak/"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T13:46:16+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Fatehmahomed pleit voor betere salarissen",
-   "url": "https://www.dbsuriname.com/2026/12/24/fatehmahomed-pleit-voor-betere-salarissen/"
   }
  ],
- "fetched_at": "2027-01-02T00:07:50+00:00",
+ "fetched_at": "2027-01-02T06:11:11+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2027-01-02T00:07:48+00:00",
+   "fetched_at": "2027-01-02T06:11:09+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 17,
-   "fetched_at": "2027-01-02T00:07:47+00:00",
+   "count": 14,
+   "fetched_at": "2027-01-02T06:11:07+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2027-01-02T00:07:48+00:00",
+   "fetched_at": "2027-01-02T06:11:09+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2027-01-02T00:07:48+00:00",
+   "fetched_at": "2027-01-02T06:11:09+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2027-01-02T00:07:48+00:00",
+   "fetched_at": "2027-01-02T06:11:08+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2027-01-02T00:07:50+00:00",
+   "fetched_at": "2027-01-02T06:11:11+00:00",
    "ok": true
   }
  }
