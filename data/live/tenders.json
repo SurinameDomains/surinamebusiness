@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T06:10:51+00:00",
+ "fetched_at": "2027-01-02T14:01:29+00:00",
  "items": [
   {
    "buyer": "Ministerie van Landbouw, Veeteelt en Visserij",
@@ -329,24 +329,24 @@
  "sources": {
   "IDB": {
    "count": 33,
-   "fetched_at": "2027-01-02T06:10:51+00:00",
+   "fetched_at": "2027-01-02T14:01:29+00:00",
    "ok": true
   },
   "Staatsolie": {
    "count": 51,
    "error": "HTTP Error 404: Not Found",
-   "failed_at": "2027-01-02T06:10:50+00:00",
+   "failed_at": "2027-01-02T14:01:29+00:00",
    "fetched_at": "2026-12-13T19:29:26+00:00",
    "ok": false
   },
   "World Bank": {
    "count": 14,
-   "fetched_at": "2027-01-02T06:10:50+00:00",
+   "fetched_at": "2027-01-02T14:01:29+00:00",
    "ok": true
   },
   "gov.sr": {
    "count": 60,
-   "fetched_at": "2027-01-02T06:10:50+00:00",
+   "fetched_at": "2027-01-02T14:01:28+00:00",
    "ok": true
   }
  }

@@ -2,6 +2,20 @@
  "business": [
   {
    "econ": false,
+   "published": "2027-01-02T10:16:00+00:00",
+   "source": "Starnieuws",
+   "title": "Guyana keurt ruim US$ 807 miljoen aan investeringen goed",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95603"
+  },
+  {
+   "econ": false,
+   "published": "2027-01-02T09:17:18+00:00",
+   "source": "Suriname Herald",
+   "title": "Bomen groeien in verwaarloosde lozingen, Tsang wil fors investeren in machines",
+   "url": "https://www.srherald.com/suriname/2027/01/02/bomen-groeien-in-verwaarloosde-lozingen-tsang-wil-fors-investeren-in-machines/"
+  },
+  {
+   "econ": false,
    "published": "2027-01-02T04:22:00+00:00",
    "source": "Starnieuws",
    "title": "Ultimatum vakbeweging verstreken; belastingverlichting wacht op politiek besluit",
@@ -405,23 +419,9 @@
    "source": "Starnieuws",
    "title": "Bisschop Choennie: Onze hoop ligt niet in de olie, maar in de mens",
    "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95482"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T19:57:00+00:00",
-   "source": "Starnieuws",
-   "title": "Beleidsnota BMG: landbouw kan uitgroeien tot sector van US$ 3,1 miljard",
-   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95465"
-  },
-  {
-   "econ": false,
-   "published": "2026-12-24T13:52:04+00:00",
-   "source": "Dagblad Suriname",
-   "title": "Ronnie Brunswijk vraagt onderzoek naar rol transporteur in EBS-mastenzaak",
-   "url": "https://www.dbsuriname.com/2026/12/24/ronnie-brunswijk-vraagt-onderzoek-naar-rol-transporteur-in-ebs-mastenzaak/"
   }
  ],
- "fetched_at": "2027-01-02T06:11:11+00:00",
+ "fetched_at": "2027-01-02T14:01:52+00:00",
  "oil": [
   {
    "econ": false,
@@ -707,32 +707,32 @@
  "sources": {
   "Dagblad Suriname": {
    "count": 10,
-   "fetched_at": "2027-01-02T06:11:09+00:00",
+   "fetched_at": "2027-01-02T14:01:50+00:00",
    "ok": true
   },
   "Starnieuws": {
-   "count": 14,
-   "fetched_at": "2027-01-02T06:11:07+00:00",
+   "count": 15,
+   "fetched_at": "2027-01-02T14:01:48+00:00",
    "ok": true
   },
   "Suriname Herald": {
    "count": 10,
-   "fetched_at": "2027-01-02T06:11:09+00:00",
+   "fetched_at": "2027-01-02T14:01:49+00:00",
    "ok": true
   },
   "Suriname Herald economie": {
    "count": 10,
-   "fetched_at": "2027-01-02T06:11:09+00:00",
+   "fetched_at": "2027-01-02T14:01:50+00:00",
    "ok": true
   },
   "de Ware Tijd": {
    "count": 10,
-   "fetched_at": "2027-01-02T06:11:08+00:00",
+   "fetched_at": "2027-01-02T14:01:49+00:00",
    "ok": true
   },
   "de Ware Tijd economie": {
    "count": 10,
-   "fetched_at": "2027-01-02T06:11:11+00:00",
+   "fetched_at": "2027-01-02T14:01:52+00:00",
    "ok": true
   }
  }
