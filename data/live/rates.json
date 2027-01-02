@@ -4,10 +4,10 @@
   "buy": 39.0,
   "sell": 39.9
  },
- "fetched_at": "2027-01-01T18:08:35+00:00",
+ "fetched_at": "2027-01-02T00:07:18+00:00",
  "source": "Central Money Exchange (CME)",
  "source_url": "https://www.cme.sr/",
- "updated_time": "03:08 PM",
+ "updated_time": "09:07 PM",
  "usd": {
   "buy": 37.25,
   "sell": 37.65
